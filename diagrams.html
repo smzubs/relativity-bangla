@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>চিত্র-প্রদর্শনী · Interactive Diagrams — আপেক্ষিকতা</title>
+  <meta name="description" content="বিশেষ ও সাধারণ আপেক্ষিকতার মূল ধারণাগুলোর ইন্টারঅ্যাকটিভ চিত্র — ট্রেন-বিদ্যুৎ, আলো-ঘড়ি, ও বাঁকা পৃষ্ঠতলে জিওডেসিক।">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body { padding: 0; }
+    .sidebar, .menu-toggle, .progress-bar, .fab-top, .content { display: none; }
+    .diagrams-page { max-width: 1080px; margin: 0 auto; padding: 56px 28px 100px; position: relative; z-index: 1; }
+    .diagrams-back {
+      display: inline-block; margin: 0 0 32px;
+      padding: 8px 18px; font-family: var(--font-bn); font-size: 14px;
+      color: var(--text-secondary); text-decoration: none;
+      border: 1px solid var(--hairline-strong); border-radius: 100px;
+    }
+    .diagrams-back:hover { color: var(--accent-burgundy); border-color: var(--accent-gold-dim); }
+    .diag-hero { text-align: center; padding: 24px 0 56px; border-bottom: 1px solid var(--hairline); margin-bottom: 56px; }
+    .diag-hero .pretitle {
+      font-family: var(--font-en); font-variant: small-caps;
+      font-size: 13px; letter-spacing: 0.26em; color: var(--accent-gold-dim);
+      margin: 0 0 14px;
+    }
+    .diag-hero h1 {
+      font-family: var(--font-bn); font-size: clamp(40px, 7vw, 64px);
+      font-weight: 700; margin: 0 0 12px;
+      background: linear-gradient(135deg, var(--accent-amber), var(--accent-burgundy));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      line-height: 1; letter-spacing: -0.02em;
+    }
+    .diag-hero .lede {
+      max-width: 580px; margin: 24px auto 0;
+      font-family: var(--font-bn); font-size: 16px; line-height: 1.8;
+      color: var(--text-secondary);
+    }
+
+    .diag-block {
+      margin-bottom: 80px;
+      background: var(--bg-page);
+      border: 1px solid var(--hairline-strong);
+      border-radius: 8px;
+      padding: 36px 36px 32px;
+      box-shadow: 0 4px 24px rgba(60,45,25,0.10);
+    }
+    .diag-block h2 {
+      font-family: var(--font-bn);
+      font-size: 26px; font-weight: 700;
+      color: var(--text-bangla);
+      margin: 0 0 4px;
+    }
+    .diag-block .diag-en {
+      font-family: var(--font-en); font-style: italic;
+      color: var(--text-muted); font-size: 14px;
+      margin: 0 0 18px;
+    }
+    .diag-block .intro {
+      font-family: var(--font-bn);
+      font-size: 16px; line-height: 1.8;
+      color: var(--text-primary);
+      margin: 0 0 24px;
+    }
+    .diag-svg-wrap {
+      background: linear-gradient(180deg, #fbf3da 0%, #f0e3c1 100%);
+      border: 1px solid var(--hairline);
+      border-radius: 6px;
+      padding: 24px;
+      margin: 20px 0;
+      position: relative;
+    }
+    .diag-svg-wrap svg { width: 100%; height: auto; display: block; }
+
+    .diag-controls {
+      display: flex; flex-wrap: wrap; gap: 12px;
+      margin: 16px 0;
+      align-items: center;
+    }
+    .diag-btn {
+      padding: 8px 18px;
+      font-family: var(--font-bn);
+      font-size: 14px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--hairline-strong);
+      border-radius: 100px;
+      cursor: pointer;
+      color: var(--text-primary);
+      transition: all 160ms;
+    }
+    .diag-btn:hover {
+      background: rgba(168,124,46,0.15);
+      border-color: var(--accent-gold-dim);
+      color: var(--accent-burgundy);
+    }
+    .diag-btn.primary {
+      background: linear-gradient(135deg, var(--accent-amber), var(--accent-burgundy));
+      color: #faf2dd; border: none; font-weight: 600;
+    }
+    .diag-slider-row {
+      display: flex; align-items: center; gap: 14px;
+      font-family: var(--font-bn); font-size: 14px;
+      color: var(--text-secondary);
+      flex: 1;
+    }
+    .diag-slider-row input[type="range"] { flex: 1; max-width: 240px; accent-color: var(--accent-burgundy); }
+    .diag-slider-row .val {
+      font-family: var(--font-en); font-style: italic;
+      color: var(--accent-burgundy); font-weight: 600;
+      min-width: 56px; text-align: right;
+    }
+    .diag-readouts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 10px;
+      margin: 14px 0 8px;
+    }
+    .readout {
+      background: rgba(248,239,214,0.55);
+      border: 1px solid var(--hairline);
+      border-radius: 6px;
+      padding: 10px 14px;
+      text-align: center;
+    }
+    .readout .label {
+      font-family: var(--font-en); font-variant: small-caps;
+      font-size: 10px; letter-spacing: 0.16em; color: var(--text-muted);
+      display: block; margin-bottom: 4px;
+    }
+    .readout .value {
+      font-family: var(--font-en); font-style: italic;
+      font-size: 22px; color: var(--accent-burgundy);
+      font-weight: 600;
+    }
+    .diag-explain {
+      margin-top: 18px;
+      padding: 16px 20px;
+      background: rgba(90, 122, 63, 0.07);
+      border-left: 3px solid var(--simple-border);
+      border-radius: 0 6px 6px 0;
+    }
+    .diag-explain::before {
+      content: "🔍 কী দেখছেন";
+      display: block;
+      font-family: var(--font-en); font-variant: small-caps;
+      font-size: 11px; letter-spacing: 0.18em;
+      color: var(--simple-border); font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .diag-explain p {
+      margin: 0; font-family: var(--font-bn); font-size: 15px;
+      line-height: 1.75; color: var(--simple-text);
+    }
+
+    /* Diagram 1 (Train-Lightning) specific styles */
+    .train-body { fill: var(--accent-burgundy); stroke: #5a1f1f; stroke-width: 1.5; }
+    .train-window { fill: #f8efd6; opacity: 0.7; }
+    .track { stroke: #6b5a3b; stroke-width: 2; }
+    .tie { stroke: #6b5a3b; stroke-width: 1; }
+    .lightning { stroke: #b8590e; stroke-width: 2; fill: #fff8d0; }
+    .lightwave { fill: none; stroke: #b8590e; stroke-width: 1.5; opacity: 0.6; }
+    .observer-m  { fill: #2d4a1e; stroke: #1a2f10; stroke-width: 1; }
+    .observer-mp { fill: #5a3f7a; stroke: #2a1f3a; stroke-width: 1; }
+    .label { font-family: "EB Garamond", serif; font-style: italic; font-size: 13px; fill: var(--text-secondary); }
+    .label-bn { font-family: "Hind Siliguri", sans-serif; font-size: 13px; fill: var(--text-primary); }
+
+    /* Diagram 2 (Light Clock) */
+    .clock-frame { fill: none; stroke: var(--text-secondary); stroke-width: 1; opacity: 0.7; }
+    .mirror { stroke: var(--accent-burgundy); stroke-width: 3; }
+    .light-photon { fill: #ffcc33; stroke: #d4a853; stroke-width: 1; filter: drop-shadow(0 0 4px rgba(255,204,51,0.7)); }
+    .light-path { fill: none; stroke: #d4a853; stroke-width: 1; stroke-dasharray: 2 3; opacity: 0.5; }
+
+    /* Diagram 3 (Geodesics) */
+    .surface-flat { fill: rgba(244,234,208,0.7); stroke: var(--hairline-strong); stroke-width: 1; }
+    .meridian { fill: none; stroke: var(--hairline-strong); stroke-width: 0.7; }
+    .ant { fill: var(--accent-amber); stroke: var(--accent-burgundy); stroke-width: 1; }
+    .ant-path { fill: none; stroke-width: 2; stroke-linecap: round; }
+    .ant-path-1 { stroke: var(--accent-burgundy); }
+    .ant-path-2 { stroke: var(--accent-amber); }
+
+    @media (max-width: 720px) {
+      .diag-block { padding: 24px 20px 22px; }
+      .diag-block h2 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="diagrams-page">
+
+  <a class="diagrams-back" href="index.html">← সূচিপত্রে ফিরুন</a>
+
+  <header class="diag-hero">
+    <p class="pretitle">Interactive Diagrams · ইন্টারঅ্যাকটিভ চিত্র</p>
+    <h1>চিত্র-প্রদর্শনী</h1>
+    <p class="lede">
+      আপেক্ষিকতা তত্ত্বের তিনটি মূল চিন্তা-পরীক্ষা — নিজে চালিয়ে দেখুন। ট্রেন-বিদ্যুতের যুগপৎতা, আলো-ঘড়ির কাল-স্ফীতি, এবং বাঁকা পৃষ্ঠতলে জিওডেসিকের অভিসরণ।
+    </p>
+  </header>
+
+  <!-- ============ DIAGRAM 1: TRAIN-LIGHTNING ============ -->
+  <section class="diag-block">
+    <h2>১ · ট্রেন-বিদ্যুতের পরীক্ষা — যুগপৎতার আপেক্ষিকতা</h2>
+    <p class="diag-en">The Train &amp; Lightning · Relativity of Simultaneity (Ch. 9)</p>
+    <p class="intro">
+      একটি রেলপথে চলছে ট্রেন। দু’প্রান্তে — A আর B — একই-সময় বজ্রপাত (মাটির পর্যবেক্ষক M-এর সাপেক্ষে)। ট্রেনের মাঝখানে দাঁড়ানো M' কী দেখবেন? দুই পর্যবেক্ষকের কাছে ‘একসঙ্গে’-র অর্থ ভিন্ন হয়ে যায়।
+    </p>
+
+    <div class="diag-svg-wrap">
+      <svg id="trainSvg" viewBox="0 0 600 240" preserveAspectRatio="xMidYMid meet">
+        <!-- tracks -->
+        <line class="track" x1="20" y1="180" x2="580" y2="180"/>
+        <line class="track" x1="20" y1="186" x2="580" y2="186"/>
+        <!-- ties -->
+        <g id="tieGroup">
+          <line class="tie" x1="40"  y1="180" x2="40"  y2="186"/>
+          <line class="tie" x1="100" y1="180" x2="100" y2="186"/>
+          <line class="tie" x1="160" y1="180" x2="160" y2="186"/>
+          <line class="tie" x1="220" y1="180" x2="220" y2="186"/>
+          <line class="tie" x1="280" y1="180" x2="280" y2="186"/>
+          <line class="tie" x1="340" y1="180" x2="340" y2="186"/>
+          <line class="tie" x1="400" y1="180" x2="400" y2="186"/>
+          <line class="tie" x1="460" y1="180" x2="460" y2="186"/>
+          <line class="tie" x1="520" y1="180" x2="520" y2="186"/>
+        </g>
+
+        <!-- lightwaves (drawn first, behind train) -->
+        <circle id="waveA" class="lightwave" cx="80"  cy="140" r="0"/>
+        <circle id="waveB" class="lightwave" cx="520" cy="140" r="0"/>
+
+        <!-- lightning bolts at A and B -->
+        <g id="boltA" opacity="0">
+          <polygon class="lightning" points="78,40 84,90 76,90 86,140 70,90 80,90 70,40"/>
+          <text class="label" x="65" y="32">A</text>
+        </g>
+        <g id="boltB" opacity="0">
+          <polygon class="lightning" points="518,40 524,90 516,90 526,140 510,90 520,90 510,40"/>
+          <text class="label" x="528" y="32">B</text>
+        </g>
+
+        <!-- train -->
+        <g id="train" transform="translate(0,0)">
+          <rect class="train-body" x="180" y="120" width="240" height="50" rx="6"/>
+          <rect class="train-window" x="195" y="130" width="30" height="22" rx="3"/>
+          <rect class="train-window" x="235" y="130" width="30" height="22" rx="3"/>
+          <rect class="train-window" x="275" y="130" width="30" height="22" rx="3"/>
+          <rect class="train-window" x="315" y="130" width="30" height="22" rx="3"/>
+          <rect class="train-window" x="355" y="130" width="30" height="22" rx="3"/>
+          <rect class="train-window" x="395" y="130" width="20" height="22" rx="3"/>
+          <circle cx="210" cy="175" r="8" fill="#1a1612"/>
+          <circle cx="390" cy="175" r="8" fill="#1a1612"/>
+          <!-- M' observer (in middle of train) -->
+          <circle id="obsMp" class="observer-mp" cx="300" cy="145" r="5"/>
+          <text class="label" x="290" y="115">M'</text>
+        </g>
+
+        <!-- M observer (on ground, midpoint) -->
+        <circle id="obsM" class="observer-m" cx="300" cy="200" r="5"/>
+        <text class="label" x="294" y="222">M</text>
+
+        <!-- markers for A and B positions on ground -->
+        <line x1="80"  y1="178" x2="80"  y2="200" stroke="#b8590e" stroke-width="1.5"/>
+        <line x1="520" y1="178" x2="520" y2="200" stroke="#b8590e" stroke-width="1.5"/>
+        <text class="label-bn" x="74" y="215">A</text>
+        <text class="label-bn" x="514" y="215">B</text>
+      </svg>
+    </div>
+
+    <div class="diag-controls">
+      <button class="diag-btn primary" onclick="trainPlay()">▶ চালান</button>
+      <button class="diag-btn" onclick="trainReset()">↻ রিসেট</button>
+      <button class="diag-btn" id="frameToggle" onclick="trainToggleFrame()">দৃষ্টিকোণ: মাটি</button>
+    </div>
+
+    <div class="diag-readouts">
+      <div class="readout"><span class="label">M পেল A থেকে</span><span class="value" id="r-MA">—</span></div>
+      <div class="readout"><span class="label">M পেল B থেকে</span><span class="value" id="r-MB">—</span></div>
+      <div class="readout"><span class="label">M' পেল A থেকে</span><span class="value" id="r-MpA">—</span></div>
+      <div class="readout"><span class="label">M' পেল B থেকে</span><span class="value" id="r-MpB">—</span></div>
+    </div>
+
+    <div class="diag-explain">
+      <p id="trainExplain">মাটির দৃষ্টিকোণে: A আর B-তে বজ্রপাত যুগপৎ। দু’দিকের আলো M-এ একই সময়ে পৌঁছায় — তাই M-এর কাছে ঘটনা দু’টো একসঙ্গে। কিন্তু M' (ট্রেনে) B-র দিকে চলছে, তাই B-র আলো তাঁর কাছে আগে আসে — M'-এর কাছে B-এর বজ্রপাত আগে ঘটেছে।</p>
+    </div>
+  </section>
+
+  <!-- ============ DIAGRAM 2: LIGHT CLOCK ============ -->
+  <section class="diag-block">
+    <h2>২ · আলো-ঘড়ি — কাল স্ফীতি</h2>
+    <p class="diag-en">The Light Clock · Time Dilation (Ch. 12)</p>
+    <p class="intro">
+      দু’টি অভিন্ন ‘আলো-ঘড়ি’ — উপর-নিচের দুটি আয়নার মাঝে একটি আলোকণা বাউন্স করছে। একটি ঘড়ি স্থির, অন্যটি গতিতে। বাইরের পর্যবেক্ষকের চোখে চলন্ত ঘড়ির আলো-পথ তির্যক (দীর্ঘতর) — তাই সেটি ধীরে টিক টিক করে। স্লাইডার টেনে গতি বদলান, γ-ফ্যাক্টর দেখুন।
+    </p>
+
+    <div class="diag-svg-wrap">
+      <svg id="clockSvg" viewBox="0 0 600 280" preserveAspectRatio="xMidYMid meet">
+        <!-- Left: stationary clock -->
+        <g id="clockA">
+          <text class="label-bn" x="110" y="20" text-anchor="middle">স্থির ঘড়ি</text>
+          <line class="mirror" x1="60"  y1="60"  x2="160" y2="60"/>
+          <line class="mirror" x1="60"  y1="220" x2="160" y2="220"/>
+          <line class="clock-frame" x1="60"  y1="60"  x2="60"  y2="220"/>
+          <line class="clock-frame" x1="160" y1="60"  x2="160" y2="220"/>
+          <line id="pathA" class="light-path" x1="110" y1="60" x2="110" y2="220"/>
+          <circle id="photonA" class="light-photon" cx="110" cy="140" r="6"/>
+        </g>
+
+        <!-- Right: moving clock (drawn within a group that translates) -->
+        <g id="clockBOuter">
+          <text id="movLabel" class="label-bn" x="430" y="20" text-anchor="middle">চলন্ত ঘড়ি (v = 0)</text>
+          <g id="clockB" transform="translate(380,0)">
+            <line class="mirror" x1="0"   y1="60"  x2="100" y2="60"/>
+            <line class="mirror" x1="0"   y1="220" x2="100" y2="220"/>
+            <line class="clock-frame" x1="0"   y1="60"  x2="0"   y2="220"/>
+            <line class="clock-frame" x1="100" y1="60"  x2="100" y2="220"/>
+            <circle id="photonB" class="light-photon" cx="50" cy="140" r="6"/>
+          </g>
+        </g>
+
+        <!-- Ground line beneath right clock to indicate motion -->
+        <line x1="20" y1="245" x2="580" y2="245" stroke="#6b5a3b" stroke-width="1" opacity="0.5"/>
+      </svg>
+    </div>
+
+    <div class="diag-controls">
+      <div class="diag-slider-row">
+        <span>চলন্ত ঘড়ির গতি (v/c)</span>
+        <input type="range" id="vSlider" min="0" max="0.98" step="0.01" value="0" oninput="clockUpdateV(this.value)">
+        <span class="val" id="vVal">0.00</span>
+      </div>
+    </div>
+
+    <div class="diag-readouts">
+      <div class="readout"><span class="label">v / c</span><span class="value" id="r-v">0.00</span></div>
+      <div class="readout"><span class="label">γ ফ্যাক্টর</span><span class="value" id="r-gamma">1.00</span></div>
+      <div class="readout"><span class="label">স্থির ঘড়ি টিক</span><span class="value" id="r-tickA">0</span></div>
+      <div class="readout"><span class="label">চলন্ত ঘড়ি টিক</span><span class="value" id="r-tickB">0</span></div>
+    </div>
+
+    <div class="diag-explain">
+      <p>উভয় ঘড়িতে আলোই বাউন্স করে — সব ফ্রেমে আলোর গতি c। স্থির ঘড়িতে আলো-পথ দূরত্ব = 2L (একটি টিকের জন্য)। কিন্তু চলন্ত ঘড়িতে — আলো বাউন্সের মাঝে ঘড়িটাই কিছুটা সরে যায়, তাই আলো-পথ তির্যক, দূরত্ব > 2L। সময় = পথ/গতি, তাই চলন্ত ঘড়ির টিক γ-গুণ লম্বা। v → c হলে γ → ∞ — চলন্ত ঘড়ি প্রায় থেমে যায়।</p>
+    </div>
+  </section>
+
+  <!-- ============ DIAGRAM 3: GEODESICS ============ -->
+  <section class="diag-block">
+    <h2>৩ · বাঁকা পৃষ্ঠতলে জিওডেসিক — অ-ইউক্লিডীয় জ্যামিতি</h2>
+    <p class="diag-en">Geodesics on a Curved Surface · Non-Euclidean Geometry (Ch. 27)</p>
+    <p class="intro">
+      দু’টি ছোট ‘পিঁপড়া’ পরস্পর-সমান্তরাল রাস্তায় হাঁটা শুরু করে — কখনও দিক না-বদলে, সবসময় ‘সরলরেখায়’ (geodesic-এ)। সমতলে তারা চিরকাল সমান্তরাল থাকে। কিন্তু গোলকের পৃষ্ঠে? অবাক হয়ে দেখবেন — তারা ক্রমাগত একে অপরের কাছে আসছে, শেষে মিলে যায়। কারণ পৃষ্ঠ-জ্যামিতি বদলে গেছে।
+    </p>
+
+    <div class="diag-svg-wrap">
+      <svg id="geoSvg" viewBox="0 0 600 320" preserveAspectRatio="xMidYMid meet">
+        <!-- Left: Flat plane -->
+        <g id="flatPanel">
+          <text class="label-bn" x="140" y="22" text-anchor="middle">সমতল</text>
+          <text class="label" x="140" y="36" text-anchor="middle">(Flat)</text>
+          <rect class="surface-flat" x="40" y="50" width="200" height="240" rx="4"/>
+          <!-- gridlines -->
+          <line class="meridian" x1="40"  y1="100" x2="240" y2="100"/>
+          <line class="meridian" x1="40"  y1="150" x2="240" y2="150"/>
+          <line class="meridian" x1="40"  y1="200" x2="240" y2="200"/>
+          <line class="meridian" x1="40"  y1="250" x2="240" y2="250"/>
+          <line class="meridian" x1="90"  y1="50"  x2="90"  y2="290"/>
+          <line class="meridian" x1="140" y1="50"  x2="140" y2="290"/>
+          <line class="meridian" x1="190" y1="50"  x2="190" y2="290"/>
+          <!-- ant paths -->
+          <path id="flatPath1" class="ant-path ant-path-1" d="M 90 280 L 90 280"/>
+          <path id="flatPath2" class="ant-path ant-path-2" d="M 190 280 L 190 280"/>
+          <circle id="flatAnt1" class="ant" cx="90" cy="280" r="5"/>
+          <circle id="flatAnt2" class="ant" cx="190" cy="280" r="5"/>
+        </g>
+
+        <!-- Right: Sphere (rendered as projected hemisphere) -->
+        <g id="spherePanel">
+          <text class="label-bn" x="460" y="22" text-anchor="middle">গোলকের পৃষ্ঠ</text>
+          <text class="label" x="460" y="36" text-anchor="middle">(Sphere)</text>
+          <!-- Hemisphere outline -->
+          <circle cx="460" cy="170" r="130" fill="rgba(244,234,208,0.6)" stroke="var(--hairline-strong)"/>
+          <!-- Meridians and parallels (suggesting curvature) -->
+          <ellipse cx="460" cy="170" rx="130" ry="22" fill="none" stroke="var(--hairline)" stroke-width="0.7"/>
+          <ellipse cx="460" cy="170" rx="130" ry="55" fill="none" stroke="var(--hairline)" stroke-width="0.7"/>
+          <ellipse cx="460" cy="170" rx="130" ry="92" fill="none" stroke="var(--hairline)" stroke-width="0.7"/>
+          <ellipse cx="460" cy="170" rx="22"  ry="130" fill="none" stroke="var(--hairline)" stroke-width="0.7"/>
+          <ellipse cx="460" cy="170" rx="55"  ry="130" fill="none" stroke="var(--hairline)" stroke-width="0.7"/>
+          <ellipse cx="460" cy="170" rx="92"  ry="130" fill="none" stroke="var(--hairline)" stroke-width="0.7"/>
+          <!-- North-pole marker (where geodesics converge) -->
+          <circle cx="460" cy="40" r="3" fill="var(--accent-burgundy)" opacity="0.5"/>
+          <text class="label" x="466" y="44">N</text>
+          <!-- ant paths -->
+          <path id="spherePath1" class="ant-path ant-path-1" d=""/>
+          <path id="spherePath2" class="ant-path ant-path-2" d=""/>
+          <circle id="sphereAnt1" class="ant" cx="0" cy="0" r="5"/>
+          <circle id="sphereAnt2" class="ant" cx="0" cy="0" r="5"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="diag-controls">
+      <button class="diag-btn primary" onclick="geoPlay()">▶ পিঁপড়া হাঁটান</button>
+      <button class="diag-btn" onclick="geoReset()">↻ রিসেট</button>
+    </div>
+
+    <div class="diag-explain">
+      <p>দু’টি পিঁপড়া পরস্পর-সমান্তরাল ‘উত্তরের পথে’ হাঁটছে। সমতলে — কোনও পরিবর্তন নেই, সমান্তরাল চিরকাল সমান্তরাল। গোলকের পৃষ্ঠে — কেউ দিক বদলায় না, কিন্তু তারা একে অপরের দিকে এগিয়ে এসে শেষে উত্তর-মেরুতে মিলে যায়। সাধারণ আপেক্ষিকতায় মাধ্যাকর্ষণ ঠিক এই — স্থান-কালের বক্রতা মুক্ত-পতিত বস্তুগুলোকে ‘সরলরেখায়’ চললেও এক অপরের দিকে টেনে আনে।</p>
+    </div>
+  </section>
+
+</div>
+
+<script>
+  // ============ Diagram 1: Train-Lightning ============
+  let trainState = { running: false, frame: 'ground', t: 0, raf: null, startTime: 0 };
+  const C_PIX_PER_SEC = 220; // light pulse speed in svg-pixels/second
+  const TRAIN_V = 80;        // train speed in svg-pixels/second (in ground frame)
+  const A_X = 80, B_X = 520, M_X = 300, MP_INIT_X = 300;
+
+  function setVisible(id, vis, opacity) {
+    const el = document.getElementById(id);
+    if (el) el.setAttribute('opacity', vis ? (opacity == null ? 1 : opacity) : 0);
+  }
+  function setAttr(id, name, val) {
+    const el = document.getElementById(id);
+    if (el) el.setAttribute(name, val);
+  }
+
+  function trainReset() {
+    if (trainState.raf) cancelAnimationFrame(trainState.raf);
+    trainState = { running: false, frame: trainState.frame, t: 0, raf: null, startTime: 0 };
+    setAttr('train', 'transform', 'translate(0,0)');
+    setAttr('waveA', 'r', 0);
+    setAttr('waveB', 'r', 0);
+    setVisible('boltA', false);
+    setVisible('boltB', false);
+    ['r-MA','r-MB','r-MpA','r-MpB'].forEach(id => document.getElementById(id).textContent = '—');
+    document.getElementById('trainExplain').textContent = (trainState.frame === 'ground')
+      ? 'মাটির দৃষ্টিকোণে: A আর B-তে বজ্রপাত যুগপৎ। দু’দিকের আলো M-এ একই সময়ে পৌঁছায় — তাই M-এর কাছে ঘটনা দু’টো একসঙ্গে। কিন্তু M\' (ট্রেনে) B-র দিকে চলছে, তাই B-র আলো তাঁর কাছে আগে আসে — M\'-এর কাছে B-এর বজ্রপাত আগে ঘটেছে।'
+      : 'ট্রেনের দৃষ্টিকোণে: M\' তো বিশ্রামে; তাঁর কাছে B-র আলো A-র আগে পৌঁছায়। তাই তিনি যৌক্তিকভাবে বলবেন — B-এর বজ্রপাত আগে হয়েছে। দু’জনের কেউ ভুল করছেন না; ‘একসঙ্গে ঘটা’ই আপেক্ষিক।';
+  }
+
+  function trainPlay() {
+    if (trainState.running) return;
+    trainReset();
+    trainState.running = true;
+    setVisible('boltA', true, 1);
+    setVisible('boltB', true, 1);
+    setTimeout(() => { setVisible('boltA', true, 0.25); setVisible('boltB', true, 0.25); }, 300);
+
+    let MA_t = null, MB_t = null, MpA_t = null, MpB_t = null;
+
+    trainState.startTime = performance.now();
+    function step(now) {
+      const t = (now - trainState.startTime) / 1000; // seconds
+      trainState.t = t;
+      // pulses expand
+      const r = C_PIX_PER_SEC * t;
+      setAttr('waveA', 'r', r);
+      setAttr('waveB', 'r', r);
+      // train moves (only in ground-frame view; train-frame keeps train stationary and shifts world)
+      let trainDx, mpX;
+      if (trainState.frame === 'ground') {
+        trainDx = TRAIN_V * t;
+        setAttr('train', 'transform', `translate(${trainDx},0)`);
+        mpX = MP_INIT_X + trainDx;
+      } else {
+        // train-frame: train stays; M moves leftward, lightning A drifts right, B drifts left
+        trainDx = 0;
+        setAttr('train', 'transform', 'translate(0,0)');
+        mpX = MP_INIT_X;
+        // shift ground-line markers? For simplicity we keep ground markers and waves but show M' relative-stationary.
+      }
+      // Detect arrivals — distance from M and M' to A and B (in current frame)
+      const dist = (x1, x2) => Math.abs(x1 - x2);
+      const wave_reaches_M_from_A = dist(A_X, M_X) <= r;
+      const wave_reaches_M_from_B = dist(B_X, M_X) <= r;
+      const wave_reaches_Mp_from_A = dist(A_X, mpX) <= r;
+      const wave_reaches_Mp_from_B = dist(B_X, mpX) <= r;
+      if (MA_t === null && wave_reaches_M_from_A)   { MA_t = t;  document.getElementById('r-MA').textContent  = MA_t.toFixed(2)+' s'; }
+      if (MB_t === null && wave_reaches_M_from_B)   { MB_t = t;  document.getElementById('r-MB').textContent  = MB_t.toFixed(2)+' s'; }
+      if (MpA_t === null && wave_reaches_Mp_from_A) { MpA_t = t; document.getElementById('r-MpA').textContent = MpA_t.toFixed(2)+' s'; }
+      if (MpB_t === null && wave_reaches_Mp_from_B) { MpB_t = t; document.getElementById('r-MpB').textContent = MpB_t.toFixed(2)+' s'; }
+
+      if (t < 3.2 && r < 700 && MpA_t === null || t < 3.2) {
+        trainState.raf = requestAnimationFrame(step);
+      } else {
+        trainState.running = false;
+      }
+    }
+    trainState.raf = requestAnimationFrame(step);
+  }
+
+  function trainToggleFrame() {
+    trainState.frame = (trainState.frame === 'ground') ? 'train' : 'ground';
+    document.getElementById('frameToggle').textContent = 'দৃষ্টিকোণ: ' + (trainState.frame === 'ground' ? 'মাটি' : 'ট্রেন');
+    trainReset();
+  }
+
+  // ============ Diagram 2: Light Clock ============
+  let clockState = { v: 0, tickA: 0, tickB: 0, photonAy: 60, photonBy: 60, dirA: 1, dirB: 1, raf: null, lastT: 0, clockBx: 0 };
+
+  function clockUpdateV(v) {
+    v = parseFloat(v);
+    clockState.v = v;
+    document.getElementById('vVal').textContent = v.toFixed(2);
+    document.getElementById('r-v').textContent = v.toFixed(2);
+    const gamma = v < 1 ? 1/Math.sqrt(1 - v*v) : 999;
+    document.getElementById('r-gamma').textContent = gamma.toFixed(2);
+    document.getElementById('movLabel').textContent = 'চলন্ত ঘড়ি (v = ' + v.toFixed(2) + 'c)';
+  }
+
+  function clockLoop(now) {
+    if (!clockState.lastT) clockState.lastT = now;
+    const dt = (now - clockState.lastT) / 1000;
+    clockState.lastT = now;
+    const v = clockState.v;
+    // Stationary clock: photon moves at speed in y only
+    const speedY_A = 120; // px/s
+    clockState.photonAy += clockState.dirA * speedY_A * dt;
+    if (clockState.photonAy <= 60)  { clockState.photonAy = 60;  clockState.dirA = 1;  clockState.tickA++; }
+    if (clockState.photonAy >= 220) { clockState.photonAy = 220; clockState.dirA = -1; clockState.tickA++; }
+    document.getElementById('photonA').setAttribute('cy', clockState.photonAy);
+
+    // Moving clock: tick rate slower by gamma factor
+    const gamma = v < 1 ? 1/Math.sqrt(1 - v*v) : 999;
+    const speedY_B = speedY_A / gamma;
+    clockState.photonBy += clockState.dirB * speedY_B * dt;
+    if (clockState.photonBy <= 60)  { clockState.photonBy = 60;  clockState.dirB = 1;  clockState.tickB++; }
+    if (clockState.photonBy >= 220) { clockState.photonBy = 220; clockState.dirB = -1; clockState.tickB++; }
+    document.getElementById('photonB').setAttribute('cy', clockState.photonBy);
+
+    // Moving clock translates horizontally (visualizing motion)
+    clockState.clockBx += v * 30 * dt;
+    if (clockState.clockBx > 80) clockState.clockBx = -80;
+    document.getElementById('clockB').setAttribute('transform', 'translate(' + (380 + clockState.clockBx) + ',0)');
+
+    document.getElementById('r-tickA').textContent = clockState.tickA;
+    document.getElementById('r-tickB').textContent = clockState.tickB;
+    clockState.raf = requestAnimationFrame(clockLoop);
+  }
+  clockState.raf = requestAnimationFrame(clockLoop);
+
+  // ============ Diagram 3: Geodesics ============
+  let geoState = { running: false, t: 0, raf: null };
+
+  function geoReset() {
+    if (geoState.raf) cancelAnimationFrame(geoState.raf);
+    geoState = { running: false, t: 0, raf: null };
+    document.getElementById('flatPath1').setAttribute('d', 'M 90 280 L 90 280');
+    document.getElementById('flatPath2').setAttribute('d', 'M 190 280 L 190 280');
+    document.getElementById('flatAnt1').setAttribute('cx', 90);
+    document.getElementById('flatAnt1').setAttribute('cy', 280);
+    document.getElementById('flatAnt2').setAttribute('cx', 190);
+    document.getElementById('flatAnt2').setAttribute('cy', 280);
+    document.getElementById('spherePath1').setAttribute('d', '');
+    document.getElementById('spherePath2').setAttribute('d', '');
+    document.getElementById('sphereAnt1').setAttribute('cx', 0);
+    document.getElementById('sphereAnt2').setAttribute('cx', 0);
+    document.getElementById('sphereAnt1').setAttribute('cy', 0);
+    document.getElementById('sphereAnt2').setAttribute('cy', 0);
+  }
+
+  function geoPlay() {
+    if (geoState.running) return;
+    geoReset();
+    geoState.running = true;
+    const start = performance.now();
+    // Pre-build path strings
+    let flat1 = 'M 90 280', flat2 = 'M 190 280';
+    let sph1 = '', sph2 = '';
+
+    function step(now) {
+      const t = (now - start) / 1000;
+      // Flat: ants walk straight up
+      const flatY = Math.max(50, 280 - t * 70); // 70 px/s
+      flat1 += ' L 90 ' + flatY;
+      flat2 += ' L 190 ' + flatY;
+      document.getElementById('flatPath1').setAttribute('d', flat1);
+      document.getElementById('flatPath2').setAttribute('d', flat2);
+      document.getElementById('flatAnt1').setAttribute('cx', 90);
+      document.getElementById('flatAnt1').setAttribute('cy', flatY);
+      document.getElementById('flatAnt2').setAttribute('cx', 190);
+      document.getElementById('flatAnt2').setAttribute('cy', flatY);
+
+      // Sphere: ants start at equator (lat=0) on opposite meridians; walk toward north pole
+      // Parameterize as latitude (0 → π/2) over t
+      const lat = Math.min(Math.PI/2, t * 0.4); // 0.4 rad/s
+      const R = 130;
+      const cx = 460, cy = 170;
+      // Two meridians, e.g., longitude = ±π/4
+      const lon1 = -Math.PI/4, lon2 = Math.PI/4;
+      // Spherical projection (front hemisphere only)
+      function project(lat, lon) {
+        // x = cx + R * cos(lat) * sin(lon)
+        // y = cy - R * sin(lat)
+        return { x: cx + R * Math.cos(lat) * Math.sin(lon), y: cy - R * Math.sin(lat) };
+      }
+      const p1 = project(lat, lon1);
+      const p2 = project(lat, lon2);
+      // Build path by sampling
+      if (sph1 === '') { const s = project(0, lon1); sph1 = `M ${s.x} ${s.y}`; }
+      if (sph2 === '') { const s = project(0, lon2); sph2 = `M ${s.x} ${s.y}`; }
+      sph1 += ` L ${p1.x} ${p1.y}`;
+      sph2 += ` L ${p2.x} ${p2.y}`;
+      document.getElementById('spherePath1').setAttribute('d', sph1);
+      document.getElementById('spherePath2').setAttribute('d', sph2);
+      document.getElementById('sphereAnt1').setAttribute('cx', p1.x);
+      document.getElementById('sphereAnt1').setAttribute('cy', p1.y);
+      document.getElementById('sphereAnt2').setAttribute('cx', p2.x);
+      document.getElementById('sphereAnt2').setAttribute('cy', p2.y);
+
+      if (t < 4 && lat < Math.PI/2) {
+        geoState.raf = requestAnimationFrame(step);
+      } else {
+        geoState.running = false;
+      }
+    }
+    geoState.raf = requestAnimationFrame(step);
+  }
+</script>
+
+</body>
+</html>

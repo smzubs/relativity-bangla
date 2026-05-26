@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ধারণা-মানচিত্র · Concept Atlas — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="বইয়ের মূল ধারণাগুলোর ক্রস-রেফারেন্স মানচিত্র — কোথায় উঠেছে, কীভাবে বিকশিত হয়েছে, কোন ধারণার সঙ্গে কী যুক্ত।">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body { padding: 0; }
+    .sidebar, .menu-toggle, .progress-bar, .fab-top, .content { display: none; }
+    .concepts-page { max-width: 1180px; margin: 0 auto; padding: 56px 28px 100px; position: relative; z-index: 1; }
+    .concepts-back {
+      display: inline-block; margin: 0 0 32px;
+      padding: 8px 18px; font-family: var(--font-bn); font-size: 14px;
+      color: var(--text-secondary); text-decoration: none;
+      border: 1px solid var(--hairline-strong); border-radius: 100px;
+    }
+    .concepts-back:hover { color: var(--accent-burgundy); border-color: var(--accent-gold-dim); }
+    .c-hero { text-align: center; padding: 24px 0 56px; border-bottom: 1px solid var(--hairline); margin-bottom: 48px; }
+    .c-hero .pretitle {
+      font-family: var(--font-en); font-variant: small-caps;
+      font-size: 13px; letter-spacing: 0.26em; color: var(--accent-gold-dim);
+      margin: 0 0 14px;
+    }
+    .c-hero h1 {
+      font-family: var(--font-bn); font-size: clamp(40px, 7vw, 64px);
+      font-weight: 700; margin: 0 0 12px;
+      background: linear-gradient(135deg, var(--accent-amber), var(--accent-burgundy));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      line-height: 1; letter-spacing: -0.02em;
+    }
+    .c-hero .lede {
+      max-width: 600px; margin: 24px auto 0;
+      font-family: var(--font-bn); font-size: 16px; line-height: 1.8;
+      color: var(--text-secondary);
+    }
+
+    .c-filter {
+      display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;
+      margin: 0 0 40px;
+    }
+    .c-chip {
+      padding: 7px 18px; font-family: var(--font-bn); font-size: 13.5px;
+      background: var(--bg-card); border: 1px solid var(--hairline-strong);
+      border-radius: 100px; cursor: pointer; color: var(--text-secondary);
+      transition: all 160ms;
+    }
+    .c-chip:hover { color: var(--accent-burgundy); border-color: var(--accent-gold-dim); }
+    .c-chip.active {
+      background: linear-gradient(135deg, var(--accent-amber), var(--accent-burgundy));
+      color: #faf2dd; border-color: transparent; font-weight: 600;
+    }
+
+    .c-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 22px;
+    }
+    .c-card {
+      background: var(--bg-page);
+      border: 1px solid var(--hairline-strong);
+      border-radius: 8px;
+      padding: 26px 28px 24px;
+      position: relative;
+      box-shadow: 0 2px 12px rgba(60,45,25,0.06);
+      transition: transform 200ms, box-shadow 200ms, border-color 200ms;
+      display: flex; flex-direction: column;
+    }
+    .c-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(60,45,25,0.12);
+      border-color: var(--accent-gold-dim);
+    }
+    .c-card .c-tag {
+      display: inline-block;
+      font-family: var(--font-en); font-variant: small-caps;
+      font-size: 10px; letter-spacing: 0.22em;
+      color: var(--accent-gold-dim);
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+    .c-card h3 {
+      font-family: var(--font-bn);
+      font-size: 22px; font-weight: 700;
+      color: var(--text-bangla);
+      margin: 0 0 4px; line-height: 1.25;
+    }
+    .c-card .c-en {
+      font-family: var(--font-en); font-style: italic;
+      font-size: 14px; color: var(--accent-burgundy);
+      margin: 0 0 14px;
+    }
+    .c-card .c-def {
+      font-family: var(--font-bn);
+      font-size: 14.5px; line-height: 1.7;
+      color: var(--text-primary);
+      margin: 0 0 16px;
+      flex: 1;
+    }
+    .c-card .c-thread {
+      padding: 10px 14px;
+      background: rgba(184,89,14,0.05);
+      border-left: 2px solid var(--accent-amber);
+      border-radius: 0 4px 4px 0;
+      margin: 0 0 14px;
+      font-family: var(--font-bn);
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: var(--text-secondary);
+    }
+    .c-card .c-thread::before {
+      content: "বইয়ের সূত্র — ";
+      font-family: var(--font-en); font-variant: small-caps;
+      font-size: 10px; letter-spacing: 0.16em;
+      color: var(--accent-amber); font-weight: 700;
+      display: block; margin-bottom: 4px;
+    }
+    .c-card .c-meta {
+      display: flex; flex-wrap: wrap; gap: 6px;
+      font-family: var(--font-en); font-size: 11px;
+    }
+    .c-card .c-meta .ch-pill {
+      padding: 3px 9px;
+      background: rgba(168,124,46,0.10);
+      border: 1px solid rgba(168,124,46,0.3);
+      border-radius: 100px;
+      color: var(--accent-gold-dim);
+      font-style: italic;
+      font-weight: 600;
+    }
+    .c-card .c-related {
+      margin-top: 10px;
+      font-family: var(--font-bn);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .c-card .c-related strong {
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+  </style>
+</head>
+<body>
+
+<div class="concepts-page">
+
+  <a class="concepts-back" href="index.html">← সূচিপত্রে ফিরুন</a>
+
+  <header class="c-hero">
+    <p class="pretitle">Concept Atlas · ধারণার ক্রস-রেফারেন্স</p>
+    <h1>ধারণা-মানচিত্র</h1>
+    <p class="lede">
+      ৩০টি মূল ধারণা — কোথায় উঠেছে, কীভাবে বিকশিত হয়েছে, কোন ধারণার সঙ্গে কোনটি যুক্ত। ধারণা-ভিত্তিক পথ-নির্দেশক, যাতে অধ্যায়-ভিত্তিক পথ-নির্দেশকের পরিপূরক।
+    </p>
+  </header>
+
+  <div class="c-filter">
+    <button class="c-chip active" data-tag="all">সব ধারণা</button>
+    <button class="c-chip" data-tag="foundation">ভিত্তি ও প্রস্তুতি</button>
+    <button class="c-chip" data-tag="sr">বিশেষ আপেক্ষিকতা</button>
+    <button class="c-chip" data-tag="gr">সাধারণ আপেক্ষিকতা</button>
+    <button class="c-chip" data-tag="cosmo">মহাজাগতিক</button>
+    <button class="c-chip" data-tag="math">গণিত-পরিসর</button>
+  </div>
+
+  <div class="c-grid">
+
+    <!-- ============== FOUNDATION ============== -->
+    <div class="c-card" data-tag="foundation"><span class="c-tag">ভিত্তি</span>
+      <h3>নির্দেশ-বস্তু</h3>
+      <p class="c-en">Body of Reference</p>
+      <p class="c-def">যে দৃঢ় বস্তুর সাপেক্ষে স্থান বা ঘটনার অবস্থান বর্ণনা করা হয়। ‘স্থান’ ধারণার ভৌত ভিত্তি — অস্পষ্ট মহাকাশ-পটভূমির বদলে।</p>
+      <p class="c-thread">অধ্যায় ২-এ পরিচিত। অধ্যায় ৩-এ ‘স্থান’ শব্দের জায়গায় বসে। অধ্যায় ৪-এ গ্যালিলীয় ফ্রেমের রূপ ধরে। সাধারণ আপেক্ষিকতায় (অ. ১৮+) যেকোনও ফ্রেম গ্রহণযোগ্য।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 2</span><span class="ch-pill">Ch 3</span><span class="ch-pill">Ch 4</span><span class="ch-pill">Ch 18</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> স্থানাঙ্ক পদ্ধতি · গ্যালিলীয় ফ্রেম · গসীয় স্থানাঙ্ক</p>
+    </div>
+
+    <div class="c-card" data-tag="foundation math"><span class="c-tag">ভিত্তি</span>
+      <h3>স্থানাঙ্ক পদ্ধতি</h3>
+      <p class="c-en">System of Co-ordinates</p>
+      <p class="c-def">নির্দেশ-বস্তুর সঙ্গে যুক্ত কাঠামো — কোনও বিন্দুর অবস্থান কয়েকটি সংখ্যা দিয়ে বলার পদ্ধতি। কার্তেসীয় (x, y, z) থেকে শুরু করে বাঁকা স্থানে গসীয় (u, v) পর্যন্ত বিবর্তন।</p>
+      <p class="c-thread">অধ্যায় ২-এ কার্তেসীয় হিসেবে প্রবেশ; অ. ৪-এ গ্যালিলীয় ফ্রেমের আকারে; অ. ২৫-এ গসীয় স্থানাঙ্কে সাধারণীকৃত (বাঁকা স্থান-কালের জন্য)।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 2</span><span class="ch-pill">Ch 4</span><span class="ch-pill">Ch 25</span><span class="ch-pill">App I</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> কার্তেসীয় স্থানাঙ্ক · গসীয় স্থানাঙ্ক · মেট্রিক</p>
+    </div>
+
+    <div class="c-card" data-tag="foundation sr"><span class="c-tag">ভিত্তি</span>
+      <h3>গ্যালিলীয় (জড়) ফ্রেম</h3>
+      <p class="c-en">Galileian / Inertial Frame</p>
+      <p class="c-def">যে স্থানাঙ্ক-ব্যবস্থায় নিউটনের জড়তা-নিয়ম খাটে। দূরবর্তী ভর-হীন বস্তু সরলরেখায় সমানগতিতে চলে। পৃথিবীর সঙ্গে আঁটা ব্যবস্থা প্রায়-গ্যালিলীয়, কিন্তু সঠিক নয়।</p>
+      <p class="c-thread">অ. ৪-এ সংজ্ঞা। অ. ৫-এ বিশেষ আপেক্ষিকতার নীতির ক্ষেত্র হিসেবে প্রতিষ্ঠিত। অ. ১৮-এ সাধারণ নীতিতে এই ‘বিশেষ অবস্থান’ ছেড়ে দেওয়া হয়।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 4</span><span class="ch-pill">Ch 5</span><span class="ch-pill">Ch 18</span><span class="ch-pill">Ch 21</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> জড়তা-নিয়ম · আপেক্ষিকতার নীতি · মাচের নীতি</p>
+    </div>
+
+    <!-- ============== SPECIAL RELATIVITY ============== -->
+    <div class="c-card" data-tag="sr"><span class="c-tag">বিশেষ আপেক্ষিকতা</span>
+      <h3>আপেক্ষিকতার নীতি</h3>
+      <p class="c-en">Principle of Relativity</p>
+      <p class="c-def">প্রকৃতির আইন সব পর্যবেক্ষক-ফ্রেমে একইভাবে খাটে। সংকীর্ণ অর্থে কেবল গ্যালিলীয় ফ্রেমে; সাধারণ অর্থে যেকোনও ফ্রেমে। আপেক্ষিকতা তত্ত্বের প্রথম স্তম্ভ।</p>
+      <p class="c-thread">অ. ৫-এ সংকীর্ণ আকারে প্রবেশ। অ. ৭-এ মাক্সওয়েলের c-অপরিবর্তন-এর সঙ্গে দ্বন্দ্ব তৈরি করে। অ. ১৮-এ সাধারণ আকারে — সাধারণ আপেক্ষিকতার ভিত্তি।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 5</span><span class="ch-pill">Ch 7</span><span class="ch-pill">Ch 14</span><span class="ch-pill">Ch 18</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> আলোর গতি c · লরেন্‌ৎস রূপান্তর · সাধারণ সমঋণতা</p>
+    </div>
+
+    <div class="c-card" data-tag="sr"><span class="c-tag">বিশেষ আপেক্ষিকতা</span>
+      <h3>আলোর গতি c</h3>
+      <p class="c-en">Speed of Light (c)</p>
+      <p class="c-def">শূন্যে আলোর গতি ≈ ২.৯৯৮ × ১০⁸ মি/সে। সব জড় ফ্রেমে অপরিবর্তনীয় — এই বিস্ময়কর তথ্যই পুরো তত্ত্বের ইঞ্জিন। প্রকৃতির চূড়ান্ত গতি-সীমা।</p>
+      <p class="c-thread">অ. ৭-এ মাক্সওয়েলের অবদান হিসেবে প্রবেশ। অ. ৮-৯-এ সিনক্রোনাইজেশনে ব্যবহৃত। অ. ১১-এ লরেন্‌ৎস রূপান্তরের পূর্বশর্ত। অ. ২০-এ মাধ্যাকর্ষণেও আলো এই গতিতেই চলে।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 7</span><span class="ch-pill">Ch 8</span><span class="ch-pill">Ch 11</span><span class="ch-pill">App I</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> মাক্সওয়েলের সমীকরণ · বেগ-যোগ · মাইকেলসন-মর্লি</p>
+    </div>
+
+    <div class="c-card" data-tag="sr"><span class="c-tag">বিশেষ আপেক্ষিকতা</span>
+      <h3>যুগপৎতার আপেক্ষিকতা</h3>
+      <p class="c-en">Relativity of Simultaneity</p>
+      <p class="c-def">দুটি ঘটনা ‘একই সময়ে’ ঘটেছে — এটি নিরপেক্ষ সত্য নয়; পর্যবেক্ষক-ফ্রেমের উপর নির্ভর করে। ট্রেন-বিদ্যুৎ থট-এক্সপেরিমেন্টে সবচেয়ে স্পষ্ট।</p>
+      <p class="c-thread">অ. ৮-এ ‘সময়’-এর অপারেশনাল সংজ্ঞা থেকে। অ. ৯-এ ট্রেন-বিদ্যুৎ-এ চূড়ান্ত প্রদর্শন। অ. ১১-এ লরেন্‌ৎস রূপান্তরের গাণিতিক ভাষায় উপস্থাপিত।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 8</span><span class="ch-pill">Ch 9</span><span class="ch-pill">Ch 11</span><span class="ch-pill">Ch 17</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> দৈর্ঘ্য সংকোচন · কাল স্ফীতি · লরেন্‌ৎস রূপান্তর</p>
+    </div>
+
+    <div class="c-card" data-tag="sr"><span class="c-tag">বিশেষ আপেক্ষিকতা</span>
+      <h3>দৈর্ঘ্য সংকোচন</h3>
+      <p class="c-en">Length Contraction</p>
+      <p class="c-def">চলন্ত দণ্ডের দৈর্ঘ্য বহিঃস্থ পর্যবেক্ষকের কাছে √(1 − v²/c²) গুণে সংকুচিত। পরিমাপের সত্যিকার ফলাফল — কোনও ‘ভ্রম’ নয়। চলন্ত-নিজস্ব ফ্রেমে দণ্ড পুরো রেস্ট-দৈর্ঘ্যে।</p>
+      <p class="c-thread">অ. ১০-এ ‘দূরত্বের আপেক্ষিকতা’ হিসেবে প্রবেশ। অ. ১২-এ লরেন্‌ৎস রূপান্তর থেকে গাণিতিকভাবে প্রমাণিত। অ. ২৩-এ ঘূর্ণমান চাকতিতে — যা সাধারণ আপেক্ষিকতার পথ দেখায়।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 10</span><span class="ch-pill">Ch 12</span><span class="ch-pill">Ch 23</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> কাল স্ফীতি · লরেন্‌ৎস ফ্যাক্টর · নিজস্ব দৈর্ঘ্য</p>
+    </div>
+
+    <div class="c-card" data-tag="sr"><span class="c-tag">বিশেষ আপেক্ষিকতা</span>
+      <h3>কাল স্ফীতি</h3>
+      <p class="c-en">Time Dilation</p>
+      <p class="c-def">চলন্ত ঘড়ি বহিঃস্থ পর্যবেক্ষকের কাছে γ-গুণ ধীরে চলে। মুঅনের আয়ুষ্কাল-বৃদ্ধি, GPS স্যাটেলাইট সংশোধন — সব পরীক্ষায় নিশ্চিত। আলো-ঘড়ির থট-এক্সপেরিমেন্টে সহজে বোঝা যায়।</p>
+      <p class="c-thread">অ. ১২-এ লরেন্‌ৎস রূপান্তর থেকে প্রমাণিত। অ. ২৩-এ ঘূর্ণমান চাকতিতে — কেন্দ্রে ও পরিধিতে ঘড়ি ভিন্ন রেটে চলে। অ. ২২-এ মাধ্যাকর্ষণীয় কাল-স্ফীতি (gravitational time dilation)।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 12</span><span class="ch-pill">Ch 22</span><span class="ch-pill">Ch 23</span><span class="ch-pill">App III</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> দৈর্ঘ্য সংকোচন · নিজস্ব সময় · মাধ্যাকর্ষণীয় লাল-সরণ</p>
+    </div>
+
+    <div class="c-card" data-tag="sr math"><span class="c-tag">বিশেষ আপেক্ষিকতা</span>
+      <h3>লরেন্‌ৎস রূপান্তর</h3>
+      <p class="c-en">Lorentz Transformation</p>
+      <p class="c-def">দুই জড় ফ্রেমের (x, t) ও (x', t')-এর সম্পর্ক-সূত্র। গ্যালিলিয়ান x' = x − vt ব্যর্থ; নতুন সূত্র c-অপরিবর্তন রক্ষা করে। স্থান ও কাল মিশে যায়।</p>
+      <p class="c-thread">অ. ১১-এ পূর্ণ আকারে। অ. ১২-এ থেকে দৈর্ঘ্য সংকোচন ও কাল স্ফীতি বের হয়। অ. ১৭-এ মিনকভস্কির চারমাত্রিক জ্যামিতিতে রূপান্তরিত। App I-এ সম্পূর্ণ ব্যুৎপত্তি।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 11</span><span class="ch-pill">Ch 12</span><span class="ch-pill">Ch 17</span><span class="ch-pill">App I</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> লরেন্‌ৎস ফ্যাক্টর · বেগ-যোগ · মিনকভস্কি স্থান</p>
+    </div>
+
+    <div class="c-card" data-tag="sr math"><span class="c-tag">বিশেষ আপেক্ষিকতা</span>
+      <h3>ভর-শক্তি সমতুল্যতা</h3>
+      <p class="c-en">Mass-Energy Equivalence (E = mc²)</p>
+      <p class="c-def">ভর ও শক্তি একই জিনিসের দুই রূপ। c-এর বর্গ একটি বিশাল সংখ্যা — তাই সামান্য ভর-হ্রাসেও বিপুল শক্তি। পারমাণবিক শক্তি, সূর্যের জ্বলন, এমনকি দৈনন্দিন রাসায়নিক বিক্রিয়ায় গোপনে এই সম্পর্ক।</p>
+      <p class="c-thread">অ. ১৫-তে বিশেষ আপেক্ষিকতার শীর্ষ-ফল হিসেবে। অ. ২৯-তে ক্ষেত্র-সমীকরণে পদার্থ-শক্তি টেন্‌সরের রূপে; ভর-হীন শক্তিও মাধ্যাকর্ষণ তৈরি করে।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 15</span><span class="ch-pill">Ch 29</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> পদার্থ-শক্তি টেন্‌সর · আপেক্ষিক ভর</p>
+    </div>
+
+    <div class="c-card" data-tag="sr math"><span class="c-tag">বিশেষ আপেক্ষিকতা</span>
+      <h3>মিনকভস্কি স্থান-কাল</h3>
+      <p class="c-en">Minkowski Spacetime</p>
+      <p class="c-def">চারমাত্রিক জ্যামিতি — (x, y, z, ct)। ১৯০৮-এ মিনকভস্কি দেখান, বিশেষ আপেক্ষিকতা সবচেয়ে স্পষ্ট হয় এই ভাষায়। ‘স্থান’ ও ‘কাল’ আলাদা সত্তা নয়; একই কন্টিনিউয়ামের দিক।</p>
+      <p class="c-thread">অ. ১৭-তে প্রবর্তন। App II-তে বিশদ — আলোক-শঙ্কু, বিশ্বরেখা, স্থান-সদৃশ/সময়-সদৃশ ব্যবধান। অ. ২৬-এ ‘ইউক্লিডীয় ৪-D’ আকারে। অ. ২৭-এ সাধারণ আপেক্ষিকতায় বাঁকা হয়।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 17</span><span class="ch-pill">Ch 26</span><span class="ch-pill">Ch 27</span><span class="ch-pill">App II</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> স্থান-কাল ব্যবধান · বিশ্বরেখা · আলোক-শঙ্কু</p>
+    </div>
+
+    <!-- ============== GENERAL RELATIVITY ============== -->
+    <div class="c-card" data-tag="gr"><span class="c-tag">সাধারণ আপেক্ষিকতা</span>
+      <h3>সমতুল্যতার নীতি</h3>
+      <p class="c-en">Equivalence Principle</p>
+      <p class="c-def">মাধ্যাকর্ষণ-ক্ষেত্র আর ত্বরিত ফ্রেম — স্থানীয়ভাবে আলাদা করা যায় না। আইনস্টাইনের ‘জীবনের সবচেয়ে সুখী চিন্তা’ (১৯০৭)। পড়তে থাকা লিফটে গ্র্যাভিটি ‘উবে’ যায়; ত্বরিত রকেটে কৃত্রিম গ্র্যাভিটি জন্মায়।</p>
+      <p class="c-thread">অ. ২০-এ প্রবেশ — জড়-মাধ্যাকর্ষীয় ভরের সমতা থেকে। অ. ২২-এ পরিণাম: গ্র্যাভিটি আলোকে বাঁকায়, ঘড়ি ধীর করে। অ. ২৭-এ এই নীতি স্থান-কাল-বক্রতার আকারে গাণিতিক হয়।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 20</span><span class="ch-pill">Ch 22</span><span class="ch-pill">Ch 27</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> জড় ও মাধ্যাকর্ষীয় ভর · মাচের নীতি · স্থান-কালের বক্রতা</p>
+    </div>
+
+    <div class="c-card" data-tag="gr"><span class="c-tag">সাধারণ আপেক্ষিকতা</span>
+      <h3>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</h3>
+      <p class="c-en">Equality of Inertial &amp; Gravitational Mass</p>
+      <p class="c-def">জড় ভর (যা ত্বরণে প্রতিরোধ করে) ও মাধ্যাকর্ষীয় ভর (যা মাধ্যাকর্ষণে টানে) সমান। নিউটনের কাছে এ ছিল রহস্যময় কাকতাল; আইনস্টাইন দেখান — দুটো একই জিনিস।</p>
+      <p class="c-thread">অ. ২০-এ প্রধান বিষয়। অ. ২১-এ ক্লাসিক্যাল বলবিদ্যার অসন্তোষজনক দিক হিসেবে — যা সাধারণ আপেক্ষিকতা প্রস্তাবনার যুক্তি। অ. ২৯-এ ক্ষেত্র-সমীকরণে গাণিতিকভাবে প্রতিফলিত।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 20</span><span class="ch-pill">Ch 21</span><span class="ch-pill">Ch 29</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> সমতুল্যতার নীতি · জিওডেসিক · মাচের নীতি</p>
+    </div>
+
+    <div class="c-card" data-tag="gr"><span class="c-tag">সাধারণ আপেক্ষিকতা</span>
+      <h3>স্থান-কালের বক্রতা</h3>
+      <p class="c-en">Spacetime Curvature</p>
+      <p class="c-def">পদার্থ-শক্তি স্থান-কালকে বাঁকায়; বাঁকা স্থান-কাল বস্তুর গতিপথ ঠিক করে। মাধ্যাকর্ষণ আর কোনও ‘বল’ নয় — জ্যামিতি। হুইলারের সংক্ষেপ: “পদার্থ বলে স্থান-কালকে কীভাবে বাঁকতে হবে; স্থান-কাল বলে পদার্থকে কীভাবে চলতে হবে।”</p>
+      <p class="c-thread">অ. ২৩-এ ঘূর্ণমান চাকতিতে ‘অ-ইউক্লিডীয় জ্যামিতি’ হিসেবে আভাস। অ. ২৪-২৫-এ গসীয় গাণিতিক ভাষা। অ. ২৭-এ সম্পূর্ণ আকারে; অ. ২৯-এ ক্ষেত্র-সমীকরণে।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 23</span><span class="ch-pill">Ch 24</span><span class="ch-pill">Ch 27</span><span class="ch-pill">Ch 29</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> জিওডেসিক · মেট্রিক টেন্‌সর · ক্ষেত্র-সমীকরণ</p>
+    </div>
+
+    <div class="c-card" data-tag="gr math"><span class="c-tag">সাধারণ আপেক্ষিকতা</span>
+      <h3>জিওডেসিক</h3>
+      <p class="c-en">Geodesic</p>
+      <p class="c-def">বাঁকা স্থানে দুটি বিন্দুর মাঝে সবচেয়ে ছোট পথ — ‘সরলরেখা’-র সাধারণীকরণ। গোলকের পৃষ্ঠে এটি মহাবৃত্ত (great circle)। স্থান-কালে মুক্ত-পতিত বস্তু সবসময় জিওডেসিক বরাবর চলে।</p>
+      <p class="c-thread">অ. ২৪-এ গোলকের পৃষ্ঠের উদাহরণে। অ. ২৭-২৯-এ স্থান-কালে — মাধ্যাকর্ষণের প্রভাবে চলমান বস্তু কোনও ‘বল’ অনুভব না করেও বক্র গতিপথ অনুসরণ করে।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 24</span><span class="ch-pill">Ch 27</span><span class="ch-pill">Ch 29</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> স্থান-কালের বক্রতা · গসীয় স্থানাঙ্ক · মেট্রিক টেন্‌সর</p>
+    </div>
+
+    <div class="c-card" data-tag="gr math"><span class="c-tag">সাধারণ আপেক্ষিকতা</span>
+      <h3>মেট্রিক টেন্‌সর g_μν</h3>
+      <p class="c-en">Metric Tensor</p>
+      <p class="c-def">যে গাণিতিক বস্তু বহন করে স্থান-কালের পুরো জ্যামিতিক তথ্য — দূরত্ব কীভাবে মাপা হবে। সাধারণ আপেক্ষিকতায় মাধ্যাকর্ষণ-ক্ষেত্র এই g_μν দিয়েই বর্ণিত; প্রতিটি বিন্দুতে ১০টি স্বাধীন উপাদান।</p>
+      <p class="c-thread">অ. ২৫-এ গসীয় স্থানাঙ্কের সঙ্গে প্রবেশ (২-D)। অ. ২৭-এ স্থান-কালে। অ. ২৯-এ ক্ষেত্র-সমীকরণের কেন্দ্রে — অজানা চলক হিসেবে g_μν সমাধান করা হয়।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 25</span><span class="ch-pill">Ch 27</span><span class="ch-pill">Ch 29</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> গসীয় স্থানাঙ্ক · টেন্‌সর · ক্ষেত্র-সমীকরণ</p>
+    </div>
+
+    <div class="c-card" data-tag="gr math"><span class="c-tag">সাধারণ আপেক্ষিকতা</span>
+      <h3>সাধারণ সমঋণতা</h3>
+      <p class="c-en">General Covariance</p>
+      <p class="c-def">প্রকৃতির সমীকরণ যেকোনও স্থানাঙ্ক-রূপান্তরে রূপ-অপরিবর্তিত। কোনও বিশেষ পর্যবেক্ষক-ফ্রেমের পক্ষপাত নেই। টেন্‌সর-ভাষায় সমীকরণ লেখা — এই দাবি স্বাভাবিকভাবে পূরণ করে।</p>
+      <p class="c-thread">অ. ১৮-এ ধারণা হিসেবে; অ. ২৮-এ সঠিক রূপায়ন; অ. ২৯-এ ক্ষেত্র-সমীকরণে বাস্তব প্রয়োগ। আইনস্টাইনের গাণিতিক বিজয়ের কেন্দ্রবিন্দু।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 18</span><span class="ch-pill">Ch 28</span><span class="ch-pill">Ch 29</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> টেন্‌সর · ক্ষেত্র-সমীকরণ · আপেক্ষিকতার নীতি</p>
+    </div>
+
+    <div class="c-card" data-tag="gr math"><span class="c-tag">সাধারণ আপেক্ষিকতা</span>
+      <h3>আইনস্টাইনের ক্ষেত্র-সমীকরণ</h3>
+      <p class="c-en">Einstein Field Equations</p>
+      <p class="c-def">R_μν − ½ g_μν R = (8πG/c⁴) T_μν। ১৯১৫-তে প্রকাশিত — আইনস্টাইনের ১০টি সংযুক্ত অ-রৈখিক আংশিক ব্যবকলনীয় সমীকরণ। বাম-পক্ষ স্থান-কালের বক্রতা; ডান-পক্ষ পদার্থ-শক্তি। দু’দিক যুক্ত।</p>
+      <p class="c-thread">অ. ২৯-এ ঘোষিত। দুর্বল-ক্ষেত্র সীমায় (App I-এর কাছাকাছি যুক্তি দিয়ে) নিউটনের সূত্রে নেমে আসে। App III-এর সমস্ত পর্যবেক্ষণ-ফল এই সমীকরণ থেকে আসে।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 29</span><span class="ch-pill">App III</span><span class="ch-pill">App IV</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> মেট্রিক টেন্‌সর · পদার্থ-শক্তি টেন্‌সর · মহাজাগতিক ধ্রুবক</p>
+    </div>
+
+    <div class="c-card" data-tag="gr"><span class="c-tag">পর্যবেক্ষণ-প্রমাণ</span>
+      <h3>মাধ্যাকর্ষণীয় লাল-সরণ</h3>
+      <p class="c-en">Gravitational Redshift</p>
+      <p class="c-def">শক্তিশালী মাধ্যাকর্ষণ-ক্ষেত্র থেকে আসা আলোর তরঙ্গদৈর্ঘ্য বৃদ্ধি (লাল-দিকে সরে যাওয়া)। শক্তি কমে; ঘড়িও ধীরে চলে। সূর্যপৃষ্ঠের স্পেকট্রায়, পরে পাউন্ড-রেবকা পরীক্ষায় (১৯৫৯) পরীক্ষিত।</p>
+      <p class="c-thread">অ. ২২-এ সমতুল্যতার নীতি থেকে পূর্বাভাস। App III-এ পরীক্ষামূলক সমর্থন। আজ GPS, ক্যাশিয়াম-ফাউন্টেন ঘড়ি সবখানে নিয়মিত হিসেব।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 22</span><span class="ch-pill">App III</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> কাল স্ফীতি · সমতুল্যতার নীতি</p>
+    </div>
+
+    <div class="c-card" data-tag="gr"><span class="c-tag">পর্যবেক্ষণ-প্রমাণ</span>
+      <h3>মাধ্যাকর্ষণীয় আলোক-বিচ্যুতি</h3>
+      <p class="c-en">Gravitational Light Bending</p>
+      <p class="c-def">বিশাল ভরের পাশ দিয়ে যাওয়া আলোর পথ বেঁকে যায়। সূর্যের পাশে তারার আলো ১.৭৫" বিচ্যুত। ১৯১৯-এর এডিংটনের সূর্যগ্রহণে পরীক্ষায় সাধারণ আপেক্ষিকতার পক্ষে প্রথম মহাকাশীয় প্রমাণ।</p>
+      <p class="c-thread">অ. ২২-এ সমতুল্যতার নীতি থেকে পূর্বাভাস। App III-এ ১৯১৯-এর সূর্যগ্রহণের ফলাফল। আজ মাধ্যাকর্ষণীয় লেন্সিং — সম্পূর্ণ গ্যালাক্সি ‘লেন্স’ হিসেবে কাজ করে।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 22</span><span class="ch-pill">App III</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> সমতুল্যতার নীতি · জিওডেসিক · বুধের পেরিহিলিয়ন</p>
+    </div>
+
+    <div class="c-card" data-tag="gr"><span class="c-tag">পর্যবেক্ষণ-প্রমাণ</span>
+      <h3>বুধের পেরিহিলিয়ন-অগ্রগতি</h3>
+      <p class="c-en">Perihelion Precession of Mercury</p>
+      <p class="c-def">বুধের কক্ষপথের নিকটতম-সূর্য-বিন্দুর ধীর সরণ — শতাব্দীতে ৫৭৪", যার ৪৩" নিউটনীয় হিসেবে অব্যাখ্যেয়। আইনস্টাইনের ক্ষেত্র-সমীকরণে ঠিক ৪৩" আসে — তত্ত্বের প্রথম মহাজাগতিক বিজয়।</p>
+      <p class="c-thread">অ. ২৯ + App III। আইনস্টাইন ১৯১৫-তে নিজে এই হিসেব করে পরের রাতে ঘুমাতে পারেননি — বললেন “হৃদয় ধক্ ধক্ করছিল।”</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 29</span><span class="ch-pill">App III</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> ক্ষেত্র-সমীকরণ · জিওডেসিক</p>
+    </div>
+
+    <!-- ============== COSMOLOGY ============== -->
+    <div class="c-card" data-tag="cosmo"><span class="c-tag">মহাজাগতিক</span>
+      <h3>সসীম অথচ অসীম মহাবিশ্ব</h3>
+      <p class="c-en">Finite Yet Unbounded Universe</p>
+      <p class="c-def">যেমন গোলকের পৃষ্ঠ — সসীম আয়তন, কিন্তু কোনও সীমানা নেই। মহাবিশ্বের ত্রিমাত্রিক স্থান এমন হতে পারে: সসীম কিন্তু ‘দেয়াল-হীন’। নিউটনীয় অসীম-প্যারাডক্স কেটে যায়।</p>
+      <p class="c-thread">অ. ৩০-এ নিউটনীয় কসমোলজির অসুবিধা। অ. ৩১-এ সমাধান হিসেবে এই প্রস্তাব। অ. ৩২ + App IV-এ ক্ষেত্র-সমীকরণের গাণিতিক সমাধানে।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 30</span><span class="ch-pill">Ch 31</span><span class="ch-pill">Ch 32</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> স্থান-কালের বক্রতা · মহাজাগতিক ধ্রুবক</p>
+    </div>
+
+    <div class="c-card" data-tag="cosmo math"><span class="c-tag">মহাজাগতিক</span>
+      <h3>মহাজাগতিক ধ্রুবক Λ</h3>
+      <p class="c-en">Cosmological Constant</p>
+      <p class="c-def">ক্ষেত্র-সমীকরণে অতিরিক্ত পদ — Λ g_μν। ১৯১৭-তে আইনস্টাইন একটি স্ট্যাটিক মহাবিশ্ব পেতে যোগ করেন। পরে হাবলের প্রসারণ-আবিষ্কারে ‘সবচেয়ে বড় ভুল’ বলে বাদ দেন। ১৯৯৮-এ ফিরে এসেছে — গাঢ় শক্তির রূপে।</p>
+      <p class="c-thread">অ. ৩২-এ প্রবর্তন। App IV-এ আরও বিশদ। আজ আধুনিক মহাকাশতত্ত্বের কেন্দ্রে — মহাবিশ্বের প্রসারণ-ত্বরণ ব্যাখ্যা করতে।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 32</span><span class="ch-pill">App IV</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> ক্ষেত্র-সমীকরণ · গাঢ় শক্তি · সসীম মহাবিশ্ব</p>
+    </div>
+
+    <div class="c-card" data-tag="cosmo"><span class="c-tag">মহাজাগতিক</span>
+      <h3>হাবলের প্রসারণ</h3>
+      <p class="c-en">Hubble Expansion</p>
+      <p class="c-def">১৯২৯-এ এডউইন হাবলের পর্যবেক্ষণ — দূরবর্তী গ্যালাক্সি আমাদের থেকে যত দূর, তত দ্রুত সরে যাচ্ছে। মহাবিশ্ব প্রসারমাণ। আইনস্টাইনের স্ট্যাটিক-মহাবিশ্ব ধারণা ভেঙে পড়ে।</p>
+      <p class="c-thread">App IV-এ স্বীকৃত — আইনস্টাইন বলেন: ‘সাম্প্রতিক পর্যবেক্ষণ ... মহাবিশ্ব আদৌ স্ট্যাটিক নয়।’ এই স্বীকৃতি থেকেই মহাবিস্ফোরণ তত্ত্বের পথ।</p>
+      <div class="c-meta">
+        <span class="ch-pill">App IV</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> মহাজাগতিক ধ্রুবক · মহাবিস্ফোরণ · গাঢ় শক্তি</p>
+    </div>
+
+    <!-- ============== MATH BACKBONE ============== -->
+    <div class="c-card" data-tag="math gr"><span class="c-tag">গণিত-পরিসর</span>
+      <h3>গসীয় স্থানাঙ্ক</h3>
+      <p class="c-en">Gaussian Co-ordinates</p>
+      <p class="c-def">বাঁকা পৃষ্ঠ বা মাল্টি-ডাইমেনশনাল মহাকাশে — যেখানে ইউক্লিডীয় (x, y, z) আঁকা যায় না — যেকোনও দু-পরিবার বাঁকা রেখা দিয়ে বিন্দু লেবেল করার পদ্ধতি। কার্ল গসের আবিষ্কার (১৮২৭)।</p>
+      <p class="c-thread">অ. ২৫-এ সংজ্ঞা ও ds²-এর সূত্র। অ. ২৭-এ স্থান-কালের জন্য সাধারণীকৃত। সাধারণ আপেক্ষিকতার গণিত এই কাঠামোতেই দাঁড়িয়ে।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 25</span><span class="ch-pill">Ch 27</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> মেট্রিক টেন্‌সর · স্থান-কালের বক্রতা · অ-ইউক্লিডীয় জ্যামিতি</p>
+    </div>
+
+    <div class="c-card" data-tag="math sr"><span class="c-tag">গণিত-পরিসর</span>
+      <h3>লরেন্‌ৎস ফ্যাক্টর γ</h3>
+      <p class="c-en">Lorentz Factor</p>
+      <p class="c-def">γ = 1/√(1 − v²/c²)। লরেন্‌ৎস রূপান্তরের কেন্দ্রীয় ফ্যাক্টর। v=০ → γ=১ (পুরোনো বলবিদ্যা); v→c → γ→∞। দৈর্ঘ্য সংকোচন, কাল স্ফীতি, ভর-বৃদ্ধি সবেরই পরিমাপক।</p>
+      <p class="c-thread">অ. ১১-এ লরেন্‌ৎস রূপান্তরের সঙ্গে। অ. ১২-এ ভৌত পরিণাম। অ. ১৫-এ ভর-বৃদ্ধিতে। App I-এ পূর্ণ ব্যুৎপত্তি।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 11</span><span class="ch-pill">Ch 12</span><span class="ch-pill">Ch 15</span><span class="ch-pill">App I</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> লরেন্‌ৎস রূপান্তর · দৈর্ঘ্য সংকোচন · কাল স্ফীতি</p>
+    </div>
+
+    <div class="c-card" data-tag="math sr"><span class="c-tag">গণিত-পরিসর</span>
+      <h3>স্থান-কাল ব্যবধান ds²</h3>
+      <p class="c-en">Spacetime Interval</p>
+      <p class="c-def">দুটি ঘটনার মধ্যকার অপরিবর্তনীয় গাণিতিক ‘দূরত্ব’: ds² = −c²dt² + dx² + dy² + dz²। বিশেষ আপেক্ষিকতায় সব জড় ফ্রেমে সমান। সাধারণ আপেক্ষিকতায় ds² = g_μν dxᵘ dxᵛ — মেট্রিক বদলায়।</p>
+      <p class="c-thread">অ. ১৭ + App II-এ মিনকভস্কির আকারে। অ. ২৬-এ ইউক্লিডীয় ৪-D-তে। অ. ২৭-এ বাঁকা স্থান-কালে g_μν-নির্ভর হয়ে।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 17</span><span class="ch-pill">Ch 26</span><span class="ch-pill">Ch 27</span><span class="ch-pill">App II</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> মিনকভস্কি স্থান · মেট্রিক টেন্‌সর · বিশ্বরেখা</p>
+    </div>
+
+    <div class="c-card" data-tag="math"><span class="c-tag">গণিত-পরিসর</span>
+      <h3>টেন্‌সর</h3>
+      <p class="c-en">Tensor</p>
+      <p class="c-def">গাণিতিক বস্তু — সংখ্যা, ভেক্টর, ম্যাট্রিক্সের সাধারণীকরণ। স্থানাঙ্ক-রূপান্তরে নির্দিষ্ট নিয়মে বদলায়। সাধারণ আপেক্ষিকতার সমস্ত সমীকরণ টেন্‌সর-ভাষায় লেখা — এতেই সাধারণ সমঋণতা স্বাভাবিকভাবে পূরিত।</p>
+      <p class="c-thread">অ. ২৮-এ প্রবেশ। অ. ২৯-এর ক্ষেত্র-সমীকরণ: R_μν, g_μν, T_μν — সবই দ্বিতীয়-পদক্রম টেন্‌সর। কোয়ান্টাম ফিল্ড থিয়োরিতেও কাঠামো।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 28</span><span class="ch-pill">Ch 29</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> মেট্রিক টেন্‌সর · সাধারণ সমঋণতা · পদার্থ-শক্তি টেন্‌সর</p>
+    </div>
+
+    <div class="c-card" data-tag="foundation"><span class="c-tag">ভিত্তি</span>
+      <h3>প্রায়-দৃঢ় বস্তু</h3>
+      <p class="c-en">Practically Rigid Body</p>
+      <p class="c-def">যে বস্তুর আকার ও আয়তন সাধারণ পরিস্থিতিতে কার্যত অপরিবর্তিত। আইনস্টাইনের কাছে এটি জ্যামিতিকে পদার্থবিদ্যার সঙ্গে যোগ করার সেতু — দূরত্ব মাপার ভৌত উপায়।</p>
+      <p class="c-thread">অ. ১-এ জ্যামিতিকে পদার্থবিদ্যা বানানোর হাতিয়ার। অ. ২-এ স্থানাঙ্ক-নির্ণয়ের ভিত্তি। অ. ১০-এ আপেক্ষিকতায় এই ‘দৃঢ়’তাও সীমাবদ্ধ — চলন্ত ফ্রেমে দণ্ড সংকুচিত।</p>
+      <div class="c-meta">
+        <span class="ch-pill">Ch 1</span><span class="ch-pill">Ch 2</span><span class="ch-pill">Ch 10</span>
+      </div>
+      <p class="c-related"><strong>সংলগ্ন:</strong> নির্দেশ-বস্তু · মাপ-দণ্ড · দৈর্ঘ্য সংকোচন</p>
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+  const chips = document.querySelectorAll('.c-chip');
+  const cards = document.querySelectorAll('.c-card');
+  chips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      chips.forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+      const tag = chip.dataset.tag;
+      cards.forEach(card => {
+        const tags = (card.dataset.tag || '').split(' ');
+        const show = (tag === 'all') || tags.includes(tag);
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  });
+</script>
+
+</body>
+</html>

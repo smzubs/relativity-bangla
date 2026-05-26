@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>শব্দকোষ — আইনস্টাইনের আপেক্ষিকতা</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body { padding: 0; }
+    .content { margin-left: 0; padding: 64px 24px 120px; max-width: 880px; margin: 0 auto; }
+    .sidebar, .menu-toggle, .progress-bar, .fab-top { display: none !important; }
+    .glos-back {
+      display: inline-block; margin-bottom: 32px;
+      font-family: var(--font-bn); font-size: 14px;
+      color: var(--text-secondary); text-decoration: none;
+      padding: 8px 16px; border: 1px solid var(--hairline-strong);
+      border-radius: 100px;
+    }
+    .glos-back:hover { color: var(--accent-gold); border-color: var(--accent-gold-dim); }
+    h1.glos-title {
+      font-family: var(--font-bn); font-size: 44px;
+      color: var(--accent-gold); margin: 0 0 6px;
+    }
+    .glos-subtitle {
+      font-family: var(--font-en); font-style: italic;
+      color: var(--text-muted); margin: 0 0 48px;
+    }
+    .glos-grid { display: grid; gap: 14px; }
+    .glos-entry {
+      padding: 22px 26px;
+      background: var(--bg-card);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius);
+    }
+    .glos-entry .term-bn {
+      font-family: var(--font-bn);
+      font-size: 22px; font-weight: 600;
+      color: var(--text-bangla);
+      margin: 0 0 4px;
+    }
+    .glos-entry .term-en {
+      font-family: var(--font-en);
+      font-style: italic;
+      color: var(--accent-gold-dim);
+      margin: 0 0 12px;
+      font-size: 15px;
+    }
+    .glos-entry .definition {
+      font-family: var(--font-bn);
+      color: var(--text-primary);
+      line-height: 1.8;
+      margin: 0 0 8px;
+    }
+    .glos-entry .source {
+      font-family: var(--font-ui);
+      font-size: 11px;
+      color: var(--text-muted);
+      letter-spacing: 0.06em;
+    }
+    .glos-empty {
+      color: var(--text-muted);
+      font-family: var(--font-bn);
+      padding: 32px;
+      border: 1px dashed var(--hairline-strong);
+      border-radius: var(--radius);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+<main class="content">
+  <a class="glos-back" href="index.html">← সূচিপত্রে ফিরুন</a>
+  <h1 class="glos-title">শব্দকোষ</h1>
+  <p class="glos-subtitle">Glossary · Terms with their English originals</p>
+  <div class="glos-grid" id="glosGrid"></div>
+</main>
+<script>
+  function el(tag, cls, text) {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+
+  fetch('glossary.json').then(r => r.json()).then(data => {
+    const grid = document.getElementById('glosGrid');
+    for (const e of Object.values(data)) {
+      const card = el('div', 'glos-entry');
+      card.append(
+        el('h2', 'term-bn', e.bn),
+        el('p',  'term-en', e.en),
+        el('p',  'definition', e.definition_bn),
+        el('p',  'source', 'প্রথম উল্লেখ · ' + e.first_appears)
+      );
+      grid.append(card);
+    }
+  }).catch(() => {
+    const grid = document.getElementById('glosGrid');
+    grid.append(el('div', 'glos-empty',
+      'glossary.json লোড হয়নি — সরাসরি file:// থেকে দেখলে fetch বন্ধ থাকে। ' +
+      'একটি লোকাল সার্ভার চালান: python3 -m http.server'));
+  });
+</script>
+</body>
+</html>

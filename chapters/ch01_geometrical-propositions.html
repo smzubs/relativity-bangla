@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ১ — Physical Meaning of Geometrical Propositions · আলবার্ট আইনস্টাইন · বাংলা।">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+  <div class="book-info">
+    <div class="book-icon">⚛️</div>
+    <h2>আপেক্ষিকতা</h2>
+    <p class="book-author">Albert Einstein · 1916</p>
+  </div>
+
+  <div class="sidebar-label">সূচিপত্র</div>
+  <ul class="chapter-list">
+    <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+
+    <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+    <li><a class="active" href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+    <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়ম</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৮</span><span>পদার্থবিদ্যায় 'সময়'</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+
+    <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+    <li><a class="pending" href="#"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+
+    <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+    <li><a class="pending" href="#"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+
+    <li class="part-heading">পরিশিষ্ট</li>
+    <li><a class="pending" href="#"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+  </ul>
+
+  <div class="reading-stats">
+    <div class="stat-row"><span>অধ্যায় সম্পন্ন</span><b>৩ / ৩৭</b></div>
+    <div class="stat-row"><span>আনুমানিক সময়</span><b>৪ মিনিট</b></div>
+  </div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part I · §1</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">I</div>
+      <h1 class="chapter-title">জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</h1>
+      <p class="chapter-title-en">Physical Meaning of Geometrical Propositions</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+
+      <p class="para-bangla">
+        এই বই যাঁরা পড়ছেন, তাঁদের অধিকাংশই ছাত্রজীবনে <span class="term">ইউক্লিডের জ্যামিতির <span class="en">(Euclid's geometry)</span></span> সেই মহিমান্বিত প্রাসাদের সঙ্গে পরিচিত হয়েছেন; এবং আপনাদের মনে আছে — সম্ভবত ভালোবাসার চেয়ে শ্রদ্ধাই বেশি ছিল সেখানে — সেই বিশাল কাঠামোর উঁচু সিঁড়িতে কর্তব্যনিষ্ঠ শিক্ষকেরা আপনাদের ঘণ্টার পর ঘণ্টা ছুটিয়ে বেড়িয়েছিলেন। সেই অতীত অভিজ্ঞতার কারণেই, এই বিজ্ঞানের সবচেয়ে দূর-দূরান্তের কোনও প্রস্তাবনাকেও যদি কেউ মিথ্যা বলে ঘোষণা করেন, আপনি তাঁর দিকে নিশ্চয়ই অবজ্ঞার দৃষ্টিতে তাকাবেন। কিন্তু এই গর্বিত নিশ্চয়তার অনুভূতি হয়তো মুহূর্তেই উবে যেত, যদি কেউ আপনাকে জিজ্ঞেস করতেন: <em>“আচ্ছা, ‘এই প্রস্তাবনাগুলো সত্য’ — এই কথা বলে আপনি ঠিক কী বোঝাচ্ছেন?”</em> এই প্রশ্নটির ওপরই একটু চিন্তা করা যাক।
+      </p>
+
+      <p class="para-bangla">
+        জ্যামিতি (Geometry) যাত্রা শুরু করে কিছু ধারণা নিয়ে — যেমন <span class="term">‘সমতল’ <span class="en">(plane)</span></span>, <span class="term">‘বিন্দু’ <span class="en">(point)</span></span>, <span class="term">‘সরলরেখা’ <span class="en">(straight line)</span></span> — এই ধারণাগুলোর সঙ্গে আমরা কম-বেশি সুনির্দিষ্ট কিছু চিন্তা যুক্ত করতে পারি; আর কিছু সরল প্রস্তাবনা নিয়ে — যাদের বলা হয় <span class="term">স্বতঃসিদ্ধ <span class="en">(axioms)</span></span> — এই ধারণাগুলোর জোরে আমরা স্বভাবতই এদের ‘সত্য’ বলে মেনে নিতে রাজি। তারপর এক যৌক্তিক প্রক্রিয়ার ভিত্তিতে — যে প্রক্রিয়ার ন্যায্যতা মেনে নিতে আমরা নিজেদের বাধ্য বোধ করি — বাকি সমস্ত প্রস্তাবনাকে স্বতঃসিদ্ধগুলো থেকে উদ্ভূত হিসেবে দেখানো হয়, অর্থাৎ <em>প্রমাণ</em> করা হয়। একটি প্রস্তাবনা তখনই সঠিক (‘সত্য’) — যখন তা স্বীকৃত পদ্ধতিতে স্বতঃসিদ্ধ থেকে উদ্ভূত। সুতরাং পৃথক পৃথক জ্যামিতিক প্রস্তাবনার ‘সত্যতা’-র প্রশ্ন গিয়ে দাঁড়ায় স্বতঃসিদ্ধগুলোর ‘সত্যতা’-র প্রশ্নে। কিন্তু বহুদিন আগে থেকেই এ-কথা জানা — এই শেষ প্রশ্নের উত্তর কেবল যে জ্যামিতির পদ্ধতিতে দেওয়া যায় না তা-ই নয়, প্রশ্নটি নিজেই সম্পূর্ণ অর্থহীন। আমরা জিজ্ঞেস করতে পারি না — ‘দুটি বিন্দুর মধ্য দিয়ে কেবল একটিই সরলরেখা যায়’ — এ-কথাটি কি সত্য? আমরা শুধু বলতে পারি, <span class="term">ইউক্লিডীয় জ্যামিতি <span class="en">(Euclidean geometry)</span></span> এমন কিছু বস্তু নিয়ে কাজ করে যাদের নাম ‘সরলরেখা’, এবং প্রতিটি সরলরেখার সঙ্গে এই বৈশিষ্ট্যটি জুড়ে দেওয়া আছে — তার ওপর অবস্থিত দুটি বিন্দু দিয়েই সেটি অনন্যভাবে নির্ধারিত হয়। ‘সত্য’ ধারণাটি বিশুদ্ধ জ্যামিতির কথার সঙ্গে ঠিকঠাক মেলে না — কারণ ‘সত্য’ শব্দ দিয়ে শেষ পর্যন্ত আমরা সবসময়ই কোনও ‘বাস্তব’ বস্তুর সঙ্গে সঙ্গতি বোঝাই; কিন্তু জ্যামিতি কখনও তার ধারণাগুলোর সঙ্গে অভিজ্ঞতা-জগতের বস্তুর সম্পর্ক নিয়ে মাথা ঘামায় না — কেবল এই ধারণাগুলোর নিজেদের মধ্যে যৌক্তিক সংযোগ নিয়ে ভাবে।
+      </p>
+
+      <div class="simple-words">
+        <p>‘সরলরেখা’-র মতো ধারণাগুলো সত্য কি না — এই প্রশ্নই জ্যামিতির ভেতরে অর্থহীন। জ্যামিতি কেবল দেখায় ধারণাগুলো নিজেদের মধ্যে কীভাবে যৌক্তিকভাবে জোড়া; সেগুলো বাস্তবে মিলবে কি না — সে প্রশ্ন জ্যামিতির এক্তিয়ারে পড়ে না।</p>
+      </div>
+
+      <p class="para-bangla">
+        তবু কেন আমরা জ্যামিতির প্রস্তাবনাগুলোকে ‘সত্য’ বলতে বাধ্য বোধ করি — সেটা বোঝা কঠিন নয়। জ্যামিতিক ধারণাগুলো প্রকৃতির কম-বেশি নিখুঁত বস্তুর সঙ্গে মিলে যায়; আর সেই বস্তুগুলোই, নিঃসন্দেহে, এই ধারণাগুলোর জন্ম দেওয়ার একমাত্র কারণ। তবু জ্যামিতির এই পথ থেকে নিজেকে দূরে রাখা উচিত — যাতে তার কাঠামো সর্বোচ্চ সম্ভাব্য যৌক্তিক ঐক্য পেতে পারে। উদাহরণস্বরূপ, কোনও <span class="term">প্রায়-দৃঢ় বস্তুর <span class="en">(practically rigid body)</span></span> ওপরে চিহ্নিত দুটি অবস্থানের মাঝের ব্যবধানকে <span class="term">‘দূরত্ব’ <span class="en">(distance)</span></span> হিসেবে দেখার যে অভ্যাস — সেটি আমাদের চিন্তায় গভীরভাবে গেঁথে গেছে। আরও — তিনটি বিন্দুকে আমরা একটি সরলরেখায় অবস্থিত বলে গণ্য করতে অভ্যস্ত, যদি উপযুক্ত পর্যবেক্ষণ-স্থান বেছে এক চোখে দেখলে তাদের আপাত অবস্থানগুলো একসঙ্গে মিলে যায়।
+      </p>
+
+      <p class="para-bangla">
+        এখন চিন্তার এই অভ্যাস অনুসরণ করে যদি আমরা ইউক্লিডীয় জ্যামিতির প্রস্তাবনাগুলোর সঙ্গে একটিমাত্র অতিরিক্ত প্রস্তাবনা যোগ করি — যে, কোনও প্রায়-দৃঢ় বস্তুর ওপরের দুটি বিন্দু সবসময় একই দূরত্বের (রেখা-অন্তরালের) সঙ্গে সম্পর্কিত, বস্তুটির অবস্থান যেভাবেই বদলাই না কেন — তাহলে ইউক্লিডীয় জ্যামিতির প্রস্তাবনাগুলো নিজেদের রূপান্তরিত করে দাঁড়ায় প্রায়-দৃঢ় বস্তুগুলোর সম্ভাব্য আপেক্ষিক অবস্থান সম্পর্কিত প্রস্তাবনায়।<sup><a href="#fn1" id="fnref1">১</a></sup> এইভাবে পরিপূরিত জ্যামিতিকে এখন থেকে <strong>পদার্থবিদ্যার একটি শাখা</strong> হিসেবেই ধরা উচিত। এইভাবে ব্যাখ্যা করা জ্যামিতিক প্রস্তাবনাগুলোর ‘সত্যতা’ সম্পর্কে এখন আমরা যথার্থভাবেই প্রশ্ন তুলতে পারি — কারণ এখন জিজ্ঞেস করার অধিকার আমাদের আছে যে, যে বাস্তব বস্তুগুলোকে আমরা জ্যামিতিক ধারণার সঙ্গে যুক্ত করেছি, এই প্রস্তাবনাগুলো তাদের ক্ষেত্রে খাটে কি না। কম-নিখুঁত ভাষায় বললে: এই অর্থে কোনও জ্যামিতিক প্রস্তাবনার ‘সত্যতা’ মানে — রুলার ও কম্পাস দিয়ে কোনও নির্মাণে সেটি বৈধ থাকে কি না।
+      </p>
+
+      <div class="simple-words">
+        <p>এই অতিরিক্ত শর্ত যোগ করার পর — যে দৃঢ় বস্তুর দুটি বিন্দু সব সময় একই দূরত্বে থাকে — জ্যামিতি আর বিমূর্ত গণিত নয়, পদার্থবিদ্যার অংশ হয়ে যায়। এবার তার প্রস্তাবনাগুলোর ‘সত্যতা’ সম্পর্কে প্রশ্ন তোলা অর্থপূর্ণ, কারণ এদের রুলার-কম্পাসে যাচাই করা যায়।</p>
+      </div>
+
+      <p class="para-bangla">
+        নিঃসন্দেহে, এই অর্থে জ্যামিতিক প্রস্তাবনাগুলোর ‘সত্যতা’-র বিশ্বাস আসলে বেশ অসম্পূর্ণ অভিজ্ঞতার উপর প্রতিষ্ঠিত। আপাতত আমরা জ্যামিতিক প্রস্তাবনাগুলোর ‘সত্যতা’ মেনে নিচ্ছি; পরে — সাধারণ আপেক্ষিকতা তত্ত্বে গিয়ে — দেখা যাবে এই ‘সত্যতা’ সীমাবদ্ধ, এবং সেই সীমাবদ্ধতার পরিসর আমরা বিচার করব।
+      </p>
+
+      <div class="chapter-end-mark">⁂</div>
+
+      <div class="footnotes">
+        <h3>টীকা</h3>
+        <ol>
+          <li id="fn1">এ থেকে দেখা যায়, সরলরেখার সঙ্গেও একটি প্রাকৃতিক বস্তু যুক্ত হয়। কোনও দৃঢ় বস্তুর ওপরের তিনটি বিন্দু A, B এবং C তখনই একটি সরলরেখায় থাকবে, যখন A এবং C বিন্দু দেওয়া থাকলে B-কে এমনভাবে বেছে নেওয়া হয় যে AB ও BC দূরত্বের যোগফল যতটা সম্ভব ছোট হয়। বর্তমান প্রয়োজনে এই অসম্পূর্ণ ইঙ্গিতটুকুই যথেষ্ট। <a href="#fnref1" aria-label="ফিরে যান">↩</a></li>
+        </ol>
+      </div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch00_preface.html">← ভূমিকা</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch02_coordinate-system.html">অধ্যায় ২ →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ১ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  // Mark Ch1 as read for the index progress meter
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch01_geometrical-propositions'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

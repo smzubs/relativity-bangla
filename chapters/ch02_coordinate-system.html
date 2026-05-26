@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>স্থানাঙ্ক পদ্ধতি — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ২ — The System of Co-ordinates · আলবার্ট আইনস্টাইন · বাংলা।">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    .refinement-list {
+      margin: 1.6em 0;
+      padding: 22px 26px 14px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--hairline);
+      border-radius: 4px;
+      counter-reset: refine;
+      list-style: none;
+    }
+    .refinement-list li {
+      position: relative;
+      padding-left: 38px;
+      margin-bottom: 14px;
+      line-height: 1.85;
+      color: var(--text-bangla);
+    }
+    .refinement-list li::before {
+      counter-increment: refine;
+      content: "(" counter(refine, lower-alpha) ")";
+      position: absolute;
+      left: 0; top: 0;
+      font-family: var(--font-en);
+      font-style: italic;
+      color: var(--accent-burgundy);
+      font-weight: 600;
+      font-size: 17px;
+    }
+  </style>
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+  <div class="book-info">
+    <div class="book-icon">⚛️</div>
+    <h2>আপেক্ষিকতা</h2>
+    <p class="book-author">Albert Einstein · 1916</p>
+  </div>
+
+  <div class="sidebar-label">সূচিপত্র</div>
+  <ul class="chapter-list">
+    <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+
+    <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+    <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+    <li><a class="active" href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+    <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়ম</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৮</span><span>পদার্থবিদ্যায় 'সময়'</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+
+    <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+    <li><a class="pending" href="#"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+
+    <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+    <li><a class="pending" href="#"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+
+    <li class="part-heading">পরিশিষ্ট</li>
+    <li><a class="pending" href="#"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+  </ul>
+
+  <div class="reading-stats">
+    <div class="stat-row"><span>অধ্যায় সম্পন্ন</span><b>৩ / ৩৭</b></div>
+    <div class="stat-row"><span>আনুমানিক সময়</span><b>৪ মিনিট</b></div>
+  </div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part I · §2</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">II</div>
+      <h1 class="chapter-title">স্থানাঙ্ক পদ্ধতি</h1>
+      <p class="chapter-title-en">The System of Co-ordinates</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+
+      <p class="para-bangla">
+        আগের অধ্যায়ে দূরত্বের যে ভৌত ব্যাখ্যা ইঙ্গিতে এসেছিল, সেই ভিত্তিতেই এবার মাপজোক দিয়ে কোনও দৃঢ় বস্তুর ওপরের দুটি বিন্দুর মধ্যকার দূরত্ব নির্ণয় করা যায়। এর জন্য চাই একটি <span class="term">‘দূরত্ব’ — মান-দণ্ড <span class="en">(rod S)</span></span>, যেটি একবারই বেছে নিয়ে চিরকালের জন্য আদর্শ হিসেবে ব্যবহার করা হবে। এখন যদি A আর B কোনও দৃঢ় বস্তুর দুটি বিন্দু হয়, জ্যামিতির নিয়মে আমরা তাদের জোড়া রেখাটি আঁকতে পারি; তারপর A থেকে শুরু করে S-কে একবার-দু’বার-তিনবার করে চিহ্নিত করতে করতে B পর্যন্ত পৌঁছাই। এই বার-গোনার সংখ্যাই হলো AB-এর সংখ্যামাপ। সমস্ত দৈর্ঘ্য-মাপের ভিত্তি এটাই।<sup><a href="#fn1" id="fnref1">১</a></sup>
+      </p>
+
+      <div class="simple-words">
+        <p>যে কোনও দৈর্ঘ্য মাপা মানে — তুমি কেবল গুনছো, তোমার আদর্শ দণ্ডটি ঐ ব্যবধানে কতবার বসে।</p>
+      </div>
+
+      <p class="para-bangla">
+        স্থানের কোনও দৃশ্যকে বা কোনও বস্তুর অবস্থানকে বর্ণনা করার মূল কাজটি সবসময় একই — কোনও দৃঢ় বস্তুর (<span class="term">নির্দেশ-বস্তু <span class="en">(body of reference)</span></span>) কোন বিন্দুর সঙ্গে সেই ঘটনা বা বস্তু মিলে যাচ্ছে, সেটা বলা। এ-কথা শুধু বিজ্ঞানের নয়, প্রতিদিনের জীবনেরও। <em>‘টাইমস স্কয়ার, নিউ ইয়র্ক’</em><sup><a href="#fnA" id="fnrefA">[ক]</a></sup> — এই স্থান-বর্ণনাটিকে যদি ভাঙি, পাই: পৃথিবীটাই হলো সেই দৃঢ় বস্তু যার সাপেক্ষে স্থানটি বলা হচ্ছে; ‘টাইমস স্কয়ার, নিউ ইয়র্ক’ হলো একটি সুনির্দিষ্ট বিন্দু, যাকে নাম দেওয়া হয়েছে — আর যে বিন্দুর সঙ্গে ঘটনাটি স্থানে মিলে যায়।<sup><a href="#fn2" id="fnref2">২</a></sup>
+      </p>
+
+      <p class="para-bangla">
+        স্থান বলার এই আদি পদ্ধতিটি কেবল দৃঢ় বস্তুর পৃষ্ঠতলের অবস্থানগুলোর জন্য খাটে; তাও আবার — সেই পৃষ্ঠতলে এমন বিন্দু থাকা চাই যেগুলো একে-অপর থেকে আলাদা করে চেনা যায়। কিন্তু এই দুই সীমা থেকে নিজেদের আমরা মুক্ত করতে পারি — অবস্থান-বর্ণনার মূল ধারণাটিতে কোনও বদল না ঘটিয়েই। ধরা যাক, টাইমস স্কয়ারের ওপর একটি মেঘ ভাসছে। পৃথিবীর পৃষ্ঠের সাপেক্ষে তার অবস্থান নির্ণয় করতে, স্কয়ারে একটি দণ্ড লম্বভাবে দাঁড় করিয়ে দিই — এমনভাবে যে সেটি মেঘ পর্যন্ত পৌঁছায়। সেই দণ্ডের দৈর্ঘ্য আদর্শ মাপ-দণ্ডে মেপে, দণ্ডের গোড়ার অবস্থানের সঙ্গে মিলিয়ে দিলেই — পুরো অবস্থান-বর্ণনা সম্পূর্ণ। এই উদাহরণ থেকেই দেখা যায়, অবস্থান-ধারণাকে কীভাবে আরও পরিশীলিত করা যায়।
+      </p>
+
+      <ol class="refinement-list">
+        <li>যে দৃঢ় বস্তুকে নির্দেশ-বস্তু ধরছি, তাকে কল্পনায় এমনভাবে সম্পূর্ণ করে নিচ্ছি — যাতে আমাদের লক্ষ্য-বস্তুটি (যেটির অবস্থান চাই) সেই সম্পূর্ণ করা দৃঢ় বস্তুর কোনও বিন্দুতে গিয়ে পৌঁছায়।</li>
+        <li>বস্তুর অবস্থান বলতে গিয়ে চিহ্নিত নাম-বিন্দুর বদলে একটি সংখ্যা ব্যবহার করছি (এ-ক্ষেত্রে দণ্ডের দৈর্ঘ্য — মাপ-দণ্ডে মাপা)।</li>
+        <li>মেঘের উচ্চতার কথা আমরা বলি — এমনকি যখন সত্যি সত্যি কোনও দণ্ড দাঁড় করানো হয়নি। মাটির বিভিন্ন স্থান থেকে মেঘকে চাক্ষুষ পর্যবেক্ষণ করে, আলো-সঞ্চারণের ধর্মগুলো হিসেবে নিয়ে আমরা গণনা করি — মেঘ পর্যন্ত পৌঁছাতে দণ্ডটির কত দৈর্ঘ্য লাগত।</li>
+      </ol>
+
+      <p class="para-bangla">
+        এই বিচার থেকে দেখা যায় — অবস্থান-বর্ণনায় সংখ্যা-মাপ দিয়ে যদি নিজেদের সেই নির্দেশ-বস্তুর গায়ে চিহ্নিত (নাম-সহ) বিন্দুর উপস্থিতি থেকে স্বাধীন করা যায়, তবে কাজটা অনেক সরল হয়। মাপজোকের পদার্থবিদ্যায় এই কাজটি করা হয় <strong>কার্তেসীয় স্থানাঙ্ক ব্যবস্থা <span style="font-family:var(--font-en); font-style:italic; font-weight:400;">(Cartesian system of co-ordinates)</span></strong> প্রয়োগ করে।
+      </p>
+
+      <p class="para-bangla">
+        এই ব্যবস্থা গঠিত হয় পরস্পর-লম্ব তিনটি সমতল-পৃষ্ঠ নিয়ে, যেগুলো একটি দৃঢ় বস্তুর গায়ে শক্তভাবে আঁটা থাকে। এই স্থানাঙ্ক-ব্যবস্থার সাপেক্ষে কোনও ঘটনার স্থান (মূলত) নির্ধারিত হয় তিনটি সংখ্যা দিয়ে — সেই ঘটনার স্থান থেকে ওই তিনটি সমতলে নামানো তিনটি লম্বের দৈর্ঘ্য, অর্থাৎ <span class="term">স্থানাঙ্ক <span class="en">(co-ordinates)</span></span> <em>(x, y, z)</em>। দৃঢ় মাপ-দণ্ড দিয়ে ইউক্লিডীয় জ্যামিতির নিয়ম-পদ্ধতি অনুযায়ী একগুচ্ছ ধাপের কাজে এই তিনটি লম্বের দৈর্ঘ্য বের করা যায়।
+      </p>
+
+      <p class="para-bangla">
+        বাস্তবে অবশ্য স্থানাঙ্ক-ব্যবস্থার সেই দৃঢ় পৃষ্ঠতলগুলো হাতে থাকে না; স্থানাঙ্কের মানগুলোও সত্যি সত্যি দৃঢ় দণ্ড দিয়ে নির্মাণ করে বের করা হয় না — পরোক্ষ উপায়ে বের করা হয়। কিন্তু পদার্থবিদ্যা ও জ্যোতির্বিদ্যার ফলাফলগুলো যদি স্বচ্ছ রাখতে হয়, অবস্থান-বর্ণনার ভৌত অর্থ সবসময় উপরের চিন্তার অনুসারেই খুঁজতে হবে।<sup><a href="#fn3" id="fnref3">৩</a></sup>
+      </p>
+
+      <div class="simple-words">
+        <p>কার্তেসীয় ব্যবস্থা মানে — পরস্পর-লম্ব তিনটি দেয়াল কল্পনা করো; কোনও বিন্দুর অবস্থান বলার অর্থ ওই তিনটি দেয়ালের প্রতিটি থেকে তার লম্ব-দূরত্ব বলা। সেই তিনটি দূরত্বই (x, y, z)।</p>
+      </div>
+
+      <p class="para-bangla">
+        সারমর্ম যা পাই তা হলো: <strong>স্থানের যেকোনও ঘটনার বর্ণনায় একটি দৃঢ় বস্তু প্রয়োজন</strong> — যার সাপেক্ষে ঘটনাগুলো ধরা হবে। এই সম্পর্কের একটি অন্তর্নিহিত শর্ত — ‘দূরত্ব’-গুলোর জন্য ইউক্লিডীয় জ্যামিতির নিয়ম খাটে; এবং ‘দূরত্ব’-কে ভৌতভাবে প্রতিনিধিত্ব করে দৃঢ় বস্তুর ওপর দুটি চিহ্নের সমঝোতা।
+      </p>
+
+      <div class="chapter-end-mark">⁂</div>
+
+      <div class="footnotes">
+        <h3>টীকা</h3>
+        <ol>
+          <li id="fn1">এখানে ধরে নেওয়া হয়েছে, মাপের শেষে কিছু বাকি থাকে না — অর্থাৎ মাপটা পূর্ণসংখ্যা হয়। ভাগ-করা মাপ-দণ্ড ব্যবহার করে এই অসুবিধা কাটিয়ে ওঠা যায়; এর জন্য মৌলিকভাবে নতুন কোনও পদ্ধতি দরকার পড়ে না। <a href="#fnref1" aria-label="ফিরে যান">↩</a></li>
+          <li id="fnA"><strong>[ক]</strong> মূল জার্মান লেখায় আইনস্টাইন ব্যবহার করেছিলেন <em>‘Potsdamer Platz, Berlin’</em>। অনুমোদিত ইংরেজি অনুবাদে যোগ করা হয়েছিল <em>‘Trafalgar Square, London’</em>। এই সংস্করণে আমরা ‘টাইমস স্কয়ার, নিউ ইয়র্ক’ ব্যবহার করছি, কারণ আজকের ইংরেজি-ভাষী পাঠকের কাছে সেটাই সর্বাধিক পরিচিত স্থান। — প্রকাশকের টীকা। <a href="#fnrefA" aria-label="ফিরে যান">↩</a></li>
+          <li id="fn2">এখানে ‘স্থানে সমপতন’ (coincidence in space) — এই অভিব্যক্তির অর্থে আরও গভীরে যাওয়ার দরকার নেই। বাস্তব প্রয়োগে এই ধারণা যথেষ্ট সুস্পষ্ট, এবং এ নিয়ে মতানৈক্য হওয়ার সম্ভাবনা প্রায় নেই বললেই চলে। <a href="#fnref2" aria-label="ফিরে যান">↩</a></li>
+          <li id="fn3">এই দৃষ্টিভঙ্গির পরিশীলন ও পরিবর্তন কেবল তখনই দরকার হয়, যখন আমরা সাধারণ আপেক্ষিকতা তত্ত্বের কাছে যাই — যা এই বইয়ের দ্বিতীয় ভাগে আলোচিত। <a href="#fnref3" aria-label="ফিরে যান">↩</a></li>
+        </ol>
+      </div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch01_geometrical-propositions.html">← অধ্যায় ১</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch03_space-time-classical.html">অধ্যায় ৩ →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ২ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch02_coordinate-system'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

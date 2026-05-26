@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ৩ — Space and Time in Classical Mechanics · বাংলা পাঠ-সঙ্গী।">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+  <div class="book-info">
+    <div class="book-icon">⚛️</div>
+    <h2>আপেক্ষিকতা</h2>
+    <p class="book-author">Albert Einstein · 1916</p>
+  </div>
+
+  <div class="sidebar-label">সূচিপত্র</div>
+  <ul class="chapter-list">
+    <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+
+    <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+    <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+    <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+    <li><a class="active" href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়ম</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৮</span><span>পদার্থবিদ্যায় 'সময়'</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+
+    <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+    <li><a class="pending" href="#"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+
+    <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+    <li><a class="pending" href="#"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+
+    <li class="part-heading">পরিশিষ্ট</li>
+    <li><a class="pending" href="#"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+    <li><a class="pending" href="#"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+  </ul>
+
+  <div class="reading-stats">
+    <div class="stat-row"><span>অধ্যায় সম্পন্ন</span><b>৪ / ৩৭</b></div>
+    <div class="stat-row"><span>আনুমানিক সময়</span><b>৩ মিনিট</b></div>
+  </div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part I · §3</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">III</div>
+      <h1 class="chapter-title">ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</h1>
+      <p class="chapter-title-en">Space &amp; Time in Classical Mechanics</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৩ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+
+      <p class="para-bangla">
+        আগের দুই অধ্যায়ে দূরত্ব আর স্থানাঙ্কের ভৌত অর্থ ঠিকঠাক করে নেওয়ার পর আইনস্টাইন এবার ক্লাসিক্যাল বলবিদ্যার (Mechanics) সবচেয়ে চেনা ভাষাটিকেই প্রশ্নের সামনে দাঁড় করান — “কোনও বস্তু সময়ের সঙ্গে স্থানে অবস্থান বদলায়।” বাক্যটি যত সাধারণ মনে হয়, এর ভেতরে লুকিয়ে আছে বেশ ক’টি অনুমান। এই অধ্যায়ে আইনস্টাইন সেই অনুমানগুলো একে একে খুলে দেখাচ্ছেন — যাকে তিনি নিজেই বলছেন “স্বচ্ছতার পবিত্র আত্মার বিরুদ্ধে ভয়ানক পাপ।”
+      </p>
+
+      <div class="passage">
+        <p class="en">The purpose of mechanics is to describe how bodies change their position in space with “time.” I should load my conscience with grave sins against the sacred spirit of lucidity were I to formulate the aims of mechanics in this way, without serious reflection and detailed explanations. Let us proceed to disclose these sins.</p>
+        <p class="bn">বলবিদ্যার উদ্দেশ্য — সময়ের সঙ্গে বস্তু কীভাবে স্থানে নিজের অবস্থান বদলায় তা বর্ণনা করা। গভীর চিন্তা ও বিশদ ব্যাখ্যা ছাড়া যদি এইভাবে বলবিদ্যার লক্ষ্য সাজাই, তবে স্বচ্ছতার পবিত্র আত্মার বিরুদ্ধে আমার বিবেক গুরুতর পাপের বোঝা বহন করবে। আসুন, সেই পাপগুলো এক এক করে ফাঁস করি।</p>
+      </div>
+
+      <p class="para-bangla">
+        প্রথম পাপ — ‘স্থান’ আর ‘অবস্থান’ বলতে আসলে কী বোঝায়, তা স্পষ্ট নয়। এই কথাটিকে চাক্ষুষ করার জন্য আইনস্টাইন আনছেন তাঁর সবচেয়ে বিখ্যাত উদাহরণগুলোর একটি — চলন্ত ট্রেন থেকে ছেড়ে দেওয়া পাথর।
+      </p>
+
+      <div class="passage">
+        <p class="en">I stand at the window of a railway carriage which is travelling uniformly, and drop a stone on the embankment, without throwing it. … I see the stone descend in a straight line. A pedestrian who observes the misdeed from the footpath notices that the stone falls to earth in a parabolic curve. I now ask: Do the “positions” traversed by the stone lie “in reality” on a straight line or on a parabola?</p>
+        <p class="bn">আমি একটি সমানগতির রেলগাড়ির জানালায় দাঁড়িয়ে আছি, এবং কোনও ছুঁড়ে দেওয়া নয় — কেবল হাত থেকে একটি পাথর বাঁধের উপর ছেড়ে দিই। (বাতাসের বাধা না ধরলে) আমি দেখি পাথরটি সরলরেখায় নেমে যাচ্ছে। কিন্তু পায়ে-চলার পথ থেকে আরেকজন পথচারী যিনি এই ‘অপকর্ম’টি দেখছেন, তিনি দেখেন পাথরটি একটি প্যারাবোলিক বক্ররেখায় মাটিতে পড়ছে। আমি এখন প্রশ্ন করি — পাথরটি যে অবস্থানগুলো অতিক্রম করল, সেগুলো ‘আসলে’ কি একটি সরলরেখায় অবস্থিত, নাকি একটি প্যারাবোলায়?
+      </p>
+      </div>
+
+      <div class="simple-words">
+        <p>একই ঘটনা, দুইজন দর্শক, দুই রকম গতিপথ দেখলেন। প্রশ্ন: “আসল” গতিপথ কোনটি? আইনস্টাইনের উত্তর — প্রশ্নটাই ভুলভাবে রাখা।</p>
+      </div>
+
+      <p class="para-bangla">
+        এই প্রশ্নের জবাব দিতে গিয়ে আইনস্টাইন সরাসরি কোপ মারেন ‘স্থান’ শব্দটার গায়ে — যে শব্দ আমরা এতকাল ধরে কোনও স্বাধীন, পটভূমিতে-ভাসমান একটি ‘ক্যানভাস’ হিসেবে কল্পনা করে এসেছি। তাঁর প্রস্তাব: ওই শব্দটি ছেড়ে দাও; বদলে বলো — কোনও <span class="term">নির্দেশ-বস্তুর <span class="en">(body of reference)</span></span> সাপেক্ষে গতি।
+      </p>
+
+      <div class="passage">
+        <p class="en">… we entirely shun the vague word “space,” of which, we must honestly acknowledge, we cannot form the slightest conception, and we replace it by “motion relative to a practically rigid body of reference.”</p>
+        <p class="bn">‘স্থান’ — এই অস্পষ্ট শব্দটিকে আমরা পুরোপুরি এড়িয়ে যাই; সততার সঙ্গে স্বীকার করতেই হবে, এ-শব্দের একটিও স্পষ্ট ধারণা আমরা মনে গড়তে পারি না। এর জায়গায় বরং বলি — “কোনও প্রায়-দৃঢ় নির্দেশ-বস্তুর সাপেক্ষে গতি।”</p>
+      </div>
+
+      <p class="para-bangla">
+        একে অনুসরণ করে এবার পাথরের প্রশ্নটির উত্তর পরিষ্কার। রেলগাড়ির সঙ্গে শক্তভাবে আঁটা একটি স্থানাঙ্ক-ব্যবস্থার সাপেক্ষে পাথরটি সরলরেখায় পড়ছে; কিন্তু মাটির (বাঁধের) সঙ্গে আঁটা স্থানাঙ্ক-ব্যবস্থার সাপেক্ষে সে একই পাথর প্যারাবোলায় পড়ছে। দুটো বর্ণনাই সমান-‘সত্য’ — কারণ <em>সত্যতা</em> বলতে যা বোঝায়, তা সবসময়ই কোনও নির্দেশ-বস্তু-সাপেক্ষ।
+      </p>
+
+      <div class="takeaway">
+        <p>স্বাধীনভাবে অস্তিত্বশীল কোনও <span class="term">গতিপথ <span class="en">(trajectory)</span></span> বলে কিছু নেই — আছে কেবল কোনও-নির্দিষ্ট-নির্দেশ-বস্তুর-সাপেক্ষে গতিপথ।<sup><a href="#fn1" id="fnref1">১</a></sup></p>
+        <p class="en-restate">There is no such thing as an independently existing trajectory, but only a trajectory relative to a particular body of reference.</p>
+      </div>
+
+      <p class="para-bangla">
+        গতির একটি <em>পূর্ণ</em> বর্ণনার জন্য কেবল স্থান-অবস্থান বললেই চলবে না — সময়ের সঙ্গেও তা বাঁধতে হবে। অর্থাৎ গতিপথের প্রতিটি বিন্দুর সঙ্গে বলতে হবে, বস্তু কোন সময়ে সেখানে ছিল। ক্লাসিক্যাল বলবিদ্যা এই প্রয়োজনটি মেটায় একটি সরল ছবি দিয়ে: দুটি অভিন্ন গঠনের ঘড়ি — একটি ট্রেন-জানালার লোকের হাতে, একটি পথচারীর হাতে। দুজনেই নিজ-নিজ নির্দেশ-বস্তুতে পাথরের অবস্থান লক্ষ করেন প্রতিটি ঘড়ি-টিকে। আলোর সঞ্চারণ-বেগ সীমিত হওয়ার কারণে যে সূক্ষ্ম ত্রুটি এসে যায় — এবং এই পরিস্থিতিতে আরও একটি যে অসুবিধা থাকে — সে দু’টোর বিচার পরে আসবে।
+      </p>
+
+      <div class="chapter-end-mark">⁂</div>
+
+      <div class="footnotes">
+        <h3>টীকা</h3>
+        <ol>
+          <li id="fn1">আক্ষরিক অর্থে ‘path-curve’ — সেই বক্ররেখা যার বরাবর বস্তুটি চলে। <a href="#fnref1" aria-label="ফিরে যান">↩</a></li>
+        </ol>
+      </div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch02_coordinate-system.html">← অধ্যায় ২</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <span class="nav-btn next disabled">পরের অধ্যায় →</span>
+      </nav>
+      <div class="folio">— অধ্যায় ৩ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch03_space-time-classical'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

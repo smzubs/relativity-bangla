@@ -1,0 +1,19 @@
+# Working / extraction files — keep local, don't deploy
+extracted_pages.json
+structure.json
+toc.json
+progress.json
+*.py
+__pycache__/
+
+# Vercel
+.vercel
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp

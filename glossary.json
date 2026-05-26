@@ -1,0 +1,445 @@
+{
+  "relativity": {
+    "en": "Relativity",
+    "bn": "আপেক্ষিকতা",
+    "etymology": "ল্যাটিন relativus = 'সম্পর্কিত', 'কারো সাপেক্ষে'।",
+    "definition_bn": "যে নীতি বলে — গতির পরিমাপ সবসময় কোনও না কোনও পর্যবেক্ষকের সাপেক্ষে; কোনও 'নিরপেক্ষ' বিশ্রাম-কাঠামো নেই।",
+    "chapters": ["preface", "ch3", "ch5", "ch9", "ch18"],
+    "first_appears": "ch00_preface"
+  },
+  "principle_of_relativity": {
+    "en": "Principle of Relativity",
+    "bn": "আপেক্ষিকতার নীতি",
+    "definition_bn": "প্রকৃতির আইন সব পর্যবেক্ষক-ফ্রেমে একইভাবে খাটে — সংকীর্ণ অর্থে গ্যালিলীয় ফ্রেমে, সাধারণ অর্থে যেকোনও ফ্রেমে।",
+    "chapters": ["ch5", "ch18"],
+    "first_appears": "ch05"
+  },
+  "special_relativity": {
+    "en": "Special Theory of Relativity",
+    "bn": "বিশেষ আপেক্ষিকতা তত্ত্ব",
+    "definition_bn": "১৯০৫-এ আইনস্টাইন প্রকাশিত — যে তত্ত্বে কেবল গ্যালিলীয় (সমানগতিতে চলমান) ফ্রেমগুলো বিবেচ্য। দুটি স্তম্ভ: আপেক্ষিকতার নীতি ও আলোর-গতি-অপরিবর্তনীয়তা।",
+    "chapters": ["ch5-17"],
+    "first_appears": "ch05"
+  },
+  "general_relativity": {
+    "en": "General Theory of Relativity",
+    "bn": "সাধারণ আপেক্ষিকতা তত্ত্ব",
+    "definition_bn": "১৯১৫-এ আইনস্টাইনের চূড়ান্ত মাধ্যাকর্ষণ-তত্ত্ব — যেখানে মাধ্যাকর্ষণ স্থান-কালের বক্রতা হিসেবে বর্ণিত। যেকোনও ফ্রেমে সমান-প্রযোজ্য।",
+    "chapters": ["ch18-32"],
+    "first_appears": "ch18"
+  },
+  "theoretical_physics": {
+    "en": "Theoretical Physics",
+    "bn": "তাত্ত্বিক পদার্থবিদ্যা",
+    "definition_bn": "পদার্থবিদ্যার সেই শাখা, যা গাণিতিক মডেল ও যুক্তি ব্যবহার করে প্রাকৃতিক ঘটনার ব্যাখ্যা ও পূর্বাভাস তৈরি করে।",
+    "chapters": ["preface"],
+    "first_appears": "ch00_preface"
+  },
+  "boltzmann": {
+    "en": "Ludwig Boltzmann",
+    "bn": "লুডভিগ বোল্ট্‌স্‌মান",
+    "definition_bn": "অস্ট্রিয়ান তাত্ত্বিক পদার্থবিদ (১৮৪৪–১৯০৬); পরিসংখ্যানীয় বলবিদ্যার অন্যতম প্রতিষ্ঠাতা। 'রুচির প্রশ্ন দরজি ও মুচির হাতে' — তাঁর বিখ্যাত উক্তি।",
+    "chapters": ["preface"],
+    "first_appears": "ch00_preface"
+  },
+  "geometry": {
+    "en": "Geometry",
+    "bn": "জ্যামিতি",
+    "etymology": "গ্রিক geo (পৃথিবী) + metria (মাপন)।",
+    "definition_bn": "গণিতের যে শাখা স্থান, আকৃতি, দূরত্ব ও আকৃতিগত সম্পর্ক নিয়ে কাজ করে।",
+    "chapters": ["ch1", "ch24", "ch25"],
+    "first_appears": "ch01"
+  },
+  "euclidean_geometry": {
+    "en": "Euclidean Geometry",
+    "bn": "ইউক্লিডীয় জ্যামিতি",
+    "definition_bn": "প্রাচীন গ্রিক গণিতজ্ঞ ইউক্লিডের পাঁচটি স্বতঃসিদ্ধ থেকে গড়ে ওঠা সমতল ও ত্রিমাত্রিক জ্যামিতি। সমান্তরাল লাইন কখনও মেলে না; ত্রিভুজের কোণযোগ ১৮০°।",
+    "chapters": ["ch1", "ch24", "ch26"],
+    "first_appears": "ch01"
+  },
+  "non_euclidean_geometry": {
+    "en": "Non-Euclidean Geometry",
+    "bn": "অ-ইউক্লিডীয় জ্যামিতি",
+    "definition_bn": "যেখানে ইউক্লিডের পঞ্চম (সমান্তরাল) স্বতঃসিদ্ধ খাটে না — যেমন গোলকের পৃষ্ঠ (এলিপ্টিক্যাল) বা সাডল-পৃষ্ঠ (হাইপার্বোলিক)। সাধারণ আপেক্ষিকতার গণিতের মূল ভিত্তি।",
+    "chapters": ["ch23", "ch24", "ch27"],
+    "first_appears": "ch23"
+  },
+  "axiom": {
+    "en": "Axiom",
+    "bn": "স্বতঃসিদ্ধ",
+    "definition_bn": "এমন প্রস্তাবনা যা প্রমাণ ছাড়াই 'সত্য' বলে গ্রহণ করা হয়; যার ভিত্তিতে বাকি প্রস্তাবনা প্রমাণিত হয়।",
+    "chapters": ["ch1"],
+    "first_appears": "ch01"
+  },
+  "plane": {
+    "en": "Plane",
+    "bn": "সমতল",
+    "definition_bn": "দ্বিমাত্রিক, অসীম-বিস্তৃত, ‘সরল’ পৃষ্ঠ। আদর্শ কাগজের পৃষ্ঠকে কল্পনা করা যায়।",
+    "chapters": ["ch1", "ch2"],
+    "first_appears": "ch01"
+  },
+  "point": {
+    "en": "Point",
+    "bn": "বিন্দু",
+    "definition_bn": "জ্যামিতির সবচেয়ে মৌলিক ধারণা — একটি ‘অবস্থান’, যার মাত্রা নেই।",
+    "chapters": ["ch1", "ch2"],
+    "first_appears": "ch01"
+  },
+  "straight_line": {
+    "en": "Straight Line",
+    "bn": "সরলরেখা",
+    "definition_bn": "দুটি বিন্দু দিয়ে অনন্যভাবে নির্ধারিত, বাঁক-হীন রেখা। ইউক্লিডীয় জ্যামিতির মৌলিক বস্তু।",
+    "chapters": ["ch1", "ch3"],
+    "first_appears": "ch01"
+  },
+  "practically_rigid_body": {
+    "en": "Practically Rigid Body",
+    "bn": "প্রায়-দৃঢ় বস্তু",
+    "definition_bn": "যে বস্তুর আকার ও আয়তন সাধারণ পরিস্থিতিতে অপরিবর্তিত — যেমন ধাতব দণ্ড। আইনস্টাইনের কাছে এটি জ্যামিতিকে পদার্থবিদ্যার সঙ্গে যোগ করার সেতু।",
+    "chapters": ["ch1", "ch2", "ch10"],
+    "first_appears": "ch01"
+  },
+  "distance": {
+    "en": "Distance",
+    "bn": "দূরত্ব",
+    "definition_bn": "দুটি বিন্দুর মাঝের রৈখিক ব্যবধান। আইনস্টাইন এটিকে দৃঢ় বস্তুর ওপর দুটি চিহ্নিত অবস্থানের মাঝের ব্যবধান হিসেবে দেখান।",
+    "chapters": ["ch1", "ch2", "ch10"],
+    "first_appears": "ch01"
+  },
+  "measuring_rod": {
+    "en": "Measuring-Rod / Standard Rod (S)",
+    "bn": "মাপ-দণ্ড / মান-দণ্ড",
+    "definition_bn": "নির্দিষ্ট দৈর্ঘ্যের দৃঢ় দণ্ড, যা আদর্শ হিসেবে একবার বেছে নেওয়া হয়। সব দৈর্ঘ্য-মাপ এটি দিয়ে কতবার মাপা যায় তার গণনা।",
+    "chapters": ["ch2"],
+    "first_appears": "ch02"
+  },
+  "body_of_reference": {
+    "en": "Body of Reference",
+    "bn": "নির্দেশ-বস্তু",
+    "definition_bn": "যে দৃঢ় বস্তুর সাপেক্ষে স্থান বা ঘটনার অবস্থান বর্ণনা করা হয় — যেমন পৃথিবী, রেলওয়াগন। আপেক্ষিকতা তত্ত্বের মূল ভিত্তি।",
+    "chapters": ["ch2", "ch3", "ch4"],
+    "first_appears": "ch02"
+  },
+  "system_of_coordinates": {
+    "en": "System of Co-ordinates",
+    "bn": "স্থানাঙ্ক পদ্ধতি",
+    "definition_bn": "নির্দেশ-বস্তুর সঙ্গে যুক্ত এমন কাঠামো — যা দিয়ে যেকোনও বিন্দুর অবস্থান কয়েকটি সংখ্যা (স্থানাঙ্ক) দিয়ে নির্দিষ্ট করা যায়।",
+    "chapters": ["ch2", "ch4", "ch25"],
+    "first_appears": "ch02"
+  },
+  "cartesian_coordinates": {
+    "en": "Cartesian Co-ordinates",
+    "bn": "কার্তেসীয় স্থানাঙ্ক",
+    "definition_bn": "পরস্পর-লম্ব তিনটি সমতল-পৃষ্ঠ থেকে কোনও বিন্দুর তিনটি লম্ব-দূরত্ব (x, y, z)। রেনে দেকার্তের নামে।",
+    "chapters": ["ch2"],
+    "first_appears": "ch02"
+  },
+  "gaussian_coordinates": {
+    "en": "Gaussian Co-ordinates",
+    "bn": "গসীয় স্থানাঙ্ক",
+    "definition_bn": "বাঁকা পৃষ্ঠ বা মাল্টি-ডাইমেনশনাল মহাকাশে যেকোনও দু-পরিবার বাঁকা রেখা দিয়ে বিন্দু লেবেল করার পদ্ধতি — কার্ল ফ্রিডরিখ গসের আবিষ্কার।",
+    "chapters": ["ch25", "ch27"],
+    "first_appears": "ch25"
+  },
+  "metric_tensor": {
+    "en": "Metric Tensor",
+    "bn": "মেট্রিক টেন্‌সর (g_μν)",
+    "definition_bn": "যে গাণিতিক বস্তু বহন করে স্থান-কালের পুরো জ্যামিতিক তথ্য — দূরত্ব কীভাবে মাপা হবে। সাধারণ আপেক্ষিকতায় মাধ্যাকর্ষণ-ক্ষেত্র এই g_μν দিয়েই বর্ণিত।",
+    "chapters": ["ch25", "ch27", "ch29"],
+    "first_appears": "ch25"
+  },
+  "coincidence_in_space": {
+    "en": "Coincidence in Space",
+    "bn": "স্থানে সমপতন",
+    "definition_bn": "দুটি বস্তু বা ঘটনা একই স্থানে মিলে যাওয়া। আইনস্টাইন একে স্থান-বর্ণনার মূল ধারণা হিসেবে দেখান — যেকোনও স্থান-বর্ণনা মানেই দু’টি কিছুর সমপতন বলা।",
+    "chapters": ["ch2"],
+    "first_appears": "ch02"
+  },
+  "galileian_frame": {
+    "en": "Galileian (Inertial) Frame",
+    "bn": "গ্যালিলীয় (জড়) ফ্রেম",
+    "definition_bn": "এমন স্থানাঙ্ক-ব্যবস্থা যেখানে নিউটনের জড়তা-নিয়ম খাটে — অর্থাৎ অন্যান্য বস্তু থেকে দূরে থাকা বস্তু সরলরেখায় সমানগতিতে চলে।",
+    "chapters": ["ch4", "ch5", "ch18"],
+    "first_appears": "ch04"
+  },
+  "law_of_inertia": {
+    "en": "Law of Inertia",
+    "bn": "জড়তা-নিয়ম",
+    "definition_bn": "নিউটনের প্রথম গতিসূত্র: অন্য বস্তুর প্রভাবহীন বস্তু বিশ্রামে থাকে বা সরলরেখায় সমানগতিতে চলে। গ্যালিলেও-নিউটনের অবদান।",
+    "chapters": ["ch4"],
+    "first_appears": "ch04"
+  },
+  "trajectory": {
+    "en": "Trajectory",
+    "bn": "গতিপথ",
+    "definition_bn": "গতিশীল বস্তু যে রেখা বরাবর চলে। আইনস্টাইনের মূল বক্তব্য — কোনও 'স্বাধীন' গতিপথ নেই, সবসময় কোনও নির্দেশ-বস্তুর সাপেক্ষে।",
+    "chapters": ["ch3"],
+    "first_appears": "ch03"
+  },
+  "velocity_addition_classical": {
+    "en": "Classical Velocity Addition",
+    "bn": "ক্লাসিক্যাল বেগ-যোগ",
+    "definition_bn": "গ্যালিলিয়ান সূত্র: u' = u + v। চলন্ত ফ্রেমে দেখা গতি + ফ্রেমের গতি = মাটির সাপেক্ষে গতি। আলোর গতির ক্ষেত্রে এই সূত্র ভেঙে পড়ে।",
+    "chapters": ["ch6", "ch7"],
+    "first_appears": "ch06"
+  },
+  "velocity_addition_relativistic": {
+    "en": "Relativistic Velocity Addition",
+    "bn": "আপেক্ষিক বেগ-যোগ",
+    "definition_bn": "লরেন্‌ৎস রূপান্তর-প্রসূত সূত্র: u' = (u + v) / (1 + uv/c²)। দুটি প্রায়-আলো-গতি যোগ করলেও কখনও c অতিক্রম হয় না।",
+    "chapters": ["ch13"],
+    "first_appears": "ch13"
+  },
+  "speed_of_light": {
+    "en": "Speed of Light (c)",
+    "bn": "আলোর গতি (c)",
+    "definition_bn": "শূন্যে আলোর গতি ≈ ২৯৯,৭৯২,৪৫৮ মি/সে। সব জড় ফ্রেমে অপরিবর্তনীয় — বিশেষ আপেক্ষিকতার মূল স্তম্ভ। প্রকৃতির চূড়ান্ত গতি-সীমা।",
+    "chapters": ["ch7", "ch11"],
+    "first_appears": "ch07"
+  },
+  "ether": {
+    "en": "Luminiferous Ether",
+    "bn": "আলোক-বহনকারী ইথার",
+    "definition_bn": "ঊনবিংশ শতাব্দীর হাইপোথেটিকাল মাধ্যম, যার মধ্য দিয়ে আলো 'তরঙ্গ' হিসেবে চলবে বলে মনে করা হয়েছিল। মাইকেলসন-মর্লির পরীক্ষায় মিথ্যা প্রমাণিত; বিশেষ আপেক্ষিকতায় অপ্রয়োজনীয়।",
+    "chapters": ["ch7", "ch16"],
+    "first_appears": "ch07"
+  },
+  "maxwell_equations": {
+    "en": "Maxwell's Equations",
+    "bn": "মাক্সওয়েলের সমীকরণ",
+    "definition_bn": "তড়িৎ-চুম্বকীয় তরঙ্গের চারটি মৌলিক সমীকরণ (১৮৬৫); এ-গুলো থেকে আলোর গতি c ধ্রুবক হিসেবে আসে। বিশেষ আপেক্ষিকতার গণিতে অপরিবর্তিত থাকে।",
+    "chapters": ["ch5", "ch7"],
+    "first_appears": "ch05"
+  },
+  "simultaneity": {
+    "en": "Simultaneity",
+    "bn": "যুগপৎতা",
+    "definition_bn": "দুটি ঘটনা ‘একই সময়ে’ ঘটা। আইনস্টাইন দেখান এটি নিরপেক্ষ নয় — কোন পর্যবেক্ষকের ফ্রেমে দেখা হচ্ছে, তার উপর নির্ভর করে।",
+    "chapters": ["ch8", "ch9"],
+    "first_appears": "ch08"
+  },
+  "lorentz_transformation": {
+    "en": "Lorentz Transformation",
+    "bn": "লরেন্‌ৎস রূপান্তর",
+    "definition_bn": "দুই জড় ফ্রেমের স্থানাঙ্ক ও সময়ের রূপান্তর-সূত্র (নেদারল্যান্ডসের হেন্ড্রিক লরেন্‌ৎস, ১৮৯৫)। c-অপরিবর্তন রক্ষা করে। আইনস্টাইন এটিকে স্থান-কাল ধারণার পুনর্বিন্যাস হিসেবে নতুন অর্থ দেন।",
+    "chapters": ["ch11", "app1"],
+    "first_appears": "ch11"
+  },
+  "lorentz_factor": {
+    "en": "Lorentz Factor (γ)",
+    "bn": "লরেন্‌ৎস ফ্যাক্টর (γ)",
+    "definition_bn": "γ = 1/√(1 − v²/c²)। লরেন্‌ৎস রূপান্তরের কেন্দ্রীয় ফ্যাক্টর; দৈর্ঘ্য সংকোচন ও কাল স্ফীতির পরিমাপক। v=০ হলে γ=১; v→c হলে γ→∞।",
+    "chapters": ["ch11", "ch12", "app1"],
+    "first_appears": "ch11"
+  },
+  "length_contraction": {
+    "en": "Length Contraction",
+    "bn": "দৈর্ঘ্য সংকোচন",
+    "definition_bn": "চলন্ত দণ্ডের দৈর্ঘ্য বহিঃস্থ পর্যবেক্ষকের কাছে √(1 − v²/c²) গুণে সংকুচিত মনে হয়। মাপের সত্যিকার ফলাফল — কোনও ‘ভ্রম’ নয়।",
+    "chapters": ["ch10", "ch12"],
+    "first_appears": "ch10"
+  },
+  "time_dilation": {
+    "en": "Time Dilation",
+    "bn": "কাল স্ফীতি / সময়-প্রসারণ",
+    "definition_bn": "চলন্ত ঘড়ি বহিঃস্থ পর্যবেক্ষকের কাছে γ-গুণ ধীরে চলে। মুঅনের লাইফটাইম, পার্টিকেল অ্যাক্সিলারেটর — সব পরীক্ষায় নিশ্চিত।",
+    "chapters": ["ch12", "ch23"],
+    "first_appears": "ch12"
+  },
+  "proper_time": {
+    "en": "Proper Time",
+    "bn": "নিজস্ব সময়",
+    "definition_bn": "চলন্ত বস্তু-সাপেক্ষে যে ঘড়ি তার সঙ্গে চলে — সেই ঘড়ির পাঠ। প্রত্যেক বস্তুর নিজস্ব সময় তার নিজ-ফ্রেমে সর্বদা স্বাভাবিক চলে।",
+    "chapters": ["ch12"],
+    "first_appears": "ch12"
+  },
+  "proper_length": {
+    "en": "Proper Length",
+    "bn": "নিজস্ব দৈর্ঘ্য",
+    "definition_bn": "যে ফ্রেমে দণ্ডটি বিশ্রামে — সেই ফ্রেমে তার দৈর্ঘ্য। যেকোনও চলন্ত ফ্রেমে এই দৈর্ঘ্য সংকুচিত মনে হবে।",
+    "chapters": ["ch10"],
+    "first_appears": "ch10"
+  },
+  "fizeau_experiment": {
+    "en": "Fizeau's Experiment",
+    "bn": "ফিজোর পরীক্ষা",
+    "definition_bn": "১৮৫১-এ আর্মান্দ ফিজোর পরীক্ষা — চলন্ত পানিতে আলোর গতি মাপা। বেগ-যোগের আপেক্ষিক সূত্রের ঐতিহাসিক প্রমাণ।",
+    "chapters": ["ch13", "ch16"],
+    "first_appears": "ch13"
+  },
+  "michelson_morley": {
+    "en": "Michelson-Morley Experiment",
+    "bn": "মাইকেলসন-মর্লির পরীক্ষা",
+    "definition_bn": "১৮৮৭-এর বিখ্যাত পরীক্ষা — ইথার-প্রবাহ খুঁজে পায়নি। বিশেষ আপেক্ষিকতার প্রধান পরীক্ষামূলক ভিত্তি।",
+    "chapters": ["ch16"],
+    "first_appears": "ch16"
+  },
+  "mass_energy_equivalence": {
+    "en": "Mass-Energy Equivalence",
+    "bn": "ভর-শক্তি সমতুল্যতা",
+    "definition_bn": "E = mc²। ভর ও শক্তি একই জিনিসের দুই রূপ। পারমাণবিক শক্তি, সূর্যের জ্বলন, পার্টিকেল-অ্যান্টিপার্টিকেল সৃষ্টি — সবের ভিত্তি।",
+    "chapters": ["ch15"],
+    "first_appears": "ch15"
+  },
+  "minkowski_space": {
+    "en": "Minkowski Space",
+    "bn": "মিনকভস্কি স্থান",
+    "definition_bn": "১৯০৮-এ হারমান মিনকভস্কির চারমাত্রিক স্থান-কাল কাঠামো। (x, y, z, ct) — স্থান-কাল একটি কন্টিনিউয়াম। বিশেষ আপেক্ষিকতার সবচেয়ে স্পষ্ট গাণিতিক ভাষা।",
+    "chapters": ["ch17", "app2"],
+    "first_appears": "ch17"
+  },
+  "spacetime_interval": {
+    "en": "Spacetime Interval",
+    "bn": "স্থান-কাল ব্যবধান",
+    "definition_bn": "দুটি ঘটনার মধ্যকার অপরিবর্তনীয় গাণিতিক দূরত্ব: ds² = −c²dt² + dx² + dy² + dz²। সব জড় ফ্রেমে সমান।",
+    "chapters": ["ch17", "app2"],
+    "first_appears": "ch17"
+  },
+  "world_line": {
+    "en": "World Line",
+    "bn": "বিশ্বরেখা",
+    "definition_bn": "মিনকভস্কি স্থানে কোনও বস্তুর ইতিহাস — তার সমস্ত (x, t) ঘটনার সমাহার। স্থিতিশীল বস্তুর বিশ্বরেখা সময়-অক্ষের সমান্তরাল।",
+    "chapters": ["ch17", "app2"],
+    "first_appears": "ch17"
+  },
+  "light_cone": {
+    "en": "Light Cone",
+    "bn": "আলোক-শঙ্কু",
+    "definition_bn": "মিনকভস্কি স্থানে কোনও ঘটনার চারপাশে আলোর তরঙ্গ যে শঙ্কু তৈরি করে। শঙ্কুর ভেতরে কারণ-প্রভাব সম্ভব; বাইরে নয়।",
+    "chapters": ["app2"],
+    "first_appears": "app2"
+  },
+  "equivalence_principle": {
+    "en": "Equivalence Principle",
+    "bn": "সমতুল্যতার নীতি",
+    "definition_bn": "মাধ্যাকর্ষণ-ক্ষেত্র আর ত্বরিত ফ্রেম স্থানীয়ভাবে অপ্রভেদ্য। আইনস্টাইনের ‘জীবনের সবচেয়ে সুখী চিন্তা’ — সাধারণ আপেক্ষিকতার বীজ।",
+    "chapters": ["ch20"],
+    "first_appears": "ch20"
+  },
+  "inertial_mass": {
+    "en": "Inertial Mass",
+    "bn": "জড় ভর",
+    "definition_bn": "যে ভর ত্বরণে প্রতিরোধ করে: F = ma সূত্রের m।",
+    "chapters": ["ch20"],
+    "first_appears": "ch20"
+  },
+  "gravitational_mass": {
+    "en": "Gravitational Mass",
+    "bn": "মাধ্যাকর্ষীয় ভর",
+    "definition_bn": "যে ভর মাধ্যাকর্ষণে আকর্ষিত ও আকর্ষণ-উৎপাদক: F = GMm/r² সূত্রের m।",
+    "chapters": ["ch20"],
+    "first_appears": "ch20"
+  },
+  "mach_principle": {
+    "en": "Mach's Principle",
+    "bn": "মাচের নীতি",
+    "definition_bn": "অস্ট্রিয়ান এর্ন্‌স্ট মাচের অনুমান — কোনও বস্তুর জড়তা মহাবিশ্বের সমস্ত দূরবর্তী ভরের প্রভাবের ফল। আইনস্টাইনকে সাধারণ আপেক্ষিকতায় টানতে অনুপ্রাণিত করেছিল।",
+    "chapters": ["ch21"],
+    "first_appears": "ch21"
+  },
+  "gravitational_field": {
+    "en": "Gravitational Field",
+    "bn": "মাধ্যাকর্ষণ ক্ষেত্র",
+    "definition_bn": "ভর-উৎপন্ন এমন ক্ষেত্র যা স্থানীয় অন্য বস্তুর ত্বরণ ঠিক করে। সাধারণ আপেক্ষিকতায় = স্থান-কালের বক্রতা।",
+    "chapters": ["ch19", "ch22", "ch29"],
+    "first_appears": "ch19"
+  },
+  "spacetime_curvature": {
+    "en": "Spacetime Curvature",
+    "bn": "স্থান-কালের বক্রতা",
+    "definition_bn": "মাস-শক্তির উপস্থিতিতে স্থান-কালের জ্যামিতিক বিকৃতি। গাণিতিকভাবে রিম্যান-টেন্‌সর R^a_bcd দিয়ে বর্ণিত। মাধ্যাকর্ষণ = বক্রতা।",
+    "chapters": ["ch27", "ch29"],
+    "first_appears": "ch27"
+  },
+  "geodesic": {
+    "en": "Geodesic",
+    "bn": "জিওডেসিক",
+    "definition_bn": "বাঁকা স্থানে দুটি বিন্দুর মাঝে সবচেয়ে ছোট পথ — সাধারণীকৃত ‘সরলরেখা’। মাধ্যাকর্ষণে মুক্ত বস্তু স্থান-কালের জিওডেসিক বরাবর চলে।",
+    "chapters": ["ch24", "ch27", "ch29"],
+    "first_appears": "ch24"
+  },
+  "general_covariance": {
+    "en": "General Covariance",
+    "bn": "সাধারণ সমঋণতা",
+    "definition_bn": "প্রকৃতির সমীকরণ যেকোনও স্থানাঙ্ক-রূপান্তরে রূপ-অপরিবর্তিত। সাধারণ আপেক্ষিকতার গাণিতিক স্তম্ভ; টেন্‌সর-ভাষায় প্রকাশিত।",
+    "chapters": ["ch28"],
+    "first_appears": "ch28"
+  },
+  "tensor": {
+    "en": "Tensor",
+    "bn": "টেন্‌সর",
+    "definition_bn": "গাণিতিক বস্তু যা স্থানাঙ্ক-রূপান্তরে নির্দিষ্ট নিয়মে রূপান্তরিত হয়। সাধারণ আপেক্ষিকতার সমস্ত সমীকরণ টেন্‌সর-ভাষায় লেখা।",
+    "chapters": ["ch28", "ch29"],
+    "first_appears": "ch28"
+  },
+  "einstein_field_equations": {
+    "en": "Einstein Field Equations",
+    "bn": "আইনস্টাইনের ক্ষেত্র-সমীকরণ",
+    "definition_bn": "R_μν − ½ g_μν R = (8πG/c⁴) T_μν। ১৯১৫-তে আইনস্টাইনের ১০ সমীকরণের সেট। বাম-পক্ষ স্থান-কালের বক্রতা; ডান-পক্ষ পদার্থ-শক্তি।",
+    "chapters": ["ch29"],
+    "first_appears": "ch29"
+  },
+  "stress_energy_tensor": {
+    "en": "Stress-Energy Tensor",
+    "bn": "পদার্থ-শক্তি টেন্‌সর (T_μν)",
+    "definition_bn": "যে টেন্‌সর কোনও বিন্দুতে পদার্থ ও শক্তির ঘনত্ব, প্রবাহ ও চাপ বহন করে। ক্ষেত্র-সমীকরণের উৎস-পক্ষ।",
+    "chapters": ["ch29"],
+    "first_appears": "ch29"
+  },
+  "gravitational_redshift": {
+    "en": "Gravitational Redshift",
+    "bn": "মাধ্যাকর্ষণীয় লাল-সরণ",
+    "definition_bn": "শক্তিশালী মাধ্যাকর্ষণ-ক্ষেত্র থেকে আসা আলোর তরঙ্গদৈর্ঘ্য বৃদ্ধি (লাল-দিকে সরে যাওয়া)। সূর্যপৃষ্ঠের স্পেকট্রায় পরীক্ষিত।",
+    "chapters": ["ch22", "app3"],
+    "first_appears": "ch22"
+  },
+  "gravitational_lensing": {
+    "en": "Gravitational Lensing",
+    "bn": "মাধ্যাকর্ষণীয় আলোক-বিচ্যুতি",
+    "definition_bn": "বিশাল ভরের পাশ দিয়ে যাওয়া আলোর পথ বেঁকে যাওয়া। ১৯১৯-এর সূর্যগ্রহণে এডিংটনের পর্যবেক্ষণে সাধারণ আপেক্ষিকতার পক্ষে প্রথম মহাকাশীয় প্রমাণ।",
+    "chapters": ["ch22", "app3"],
+    "first_appears": "ch22"
+  },
+  "perihelion_precession": {
+    "en": "Perihelion Precession",
+    "bn": "পেরিহিলিয়ন-অগ্রগতি",
+    "definition_bn": "বুধগ্রহের কক্ষপথের নিকটতম-সূর্য-বিন্দুর ধীর সরণ — শতাব্দীতে ৫৭৪ আর্ক-সেকেন্ড, যার ৪৩ আর্ক-সেকেন্ড নিউটনীয়ভাবে অব্যাখ্যেয়। সাধারণ আপেক্ষিকতা সেটি ঠিকঠাক বের করে।",
+    "chapters": ["app3"],
+    "first_appears": "app3"
+  },
+  "cosmological_constant": {
+    "en": "Cosmological Constant (Λ)",
+    "bn": "মহাজাগতিক ধ্রুবক (Λ)",
+    "definition_bn": "ক্ষেত্র-সমীকরণে অতিরিক্ত পদ — Λ g_μν। আইনস্টাইন স্ট্যাটিক মহাবিশ্বের জন্য ১৯১৭-তে যোগ করেছিলেন; পরে ‘সবচেয়ে বড় ভুল’ বলেন। আজ আবার ফিরেছে — গাঢ় শক্তির রূপে।",
+    "chapters": ["ch32", "app4"],
+    "first_appears": "ch32"
+  },
+  "finite_unbounded": {
+    "en": "Finite Yet Unbounded",
+    "bn": "সসীম অথচ অসীম",
+    "definition_bn": "যেমন গোলকের পৃষ্ঠ — সসীম আয়তন, কিন্তু কোনও ‘সীমানা’ বা ‘দেয়াল’ নেই। আইনস্টাইনের প্রস্তাব: মহাবিশ্বও এমন হতে পারে।",
+    "chapters": ["ch31"],
+    "first_appears": "ch31"
+  },
+  "hubble_expansion": {
+    "en": "Hubble Expansion",
+    "bn": "হাবলের প্রসারণ",
+    "definition_bn": "১৯২৯-এ এডউইন হাবলের পর্যবেক্ষণ — দূরবর্তী গ্যালাক্সি আমাদের থেকে যত দূর, তত দ্রুত সরে যাচ্ছে। মহাবিশ্ব প্রসারমাণ।",
+    "chapters": ["app4"],
+    "first_appears": "app4"
+  },
+  "dark_energy": {
+    "en": "Dark Energy",
+    "bn": "গাঢ় শক্তি",
+    "definition_bn": "১৯৯৮-এ আবিষ্কৃত — মহাবিশ্বের প্রসারণ ত্বরান্বিত হচ্ছে। প্রকৃতি অজানা; গাণিতিকভাবে আইনস্টাইনের Λ-র মতো আচরণ করে।",
+    "chapters": ["app4"],
+    "first_appears": "app4"
+  },
+  "empirical_foundations": {
+    "en": "Empirical Physical Foundations",
+    "bn": "পরীক্ষানির্ভর পদার্থবিদ্যার ভিত্তি",
+    "definition_bn": "যে পদার্থবিদ্যার সিদ্ধান্ত প্রত্যক্ষ পরীক্ষা ও পর্যবেক্ষণ থেকে আসে — কেবল তত্ত্ব থেকে নয়।",
+    "chapters": ["preface", "ch16", "app3"],
+    "first_appears": "ch00_preface"
+  }
+}
