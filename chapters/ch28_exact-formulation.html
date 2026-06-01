@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ২৮ — Exact Formulation of the General Principle of Relativity · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a class="active" href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part II · §28</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">XXVIII</div>
+      <h1 class="chapter-title">সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</h1>
+      <p class="chapter-title-en">Exact Formulation of the General Principle of Relativity</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  অষ্টাদশ অধ্যায়ে আইনস্টাইন <span class="term">সাধারণ আপেক্ষিকতার নীতির <span class="en">(general principle of relativity)</span></span> একটি অস্থায়ী রূপ দিয়েছিলেন — “সমস্ত নির্দেশ-বস্তু K, K′ ইত্যাদি প্রাকৃতিক ঘটনা বর্ণনার জন্য সমতুল্য, তাদের গতির অবস্থা যাই হোক না কেন।” গত ক’টি অধ্যায়ের পথ ধরে আমরা এতদূর এসে দেখেছি — মাধ্যাকর্ষণ ক্ষেত্রে স্থান-কাল-বর্ণনার জন্য দৃঢ় নির্দেশ-বস্তু আর কাজে আসে না, ইউক্লিডীয় জ্যামিতি ভেঙে পড়ে, ঘড়ির হাঁটাও মাধ্যাকর্ষণে প্রভাবিত হয়। তাই বিশেষ আপেক্ষিকতার ধাঁচে দৃঢ় নির্দেশ-বস্তুকে ভিত্তি করে নীতিটিকে আর ধরে রাখা যায় না। এই অধ্যায়ে আইনস্টাইন তাই অস্থায়ী রূপটিকে সরিয়ে রেখে নীতিটির সঠিক, চূড়ান্ত রূপ দাঁড় করাচ্ছেন।
+</p>
+
+<p class="para-bangla">
+  দৃঢ় নির্দেশ-বস্তুর জায়গা নেবে <span class="term">গসীয় স্থানাঙ্ক ব্যবস্থা <span class="en">(Gauss coordinate system)</span></span>। গত অধ্যায়েই আমরা দেখেছি, এই স্থানাঙ্ক ব্যবস্থা যেকোনও বক্র কন্টিনিউয়ামের উপর ছড়িয়ে দেওয়া যায় — এর কোনও সরলরেখার দরকার পড়ে না, কোনও ইউক্লিডীয় পটভূমিরও দরকার পড়ে না। তাই মাধ্যাকর্ষণ ক্ষেত্রের বাঁকা স্থান-কালেও এ ব্যবস্থা স্বচ্ছন্দে বসে যায়। এই পরিপ্রেক্ষিতেই আইনস্টাইন এবার সাধারণ আপেক্ষিকতার নীতিকে চূড়ান্তভাবে উচ্চারণ করেন।
+</p>
+
+<div class="passage">
+  <p class="en">The Gauss co-ordinate system has to take the place of the body of reference. The following statement corresponds to the fundamental idea of the general principle of relativity: “All Gaussian co-ordinate systems are essentially equivalent for the formulation of the general laws of nature.”</p>
+  <p class="bn">নির্দেশ-বস্তুর জায়গা নিতে হবে গসীয় স্থানাঙ্ক ব্যবস্থাকে। সাধারণ আপেক্ষিকতার নীতির মূল ভাবনার সঙ্গে মিলে যায় এই উচ্চারণ — “প্রকৃতির সাধারণ নিয়ম গঠনের জন্য সমস্ত গসীয় স্থানাঙ্ক ব্যবস্থা মূলত সমতুল্য।”</p>
+</div>
+
+<p class="para-bangla">
+  এই একই নীতিকে আরেকভাবেও বলা যায়, এবং সেই বিকল্প রূপটি এর মর্ম আরও পরিষ্কার করে দেয়। বিশেষ আপেক্ষিকতার নিয়ম ছিল এই — প্রকৃতির সাধারণ নিয়মের সমীকরণগুলো <span class="term">লোরেন্টজ রূপান্তরের <span class="en">(Lorentz transformation)</span></span> মাধ্যমে একটি গ্যালিলীয় নির্দেশ-বস্তু K-এর স্থানাঙ্ক x, y, z, t থেকে আরেকটি গ্যালিলীয় নির্দেশ-বস্তু K′-এর স্থানাঙ্ক x′, y′, z′, t′-এ গেলে একই রূপের সমীকরণে গিয়ে দাঁড়ায়। সাধারণ আপেক্ষিকতা সেই দাবিকে অনেক দূর প্রসারিত করে: গসীয় চলরাশি x₁, x₂, x₃, x₄-এর যেকোনও <em>স্বেচ্ছ</em> রূপান্তর প্রয়োগ করলেও সমীকরণগুলো একই রূপ ধরে রাখতে হবে — কারণ প্রতিটি রূপান্তরই একটি গসীয় স্থানাঙ্ক ব্যবস্থা থেকে অন্যটিতে সরে যাওয়ার সমান।
+</p>
+
+<p class="para-bangla">
+  পুরোনো ত্রিমাত্রিক চশমাটি যদি কেউ একেবারে খুলে রাখতে না চান, তাহলে এই উন্নয়নটিকে অন্যভাবেও দেখানো যায়। বিশেষ আপেক্ষিকতা শুধু গ্যালিলীয় অঞ্চলগুলোতেই খাটে — অর্থাৎ যেখানে কোনও মাধ্যাকর্ষণ ক্ষেত্র নেই, এবং যেখানে একটি দৃঢ় গ্যালিলীয় নির্দেশ-বস্তু ব্যবহার করা যায় যার সাপেক্ষে বিচ্ছিন্ন বস্তুকণা জড়তার নিয়ম মেনে সরলরেখায় সমান গতিতে চলে। কিন্তু কিছু বিবেচনা আমাদের বাধ্য করে একই গ্যালিলীয় অঞ্চলকে অ-গ্যালিলীয় নির্দেশ-বস্তু থেকেও দেখতে — তখন সেই নির্দেশ-বস্তুর সাপেক্ষে একটি বিশেষ ধরনের মাধ্যাকর্ষণ ক্ষেত্র জেগে ওঠে (অধ্যায় ২০ ও ২৩ স্মরণীয়)।
+</p>
+
+<p class="para-bangla">
+  সমস্যাটি এখানেই — মাধ্যাকর্ষণ ক্ষেত্রে ইউক্লিডীয় বৈশিষ্ট্যওয়ালা দৃঢ় বস্তু বলে কিছু নেই; কাজেই কাল্পনিক দৃঢ় নির্দেশ-বস্তু সাধারণ আপেক্ষিকতায় কোনও কাজেই আসে না। মাধ্যাকর্ষণে ঘড়ির গতিও বদলায়, ফলে ঘড়ির সাহায্যে সরাসরি সময়ের যে সংজ্ঞা বিশেষ আপেক্ষিকতায় নিরাপদ ছিল, সেটিও এখানে আর তেমন নির্ভরযোগ্য থাকে না। তাই আইনস্টাইন এখানে কাজে লাগান <em>অ-দৃঢ়</em> নির্দেশ-বস্তু — যেটি কেবল যেকোনও পথে চলতেই পারে না, চলতে চলতে নিজের আকৃতিও ইচ্ছেমতো বদলায়। প্রতিটি বিন্দুতে একটি করে ঘড়ি লাগানো — সেই ঘড়িগুলোর চলনের নিয়মেও কোনও বাঁধ নেই, কেবল শর্ত একটিই: পাশাপাশি দুটি ঘড়ির পাঠ একসঙ্গে দেখলে তাদের পার্থক্য যেন অসীম-সূক্ষ্ম হয়।
+</p>
+
+<div class="simple-words">
+  <p>দৃঢ় নির্দেশ-বস্তু আঁকা যেমন একটা শক্ত কাঠের ফ্রেম। আইনস্টাইন এবার সেটিকে ছেড়ে নিচ্ছেন একটা নরম, কাঁপতে-থাকা, আকৃতি-বদলানো জেলির মতো বস্তু — যার গায়ে গায়ে অনিয়মিত-চলা ঘড়ি বসানো। শর্ত একটাই — কাছাকাছি ঘড়িগুলোর পাঠ যেন প্রায়-মিলে যায়। এই “জেলি”-নির্দেশ-বস্তুই গসীয় চারমাত্রিক স্থানাঙ্ক ব্যবস্থার প্রায় সমার্থক।</p>
+</div>
+
+<p class="para-bangla">
+  এই অ-দৃঢ় নির্দেশ-বস্তুটিকে আইনস্টাইন রসিকতা করে নাম দেন “<span class="term">নির্দেশ-মলাস্ক <span class="en">(reference-mollusc)</span></span>” — শামুকের মতো নরম, আকৃতি-পরিবর্তনশীল। মূলত এটি একটি স্বেচ্ছ-নির্বাচিত গসীয় চারমাত্রিক স্থানাঙ্ক ব্যবস্থারই সমতুল্য। ‘মলাস্ক’ শব্দটি একটি বাড়তি সুবিধা দেয় — পুরোনো অভ্যাসমতো স্থান-স্থানাঙ্ক ও সময়-স্থানাঙ্ককে আলাদা সত্তা হিসেবে ধরে রাখা যায় (যদিও সেই আলাদা ধরে রাখাটি আসলে অযৌক্তিক)। মলাস্কের প্রতিটি বিন্দু একটি স্থান-বিন্দু হিসেবে গণ্য হয়, এবং তার সাপেক্ষে স্থির যে কোনও বস্তুকণা স্থির হিসেবে গণ্য হয় — যতক্ষণ এই মলাস্কটিকেই নির্দেশ-বস্তু ধরে রাখা হচ্ছে। সাধারণ আপেক্ষিকতার নীতি দাবি করে: <em>সব মলাস্কই</em> প্রকৃতির সাধারণ নিয়ম গঠনের জন্য সমান অধিকারে, সমান সাফল্যে নির্দেশ-বস্তু হিসেবে ব্যবহৃত হওয়ার যোগ্য — এবং নিয়মগুলো নিজে কোন মলাস্ক বেছে নেওয়া হল তার উপর মোটেই নির্ভর করবে না।
+</p>
+
+<div class="simple-words">
+  <p>নীতিটির সারমর্ম এইটুকু: প্রকৃতির নিয়ম এমনভাবে লিখতে হবে যেন কোন স্থানাঙ্ক ব্যবস্থায় আপনি দাঁড়িয়ে দেখছেন, তার উপর সেটি বিন্দুমাত্র নির্ভর না করে। স্থানাঙ্ক ব্যবস্থা বদলালে সমীকরণের চেহারা বদলাবে না — এটাই হল সাধারণ কোভেরিয়েন্স।</p>
+</div>
+
+<p class="para-bangla">
+  এবার আসে এই নীতির আসল শক্তির প্রশ্ন। সাধারণ আপেক্ষিকতার নীতির সবচেয়ে অসাধারণ দিক হলো — এটি প্রকৃতির সম্ভাব্য নিয়মগুলির উপর এক অভাবনীয় কঠিন সীমাবদ্ধতা চাপিয়ে দেয়। যেকোনও স্বেচ্ছ গসীয় রূপান্তরের অধীনে রূপ অপরিবর্তিত রাখতে পারে এমন সমীকরণ গড়া মোটেই সহজ নয়; বরং বেশিরভাগ সম্ভাব্য সমীকরণ এই পরীক্ষায় উতরোতে পারে না। ফলে নীতিটি প্রকৃতির নিয়মের জগৎটাকেই বহুলাংশে সংকীর্ণ করে আনে — কোন রূপের সমীকরণ আদৌ প্রকৃতির নিয়ম হতে পারে, সেই প্রশ্নটির উত্তর দিয়ে দেয়।
+</p>
+
+<div class="passage">
+  <p class="en">The great power possessed by the general principle of relativity lies in the comprehensive limitation which is imposed on the laws of nature in consequence of what we have seen above.</p>
+  <p class="bn">সাধারণ আপেক্ষিকতার নীতির বিরাট শক্তি লুকিয়ে আছে সেই ব্যাপক সীমাবদ্ধতায়, যা উপরের আলোচনার ফলস্বরূপ প্রকৃতির নিয়মের উপর চাপিয়ে দেওয়া হয়।</p>
+</div>
+
+<div class="takeaway">
+  <p>প্রকৃতির নিয়ম এমন রূপে লিখতে হবে যেন স্বেচ্ছ গসীয় স্থানাঙ্ক রূপান্তরের অধীনে তার রূপ অপরিবর্তিত থাকে — অর্থাৎ সমস্ত গসীয় স্থানাঙ্ক ব্যবস্থা নিয়ম-গঠনের জন্য সমতুল্য। এই দাবিটিরই নাম <span class="term">সাধারণ কোভেরিয়েন্সের নীতি <span class="en">(principle of general covariance)</span></span>।</p>
+  <p class="en-restate">The laws of nature must be expressed in a form that holds for all Gaussian coordinate systems — this is the principle of general covariance.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch27_general-not-euclidean.html">← অধ্যায় ২৭</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch29_solution-gravitation.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ২৮ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch28_exact-formulation'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

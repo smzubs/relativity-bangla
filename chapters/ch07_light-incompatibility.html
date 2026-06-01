@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ৭ — The Apparent Incompatibility of the Law of Propagation of Light with the Principle of Relativity · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a class="active" href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part I · §7</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">VII</div>
+      <h1 class="chapter-title">আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</h1>
+      <p class="chapter-title-en">The Apparent Incompatibility of the Law of Propagation of Light with the Principle of Relativity</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  পদার্থবিজ্ঞানে এর চেয়ে সরল নিয়ম খুব কমই আছে — শূন্য মাধ্যমে <span class="term">আলো <span class="en">(light)</span></span> কীভাবে সঞ্চারিত হয়, সেই নিয়ম। স্কুলের প্রতিটি ছাত্রই জানে, কিংবা জানে বলে বিশ্বাস করে, যে আলো সরলরেখায় চলে এবং তার <span class="term">বেগ <span class="en">(velocity)</span></span> হলো c = ৩,০০,০০০ কিলোমিটার/সেকেন্ড। আমরা অন্তত এটুকু খুব নির্ভুলভাবে জানি — এই বেগ সব রঙের জন্য সমান; না হলে কোনও স্থির নক্ষত্রকে যখন তার অন্ধকার প্রতিবেশী গ্রহণ করে, তখন বিভিন্ন রঙের সর্বনিম্ন বিকিরণ একসঙ্গে দেখা যেত না। অনুরূপ যুক্তি ধরে যুগ্ম-তারার পর্যবেক্ষণ বিশ্লেষণ করে ডাচ জ্যোতির্বিদ <em>দ্য সিটার</em> দেখিয়েছেন — আলোর সঞ্চারণ-বেগ আলো-নিঃসারক বস্তুটির গতির উপরও নির্ভর করে না। আর “স্থানে” বিশেষ কোনও দিকের উপর এই বেগ নির্ভর করবে, এ-কথা নিজেই অসম্ভাব্য।
+</p>
+
+<p class="para-bangla">
+  সংক্ষেপে ধরে নিই — শূন্য মাধ্যমে আলোর বেগ c-এর <em>ধ্রুবতা</em> বিষয়ক সরল নিয়মটিকে স্কুল-ছাত্রটি যথার্থই বিশ্বাস করে। কিন্তু কে ভাববে, এই সরল নিয়মটিই বিবেকবান চিন্তাশীল পদার্থবিদদের সবচেয়ে গভীর বৌদ্ধিক সংকটে ফেলে দিয়েছে? দেখা যাক, সেই সংকট কীভাবে দাঁড়ায়।
+</p>
+
+<div class="passage">
+  <p class="en">In short, let us assume that the simple law of the constancy of the velocity of light c (in vacuum) is justifiably believed by the child at school. Who would imagine that this simple law has plunged the conscientiously thoughtful physicist into the greatest intellectual difficulties?</p>
+  <p class="bn">সংক্ষেপে, ধরে নেওয়া যাক — শূন্য মাধ্যমে আলোর বেগ c-এর ধ্রুবতা বিষয়ক সরল নিয়মটি স্কুলের শিশুটি ন্যায়সঙ্গতভাবেই বিশ্বাস করে। কে কল্পনা করত, এই সরল নিয়মটিই বিবেকবান চিন্তাশীল পদার্থবিদকে সবচেয়ে গুরুতর বৌদ্ধিক জটিলতায় নিমজ্জিত করেছে?</p>
+</div>
+
+<p class="para-bangla">
+  আগের অধ্যায়গুলোর শিক্ষা অনুযায়ী আলোর সঞ্চারণের প্রক্রিয়াকে (এবং প্রকৃতপক্ষে সকল প্রক্রিয়াকেই) কোনও <span class="term">দৃঢ় নির্দেশ-বস্তুর <span class="en">(rigid reference-body)</span></span> সাপেক্ষে দেখাতেই হবে। সেই নির্দেশ-বস্তু হিসেবে আমরা আবার আমাদের পরিচিত <span class="term">বাঁধ <span class="en">(embankment)</span></span>-কেই বেছে নিই। কল্পনা করি, বাঁধের উপরের বাতাস সরিয়ে নেওয়া হয়েছে। বাঁধ বরাবর একটি আলোক-রশ্মি ছাড়লে আমরা জানি — সেই রশ্মির অগ্রভাগ বাঁধের সাপেক্ষে c বেগে এগোবে। এবার ধরা যাক, আমাদের রেলগাড়িটি আগের মতোই রেললাইন বরাবর v বেগে ছুটছে, তার গতির দিক আলোক-রশ্মির দিকেই — তবে স্বাভাবিকভাবেই বেগ অনেক কম।
+</p>
+
+<p class="para-bangla">
+  এবার প্রশ্ন — রেলগাড়ির সাপেক্ষে ওই আলোক-রশ্মির সঞ্চারণ-বেগ কত? এটা পরিষ্কার যে আগের অধ্যায়ের <span class="term">বেগ-যোগের উপপাদ্যটি <span class="en">(theorem of addition of velocities)</span></span> এখানে প্রয়োগ করাই যায়। রেলগাড়ির ভিতরে হাঁটতে থাকা মানুষটির ভূমিকা এবার নিয়েছে আলোক-রশ্মি নিজে। বাঁধের সাপেক্ষে হাঁটা মানুষের বেগ w-এর জায়গায় বসছে বাঁধের সাপেক্ষে আলোর বেগ; আর w হলো রেলগাড়ির সাপেক্ষে আলোর কাঙ্ক্ষিত বেগ। সরাসরি বেগ-যোগ প্রয়োগ করলে পাই —
+</p>
+
+<div class="equation">w = c − v</div>
+
+<p class="para-bangla">
+  অর্থাৎ রেলগাড়ির সাপেক্ষে আলোক-রশ্মির সঞ্চারণ-বেগ c-এর চেয়ে <em>ছোট</em> হয়ে যাচ্ছে।
+</p>
+
+<div class="simple-words">
+  <p>ক্লাসিক্যাল বেগ-যোগ যদি আলোর জন্যও খাটে, তবে রেলগাড়ির ভেতরের পর্যবেক্ষক আলোকে c-এর চেয়ে ধীরে চলতে দেখার কথা — ঠিক যেমন প্ল্যাটফর্মে দাঁড়ানো পর্যবেক্ষক ট্রেনের ভেতরের হাঁটা-মানুষকে নিজের বেগের চেয়ে বেশি গতিতে চলতে দেখেন।</p>
+</div>
+
+<p class="para-bangla">
+  কিন্তু এই ফল সরাসরি পঞ্চম অধ্যায়ের <span class="term">আপেক্ষিকতার নীতির <span class="en">(principle of relativity)</span></span> সঙ্গে সংঘাতে এসে দাঁড়ায়। কারণ প্রকৃতির অন্য যে-কোনও সাধারণ নিয়মের মতোই, শূন্য মাধ্যমে আলোর সঞ্চারণের নিয়মটিও আপেক্ষিকতার নীতি অনুসারে — রেললাইনকে নির্দেশ-বস্তু ধরলে যেমন, ঠিক তেমনই হওয়া উচিত যখন রেলগাড়িকে নির্দেশ-বস্তু ধরা হয়। অথচ উপরের হিসাব বলছে, এটি অসম্ভব। যদি প্রতিটি আলোক-রশ্মি বাঁধের সাপেক্ষে c বেগে সঞ্চারিত হয়, তবে রেলগাড়ির সাপেক্ষে আলোর সঞ্চারণের <em>অন্য</em> একটি নিয়মই খাটতে হবে — যা আপেক্ষিকতার নীতির বিরুদ্ধে।
+</p>
+
+<div class="passage">
+  <p class="en">If every ray of light is propagated relative to the embankment with the velocity c, then for this reason it would appear that another law of propagation of light must necessarily hold with respect to the carriage — a result contradictory to the principle of relativity.</p>
+  <p class="bn">যদি প্রতিটি আলোক-রশ্মি বাঁধের সাপেক্ষে c বেগে সঞ্চারিত হয়, তবে এ-কারণেই মনে হবে রেলগাড়ির সাপেক্ষে আলোর সঞ্চারণের অন্য একটি নিয়ম অবধারিতভাবে খাটতে হবে — যা আপেক্ষিকতার নীতির সঙ্গে সরাসরি বিরোধী।</p>
+</div>
+
+<p class="para-bangla">
+  এই দ্বিধার মুখে দাঁড়িয়ে যেন আর কোনও পথ নেই — হয় আপেক্ষিকতার নীতি ছাড়তে হবে, নয়তো শূন্য মাধ্যমে আলোর সঞ্চারণের সরল নিয়মটি। যাঁরা আগের আলোচনাগুলো মন দিয়ে অনুসরণ করেছেন, তাঁরা প্রায় নিশ্চিতভাবেই প্রত্যাশা করবেন — আমরা আপেক্ষিকতার নীতিটিই ধরে রাখব, কারণ তা এতই স্বাভাবিক ও সরল যে বুদ্ধির কাছে অপ্রতিরোধ্যভাবে আবেদন করে। সে-ক্ষেত্রে শূন্য মাধ্যমে আলোর সঞ্চারণের নিয়মটিকে বদলে আপেক্ষিকতার নীতির অনুকূল কোনও জটিলতর নিয়ম দিয়ে প্রতিস্থাপন করতে হবে। কিন্তু তাত্ত্বিক পদার্থবিজ্ঞানের বিকাশ দেখাচ্ছে, এই পথে এগোনো সম্ভব নয়। চলমান বস্তুর তড়িৎ-চৌম্বকীয় ও আলোক-সংক্রান্ত ঘটনাবলি নিয়ে <em>এইচ. এ. লোরেন্ৎস</em>-এর যুগান্তকারী তাত্ত্বিক অনুসন্ধান দেখিয়েছে — এ-ক্ষেত্রের অভিজ্ঞতা নিশ্চিতভাবেই এমন এক <span class="term">তড়িৎ-চৌম্বকীয় তত্ত্বে <span class="en">(electromagnetic theory)</span></span> পৌঁছায়, যার অনিবার্য অনুসিদ্ধান্তই হলো শূন্য মাধ্যমে আলোর বেগের ধ্রুবতার নিয়ম। তাই বিশিষ্ট তাত্ত্বিক পদার্থবিদেরা বরং আপেক্ষিকতার নীতিকেই ছাড়তে বেশি প্রবণ ছিলেন — যদিও কোনও পরীক্ষালব্ধ তথ্যই সেই নীতির বিরুদ্ধে ছিল না।
+</p>
+
+<div class="simple-words">
+  <p>একদিকে আপেক্ষিকতার নীতি — সরল, স্বাভাবিক, প্রকৃতির সাধারণ নিয়মগুলোর গভীর সামঞ্জস্য। অন্যদিকে আলোর বেগের ধ্রুবতা — পরীক্ষালব্ধ, লোরেন্ৎসের তড়িৎ-চৌম্বকীয় তত্ত্ব থেকে অবধারিত। দুটোই সত্য মনে হয়; কিন্তু ক্লাসিক্যাল বেগ-যোগ ধরলে দুটোকে একসঙ্গে রাখা যাচ্ছে না। অনেকেই তখন আপেক্ষিকতার নীতি ছেড়ে দেওয়ার পক্ষে ঝুঁকছিলেন।</p>
+</div>
+
+<p class="para-bangla">
+  ঠিক এই মুহূর্তেই দৃশ্যপটে প্রবেশ করে <span class="term">আপেক্ষিকতার তত্ত্ব <span class="en">(theory of relativity)</span></span>। সময় ও স্থান বিষয়ক ভৌত ধারণাগুলোর গভীর বিশ্লেষণের ফলে স্পষ্ট হয়ে ওঠে — বাস্তবে আপেক্ষিকতার নীতি ও আলোর সঞ্চারণের নিয়মের মধ্যে এতটুকুও অসঙ্গতি নেই। দুটি নিয়মকেই কঠোরভাবে আঁকড়ে ধরে এগোলে একটি যৌক্তিকভাবে দৃঢ় তত্ত্বে পৌঁছানো যায়। এই তত্ত্বটিকেই বলা হয়েছে <span class="term">বিশেষ আপেক্ষিকতার তত্ত্ব <span class="en">(special theory of relativity)</span></span> — পরে যে সম্প্রসারিত তত্ত্ব আসবে, তার থেকে একে আলাদা করার জন্য। পরবর্তী অধ্যায়গুলোতে আমরা এই বিশেষ তত্ত্বের মূল ধারণাগুলো একে একে উপস্থাপন করব।
+</p>
+
+<div class="passage">
+  <p class="en">At this juncture the theory of relativity entered the arena. As a result of an analysis of the physical conceptions of time and space, it became evident that in reality there is not the least incompatibility between the principle of relativity and the law of propagation of light, and that by systematically holding fast to both these laws a logically rigid theory could be arrived at.</p>
+  <p class="bn">ঠিক এই সন্ধিক্ষণে আপেক্ষিকতার তত্ত্ব আসরে প্রবেশ করে। সময় ও স্থান বিষয়ক ভৌত ধারণাগুলোর বিশ্লেষণের ফলে স্পষ্ট হয়ে ওঠে — বাস্তবে আপেক্ষিকতার নীতি ও আলোর সঞ্চারণের নিয়মের মধ্যে এতটুকুও অসঙ্গতি নেই; এবং এই দুটি নিয়মকেই পদ্ধতিগতভাবে আঁকড়ে ধরে এগোলে একটি যৌক্তিকভাবে দৃঢ় তত্ত্বে পৌঁছানো সম্ভব।</p>
+</div>
+
+<div class="takeaway">
+  <p>আলোর সঞ্চারণের নিয়ম আর আপেক্ষিকতার নীতির মধ্যকার দ্বন্দ্ব <em>আপাত</em> — প্রকৃত নয়। ক্লাসিক্যাল বেগ-যোগের সূত্র w = c − v ভেঙে পড়ে আলোর ক্ষেত্রে। সময় ও স্থানের ধারণা নতুন করে বিশ্লেষণ করলেই দু’টি নিয়ম একসঙ্গে টিকে থাকে — সেই বিশ্লেষণের নাম <em>বিশেষ আপেক্ষিকতা</em>।</p>
+  <p class="en-restate">In reality there is not the least incompatibility between the principle of relativity and the law of propagation of light — the apparent conflict dissolves only when our classical conceptions of time and space are themselves revised.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch06_addition-of-velocities-classical.html">← অধ্যায় ৬</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch08_time-in-physics.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ৭ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch07_light-incompatibility'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

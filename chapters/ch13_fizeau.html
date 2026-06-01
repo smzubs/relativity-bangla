@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>বেগের যোগ — ফিজোর পরীক্ষা — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ১৩ — Theorem of the Addition of Velocities · Fizeau's Experiment · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a class="active" href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part I · §13</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">XIII</div>
+      <h1 class="chapter-title">বেগের যোগ — ফিজোর পরীক্ষা</h1>
+      <p class="chapter-title-en">Theorem of the Addition of Velocities · Fizeau's Experiment</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+      <p class="para-bangla">
+        আগের অধ্যায়ে যে দৈর্ঘ্য-সংকোচন আর সময়-প্রসারণের কথা বললাম, তা শুনে যে-কোনও পাঠকের মনে সন্দেহ জাগা স্বাভাবিক। বাস্তবে আমরা ঘড়ি ও <span class="term">মাপ-দণ্ড <span class="en">(measuring-rod)</span></span> এমন কোনও বেগে ছুটিয়ে নিতে পারি না, যা আলোর বেগের সঙ্গে তুলনীয়; ফলে গত অধ্যায়ের ফলাফলগুলো সরাসরি অভিজ্ঞতার সঙ্গে মিলিয়ে দেখা প্রায় অসম্ভব। তবু ফলাফলগুলো যেহেতু অদ্ভুত শোনায়, আমি এবার একই তত্ত্ব থেকে এমন আরেকটি সিদ্ধান্ত টেনে আনব — যা আগের আলোচনা থেকে সহজেই বের করা যায়, এবং যা পরীক্ষায় চমৎকারভাবে প্রমাণিত হয়েছে।
+      </p>
+
+      <div class="passage">
+        <p class="en">In place of the man walking inside the carriage, we introduce a point moving relatively to the co-ordinate system K′ in accordance with the equation x′ = wt′.</p>
+        <p class="bn">রেল-কামরার ভেতরে হেঁটে চলা সেই মানুষটির জায়গায় আমরা এবার বসিয়ে দিই এমন একটি বিন্দু, যা K′ স্থানাঙ্ক-ব্যবস্থার সাপেক্ষে x′ = wt′ সমীকরণ অনুযায়ী চলছে।</p>
+      </div>
+
+      <p class="para-bangla">
+        ষষ্ঠ অধ্যায়ে আমরা এক-দিকে বেগ যোগ করার যে উপপাদ্যটি পেয়েছিলাম — সেটি ক্লাসিক্যাল বলবিদ্যার অনুমান থেকে যেভাবে আসে, ঠিক একই রূপ <span class="term">গ্যালিলীয় রূপান্তর <span class="en">(Galilei transformation)</span></span> থেকেও সরাসরি বের করা যায়। কামরার ভেতরে হাঁটতে থাকা লোকটির বদলে আমরা একটি বিন্দু কল্পনা করি, যেটি K′-এর সাপেক্ষে x′ = wt′ অনুসারে চলছে। গ্যালিলীয় রূপান্তরের প্রথম ও চতুর্থ সমীকরণ ব্যবহার করে x′ এবং t′-কে x ও t দিয়ে প্রকাশ করলে দাঁড়ায় x = (v + w)t — অর্থাৎ K (বাঁধের সাপেক্ষে দাঁড়িয়ে থাকা পর্যবেক্ষকের) ব্যবস্থায় ওই বিন্দুর গতির সমীকরণ। এই বেগকে W প্রতীকে চিহ্নিত করলে আমরা ষষ্ঠ অধ্যায়ের পরিচিত ফলেই পৌঁছাই —
+      </p>
+
+      <div class="equation">W = v + w  (A)</div>
+
+      <p class="para-bangla">
+        কিন্তু এই একই অনুশীলন আপেক্ষিকতা-তত্ত্বের ভিত্তিতেও চালানো যায়। সমীকরণ x′ = wt′ (B)-তে এখন x′ ও t′-কে x ও t দিয়ে প্রকাশ করতে গেলে আমাদের গ্যালিলীয় রূপান্তরের জায়গায় ব্যবহার করতে হবে <span class="term">লোরেন্ট্স রূপান্তরের <span class="en">(Lorentz transformation)</span></span> প্রথম ও চতুর্থ সমীকরণ। হিসাবটি কষলে (A) সমীকরণের জায়গায় উঠে আসে এক নতুন রূপ — যেটি আপেক্ষিকতা-তত্ত্ব অনুসারে এক-দিকে বেগ যোগ করার উপপাদ্য:
+      </p>
+
+      <div class="equation">W = (v + w) / (1 + vw/c²)</div>
+
+      <div class="simple-words">
+        <p>লক্ষণীয় — এই সূত্রে v ও w যত-ই আলোর বেগের কাছাকাছি হোক না কেন, W কখনও c ছাড়িয়ে যেতে পারে না। উদাহরণ: v = w = c হলে হরের কারণে W = 2c/2 = c — অর্থাৎ আলোর বেগের সঙ্গে আলোর বেগ যোগ করলেও ফল আলোর বেগই থেকে যায়। ক্লাসিক্যাল সূত্র এখানে দিত 2c, যা প্রকৃতিতে কখনও দেখা যায় না।</p>
+      </div>
+
+      <div class="passage">
+        <p class="en">The question now arises as to which of these two theorems is the better in accord with experience. On this point we are enlightened by a most important experiment which the brilliant physicist Fizeau performed more than half a century ago, and which has been repeated since then by some of the best experimental physicists, so that there can be no doubt about its result.</p>
+        <p class="bn">এখন প্রশ্ন — এই দুটি উপপাদ্যের মধ্যে কোনটি অভিজ্ঞতার সঙ্গে বেশি মেলে? এই প্রশ্নের উপর আলো ফেলে এক অত্যন্ত গুরুত্বপূর্ণ পরীক্ষা, যা প্রতিভাবান পদার্থবিদ ফিজো অর্ধশতাব্দীরও বেশি আগে চালিয়েছিলেন, এবং যেটি এর পরে সেরা পরীক্ষামূলক পদার্থবিদদের হাতে বারবার পুনরাবৃত্ত হয়েছে — ফলে এর ফলাফল নিয়ে আজ আর কোনও সন্দেহ নেই।</p>
+      </div>
+
+      <p class="para-bangla">
+        <span class="term">ফিজোর পরীক্ষা <span class="en">(Fizeau's experiment)</span></span> ঠিক যে প্রশ্নটি সামনে আনে, সেটি এই — স্থির কোনও তরলে আলো একটি নির্দিষ্ট বেগ w-তে চলে। কিন্তু সেই তরলটি যখন একটি নলের ভেতর দিয়ে v বেগে বইতে থাকে, তখন নলের সাপেক্ষে আলোটি তীরের দিকে কত দ্রুত এগোয়? আপেক্ষিকতার নীতি অনুসারে আমাদের ধরে নিতেই হবে — তরলটি স্থির থাকুক বা চলুক, তরলের সাপেক্ষে আলোর সঞ্চারণ-বেগ সেই একই w-ই থাকে। তা হলে তরলের সাপেক্ষে আলোর বেগ আর নলের সাপেক্ষে তরলের বেগ — দুটোই আমাদের জানা; অজানা কেবল নলের সাপেক্ষে আলোর বেগ।
+      </p>
+
+      <div class="passage">
+        <p class="en">It is clear that we have the problem of Section 6 again before us. The tube plays the part of the railway embankment or of the co-ordinate system K, the liquid plays the part of the carriage or of the co-ordinate system K′, and finally, the light plays the part of the man walking along the carriage, or of the moving point in the present section.</p>
+        <p class="bn">স্পষ্টতই আমাদের সামনে আবার সেই ষষ্ঠ অধ্যায়ের সমস্যাটি। নলটি এখানে রেল-বাঁধের, অর্থাৎ K স্থানাঙ্ক-ব্যবস্থার ভূমিকায়; তরলটি রেল-কামরার, অর্থাৎ K′-এর ভূমিকায়; আর আলো কামরার ভেতর হেঁটে চলা সেই মানুষটির — কিংবা বর্তমান অধ্যায়ের সেই চলমান বিন্দুটির — ভূমিকায়।</p>
+      </div>
+
+      <p class="para-bangla">
+        নলের সাপেক্ষে আলোর বেগকে W বললে, ঘটনাটি (A) সমীকরণ মানবে নাকি (B) — তা নির্ভর করছে বাস্তবতা গ্যালিলীয় রূপান্তর মানে, না লোরেন্ট্স রূপান্তর মানে, তার উপর। পরীক্ষার রায়<sup><a href="#fn1" id="fnref1">১</a></sup> পরিষ্কার — আপেক্ষিকতা-তত্ত্ব থেকে আসা সমীকরণ (B)-ই জেতে, এবং মিল রীতিমতো নিখুঁত। জিম্যানের অপেক্ষাকৃত সাম্প্রতিক ও অতি-উৎকৃষ্ট মাপজোক অনুসারে, প্রবাহ-বেগ v-এর প্রভাব আলোর সঞ্চারণের উপর (B) সূত্র মেনে এক শতাংশের ভেতরেই পড়ে।
+      </p>
+
+      <div class="simple-words">
+        <p>ফিজো যা দেখলেন: প্রবাহিত তরলের ভেতর আলো শুধু তরলের নিজস্ব বেগ w-ই পায় না, আবার তরলের বেগ v-এর পুরোটাও তার সঙ্গে যোগ হয় না। যোগ হয় v-এর একটি ভগ্নাংশ — ঠিক যতটা আপেক্ষিকতার সূত্র (B) ভবিষ্যদ্বাণী করে। ক্লাসিক্যাল “W = v + w” এখানে স্রেফ ভুল উত্তর দেয়; নতুন সূত্রটি বাস্তবের সঙ্গে মিলে যায়।</p>
+      </div>
+
+      <p class="para-bangla">
+        তবে এখানে একটি কথা পরিষ্কার করে রাখা দরকার। এই ঘটনাটির একটি ব্যাখ্যা স্বয়ং এইচ. এ. লোরেন্ট্স আপেক্ষিকতা-তত্ত্বের আগেই দিয়েছিলেন — পদার্থের তড়িৎ-চৌম্বকীয় গঠন সম্পর্কে কিছু বিশেষ অনুমানের উপর ভিত্তি করে তৈরি একটি বিশুদ্ধ তড়িৎ-গতিবিদ্যাগত তত্ত্ব। সেই তত্ত্বে <span class="term">ফ্রেনেলের টান-গুণাঙ্ক <span class="en">(Fresnel's drag coefficient)</span></span> দিয়ে ফিজোর ফলটি সুন্দরভাবে ব্যাখ্যা করা গিয়েছিল। কিন্তু এই ঐতিহাসিক সত্যটি আপেক্ষিকতা-তত্ত্বের পক্ষে ফিজোর পরীক্ষাকে এক চূড়ান্ত প্রমাণ হিসেবে দাঁড় করানোর জোর এতটুকু কমায় না। কারণ লোরেন্ট্স যে ম্যাক্সওয়েল-লোরেন্ট্স তড়িৎ-গতিবিদ্যার উপর সেই পুরনো তত্ত্ব দাঁড় করিয়েছিলেন, তা আপেক্ষিকতা-তত্ত্বের সঙ্গে কোনওভাবেই সাংঘর্ষিক নয় — বরং আপেক্ষিকতা সেই তড়িৎ-গতিবিদ্যা থেকেই অসামান্য সরল এক সংযোজন ও সাধারণীকরণের ভঙ্গিতে গড়ে উঠেছে, যেখানে আগে স্বাধীনভাবে ভাসমান কতকগুলো অনুমানকে এক সূত্রে গেঁথে দেওয়া হয়েছে।
+      </p>
+
+      <div class="takeaway">
+        <p>এক-দিকে দুটি বেগ যোগ করার সঠিক উপপাদ্য ক্লাসিক্যাল W = v + w নয়, বরং W = (v + w) / (1 + vw/c²)। এই সূত্রে আলোর বেগ একটি অলঙ্ঘ্য সীমা হয়ে থাকে, এবং ফিজোর পরীক্ষা — যেখানে চলন্ত তরলের ভেতর আলোর বেগ মাপা হয় — এই নতুন সূত্রকেই সমর্থন করে।</p>
+        <p class="en-restate">The correct theorem for the addition of velocities in one direction is not the classical W = v + w but W = (v + w) / (1 + vw/c²); Fizeau's experiment on light in a flowing liquid confirms it.</p>
+      </div>
+
+      <div class="chapter-end-mark">⁂</div>
+
+      <div class="footnotes">
+        <h3>টীকা</h3>
+        <ol>
+          <li id="fn1">ফিজো পেয়েছিলেন W = w + v(1 − 1/n²), যেখানে n হল তরলের <span class="term">প্রতিসরণাঙ্ক <span class="en">(refractive index)</span></span>। অন্যদিকে vw/c² যেহেতু ১-এর তুলনায় খুবই ছোট, প্রথম পর্যায়ে আমরা (B)-কে W = (v + w)(1 − vw/c²) দিয়ে বদলে নিতে পারি, এবং একই মাত্রার আসন্নতায় W = w + v(1 − 1/n²) — যা ফিজোর ফলের সঙ্গে হুবহু মিলে যায়। <a href="#fnref1" aria-label="ফিরে যান">↩</a></li>
+        </ol>
+      </div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch12_measuring-rods-clocks.html">← অধ্যায় ১২</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch14_heuristic-value.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ১৩ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch13_fizeau'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

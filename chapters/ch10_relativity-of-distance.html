@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>দূরত্বের আপেক্ষিকতা — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ১০ — On the Relativity of the Conception of Distance · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a class="active" href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part I · §10</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">X</div>
+      <h1 class="chapter-title">দূরত্বের আপেক্ষিকতা</h1>
+      <p class="chapter-title-en">On the Relativity of the Conception of Distance</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  আগের অধ্যায়ে আইনস্টাইন দেখিয়েছেন — একসঙ্গে ঘটা <span class="en">(simultaneity)</span> ধারণাটি নিরঙ্কুশ নয়; কোন দুটি ঘটনা ‘একই মুহূর্তে’ ঘটছে কি না, সে-প্রশ্নের উত্তর নির্দেশ-বস্তু বদলালে বদলে যায়। এ-অধ্যায়ে তিনি ঠিক একই কাটাছেঁড়া চালান আরেকটি আপাত-নিরীহ ধারণার উপর — দুই বিন্দুর <em>দূরত্ব</em>। প্রশ্নটি সরল মনে হলেও উত্তরটি — যেমনটা আইনস্টাইনের সঙ্গে চলতে চলতে আমরা ক্রমে শিখছি — নির্ভর করে কে মাপছে, এবং কোথায় দাঁড়িয়ে মাপছে, তার উপর।
+</p>
+
+<div class="passage">
+  <p class="en">Let us consider two particular points on the train travelling along the embankment with the velocity v, and inquire as to their distance apart. We already know that it is necessary to have a body of reference for the measurement of a distance, with respect to which body the distance can be measured up.</p>
+  <p class="bn">বাঁধ-বরাবর <em>v</em> বেগে চলমান রেলগাড়িটির গায়ে দুটি নির্দিষ্ট বিন্দু কল্পনা করুন<sup><a href="#fn1" id="fnref1">১</a></sup> — এই দুই বিন্দুর মধ্যকার দূরত্ব কত, সেটাই আমাদের জিজ্ঞাস্য। আগে থেকেই আমরা জানি — দূরত্ব মাপতে গেলে একটি <span class="term">নির্দেশ-বস্তু <span class="en">(body of reference)</span></span> দরকার, যার সাপেক্ষে মাপটি নেওয়া হবে।</p>
+</div>
+
+<p class="para-bangla">
+  সবচেয়ে সরল পরিকল্পনা — রেলগাড়িটিকেই নির্দেশ-বস্তু (অর্থাৎ <span class="term">স্থানাঙ্ক ব্যবস্থা <span class="en">(co-ordinate system)</span></span>) হিসেবে নেওয়া। ট্রেনের ভেতরের কোনও পর্যবেক্ষক একটি <span class="term">মাপ-দণ্ড <span class="en">(measuring-rod)</span></span> হাতে নেন, সেটাকে কামরার মেঝে-বরাবর একটি সরলরেখায় বসিয়ে বসিয়ে এগিয়ে যান — প্রথম চিহ্নিত বিন্দু থেকে দ্বিতীয়টির দিকে। দণ্ডটি যতবার বসাতে হলো, সেই সংখ্যাটিই আমাদের কাঙ্ক্ষিত দূরত্ব। ট্রেনের ভেতরে দাঁড়িয়ে দুই বিন্দুর দূরত্ব মাপার গল্প এই-ই — সরল, পরিষ্কার, একরৈখিক।
+</p>
+
+<p class="para-bangla">
+  কিন্তু একই দূরত্ব যদি বাঁধে দাঁড়িয়ে — অর্থাৎ রেললাইনের পাশ থেকে — যাচাই করতে হয়, তখন কাজটি আর তত সরল থাকে না। ধরা যাক ট্রেনের গায়ের দুই বিন্দুকে আমরা ডাকছি A′ এবং B′; এই দু’টিই বাঁধ-বরাবর <em>v</em> বেগে এগোচ্ছে। বাঁধে দাঁড়ানো পর্যবেক্ষকের প্রথম কাজ হবে — বাঁধের উপর এমন দুটি বিন্দু A আর B চিহ্নিত করা, যেখানে A′ এবং B′ ঠিক <em>একই সময়ে t</em> (বাঁধের নিরিখে) উপস্থিত। ‘একই সময়ে’ কথাটির অর্থ ৮ নম্বর অধ্যায়ে দেওয়া সংজ্ঞা অনুযায়ী ধরতে হবে। এরপর A এবং B-এর মাঝখানের দূরত্ব মাপ-দণ্ড বাঁধে বসিয়ে বসিয়ে বের করা হবে।
+</p>
+
+<div class="simple-words">
+  <p>ভেতরের পর্যবেক্ষক ট্রেনের মেঝেতে দণ্ড বসিয়ে দূরত্ব মাপেন — এই-ই সরল কাজ। বাইরের পর্যবেক্ষককে আগে স্থির করতে হয়, কোন এক মুহূর্তে A′ আর B′ ঠিক কোথায় ছিল বাঁধের গায়ে — তারপর সেই দুই বাঁধ-বিন্দুর মাঝে দণ্ড বসিয়ে দূরত্ব মাপেন।</p>
+</div>
+
+<div class="passage">
+  <p class="en">A priori it is by no means certain that this last measurement will supply us with the same result as the first. Thus the length of the train as measured from the embankment may be different from that obtained by measuring in the train itself.</p>
+  <p class="bn">শুরুতেই কোনও নিশ্চয়তা নেই যে — শেষোক্ত মাপটি প্রথমটির সঙ্গে এক হবে। অর্থাৎ বাঁধ থেকে মাপা ট্রেনের দৈর্ঘ্য, ট্রেনের ভেতরে দাঁড়িয়ে মাপা দৈর্ঘ্যের সঙ্গে আলাদা হতে পারে।</p>
+</div>
+
+<p class="para-bangla">
+  লক্ষ করুন, আইনস্টাইন এখানে কোনও নির্দিষ্ট পরিমাণে পার্থক্যের কথা বলছেন না — তিনি বলছেন <em>পার্থক্য থাকতে পারে</em>, এবং সেটিই যথেষ্ট। কারণ একসঙ্গে-ঘটা ধারণাটি যখন আপেক্ষিক হয়ে গেছে, তখন “বাঁধের ঘড়িতে ঠিক <em>t</em> মুহূর্তে A′ আর B′ যেখানে ছিল” — এই বাক্যটির অর্থ ট্রেনের পর্যবেক্ষকের কাছে আর সেই অর্থ নয়। ফলে যে দুটি বাঁধ-বিন্দু A আর B বের করা হলো, সেই দুটি ট্রেনের পর্যবেক্ষকের চোখে A′ আর B′-এর <em>সমকালীন</em> ছায়া নয়। দুই মাপ মিললেই বরং অবাক হতে হতো।
+</p>
+
+<div class="simple-words">
+  <p>ভেতরের মাপ আর বাইরের মাপ আলাদা হতে পারে — কারণ ‘একই সময়ে’ শব্দটাই দুই পর্যবেক্ষকের কাছে দুই রকম। সমকাল না-মিললে, যে দূরত্ব সমকাল-ধরে মাপা হচ্ছে, তা-ও মিলবে না।</p>
+</div>
+
+<p class="para-bangla">
+  এ থেকে ৬ নম্বর অধ্যায়ের আপাত-স্বচ্ছ যুক্তিটির বিরুদ্ধে একটি দ্বিতীয় আপত্তি দাঁড়িয়ে যায়। সেখানে কামরার ভেতরের মানুষটি এক একক সময়ে যে <em>w</em> দূরত্ব অতিক্রম করেন — সেটি ট্রেনের নিরিখে মাপা — সেই একই দূরত্ব বাঁধ থেকে মাপলে যে অবশ্যই <em>w</em>-ই হবে, এমন কোনও গ্যারান্টি নেই। অর্থাৎ ক্লাসিক্যাল বেগ-যোগসূত্র <em>v</em> + <em>w</em>-এর ভিতরে যে নিরীহ অনুমান লুকিয়ে ছিল — “দূরত্ব নির্দেশ-বস্তু-নিরপেক্ষ” — সেই অনুমানটিই আজ অসিদ্ধ হয়ে এল।
+</p>
+
+<div class="takeaway">
+  <p>একসঙ্গে-ঘটা যেমন আপেক্ষিক, <span class="term">দূরত্বও <span class="en">(distance)</span></span> তেমনই আপেক্ষিক — এটিও নির্দেশ-বস্তু বদলালে বদলে যায়। স্বাধীনভাবে অস্তিত্বশীল কোনও ‘দুই বিন্দুর দূরত্ব’ বলে কিছু নেই; আছে কেবল কোনও-নির্দিষ্ট-নির্দেশ-বস্তুর-সাপেক্ষে দূরত্ব।</p>
+  <p class="en-restate">Like simultaneity, distance too is relative to the body of reference; there is no independently existing distance between two points — only distance with respect to a particular reference-body.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+<div class="footnotes">
+  <h3>টীকা</h3>
+  <ol>
+    <li id="fn1">উদাহরণস্বরূপ, প্রথম কামরার ঠিক মাঝখানের একটি বিন্দু এবং শততম কামরার ঠিক মাঝখানের একটি বিন্দু। <a href="#fnref1" aria-label="ফিরে যান">↩</a></li>
+  </ol>
+</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch09_relativity-of-simultaneity.html">← অধ্যায় ৯</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch11_lorentz-transformation.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ১০ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch10_relativity-of-distance'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

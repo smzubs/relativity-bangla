@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>মিনকভস্কির চারমাত্রিক জগৎ — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ১৭ — Minkowski's Four-Dimensional Space · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a class="active" href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part I · §17</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">XVII</div>
+      <h1 class="chapter-title">মিনকভস্কির চারমাত্রিক জগৎ</h1>
+      <p class="chapter-title-en">Minkowski's Four-Dimensional Space</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  ‘চারমাত্রিক’ শব্দটি শুনলেই অ-গণিতজ্ঞ পাঠকের গায়ে এক রহস্যময় শিহরণ বয়ে যায় — যেন কোনও গূঢ়-অলৌকিক বস্তুর কথা শুনছেন। অথচ আইনস্টাইন এই অধ্যায়ের গোড়াতেই আশ্বস্ত করে বলছেন, এর চেয়ে সাধারণ কথা আর হয় না — আমরা যে জগতে বাস করি, সেটি একটি <span class="term">চারমাত্রিক স্থান-কাল কন্টিনিউয়াম <span class="en">(four-dimensional space-time continuum)</span></span> — এ-কথাটি যেমন সহজ, তেমনই অনিবার্য।
+</p>
+
+<div class="passage">
+  <p class="en">The non-mathematician is seized by a mysterious shuddering when he hears of “four-dimensional” things, by a feeling not unlike that awakened by thoughts of the occult. And yet there is no more common-place statement than that the world in which we live is a four-dimensional space-time continuum.</p>
+  <p class="bn">‘চারমাত্রিক’ বস্তুর কথা শুনলেই অ-গণিতজ্ঞের গায়ে এক রহস্যময় শিহরণ জাগে — অনেকটা যেন কোনও অলৌকিক ছায়ার কথা মনে পড়ার মতো অনুভূতি। অথচ এর চেয়ে সাদামাটা কথা আর হতে পারে না — আমরা যে জগতে বাস করি, সেটি একটি চারমাত্রিক স্থান-কাল কন্টিনিউয়াম।</p>
+</div>
+
+<p class="para-bangla">
+  ‘মাত্রা’ আর ‘<span class="term">কন্টিনিউয়াম <span class="en">(continuum)</span></span>’ — দু’টো শব্দকে আগে আলাদা করে চিনিয়ে দেন আইনস্টাইন। স্থান একটি ত্রিমাত্রিক কন্টিনিউয়াম — কারণ স্থিরভাবে অবস্থিত যেকোনও বিন্দুর জায়গাটা আমরা তিনটি সংখ্যা <em>x, y, z</em> দিয়ে বলে দিতে পারি, এবং সেই বিন্দুর আশপাশে যত খুশি প্রতিবেশী বিন্দু আছে — যাদের স্থানাঙ্ক <em>x</em>₁, <em>y</em>₁, <em>z</em>₁ মূল বিন্দুটির থেকে যত ইচ্ছা কম-পার্থক্যেই বাছা যায়। এই ‘অসীম-কাছাকাছি বিন্দু আছে’ — এই বৈশিষ্ট্যের জন্যই একে বলি ‘কন্টিনিউয়াম’; আর তিনটে স্থানাঙ্ক লাগে বলে এটি ‘ত্রিমাত্রিক’।
+</p>
+
+<p class="para-bangla">
+  ঠিক একই যুক্তিতে, যাকে <span class="term">মিনকভস্কি <span class="en">(Minkowski)</span></span> সংক্ষেপে ‘জগৎ’ নাম দিয়েছিলেন, ভৌত ঘটনার সেই সমগ্র জগৎটিও স্বাভাবিকভাবেই চারমাত্রিক — স্থান-কালের অর্থে। কারণ এই জগৎ গঠিত হয় <span class="term">ঘটনা <span class="en">(event)</span></span> দিয়ে, আর প্রতিটি ঘটনাকে চারটি সংখ্যা দিয়ে নির্দেশ করতে হয় — তিনটি স্থান-স্থানাঙ্ক <em>x, y, z</em>, এবং একটি কাল-স্থানাঙ্ক <em>t</em>। এই অর্থেও জগৎটি একটি কন্টিনিউয়াম: কারণ যেকোনও ঘটনার চারপাশে অসংখ্য ‘প্রতিবেশী ঘটনা’ (ঘটে যাওয়া বা অন্তত কল্পনায় ঘটনীয়) থাকে, যাদের স্থানাঙ্ক <em>x</em>₁, <em>y</em>₁, <em>z</em>₁, <em>t</em>₁ মূল ঘটনার থেকে যত ইচ্ছা সূক্ষ্ম পার্থক্যেই বাছা যায়।
+</p>
+
+<div class="passage">
+  <p class="en">Similarly, the world of physical phenomena which was briefly called “world” by Minkowski is naturally four dimensional in the space-time sense. For it is composed of individual events, each of which is described by four numbers, namely, three space co-ordinates x, y, z, and a time co-ordinate, the time value t.</p>
+  <p class="bn">একইভাবে, মিনকভস্কি যাকে সংক্ষেপে ‘জগৎ’ বলেছিলেন — ভৌত ঘটনার সেই জগৎটি স্থান-কালের অর্থে স্বাভাবিকভাবেই চারমাত্রিক। কারণ এটি গঠিত পৃথক পৃথক ঘটনায়, এবং প্রতিটি ঘটনাকে চারটি সংখ্যা দিয়ে বর্ণনা করতে হয় — তিনটি স্থান-স্থানাঙ্ক <em>x, y, z</em>, এবং একটি কাল-স্থানাঙ্ক <em>t</em>।</p>
+</div>
+
+<div class="simple-words">
+  <p>‘চারমাত্রিক’ মানে কোনও ভৌতিক চতুর্থ অক্ষ নয়। মানে শুধু এটুকু — কোথায় কী ঘটল, সেটা পুরোপুরি বলতে হলে চারটে সংখ্যা লাগে: তিনটে জায়গার (<em>x, y, z</em>) আর একটা সময়ের (<em>t</em>)। চার সংখ্যা মানেই চার মাত্রা।</p>
+</div>
+
+<p class="para-bangla">
+  জগৎটিকে এই অর্থে চারমাত্রিক কন্টিনিউয়াম হিসেবে দেখতে আমরা এতদিন অভ্যস্ত ছিলাম না — তার কারণ আপেক্ষিকতাত্ত্বের আগে পদার্থবিদ্যায় সময়ের ভূমিকা ছিল স্থান-স্থানাঙ্কের চেয়ে আলাদা ও স্বাধীন। সেই কারণেই আমরা সময়কে একটি পৃথক, স্বাধীন কন্টিনিউয়াম হিসেবে ভাবতে শিখেছিলাম। আসলেও তো — ক্লাসিক্যাল বলবিদ্যা অনুযায়ী সময় <em>পরম</em>, অর্থাৎ কোনও স্থানাঙ্ক-ব্যবস্থার অবস্থান বা গতির অবস্থার উপর নির্ভর করে না। গ্যালিলীয় রূপান্তরের শেষ সমীকরণ <em>t′ = t</em>-এ এই কথাটি স্পষ্ট বসে আছে।
+</p>
+
+<p class="para-bangla">
+  কিন্তু আপেক্ষিকতাতত্ত্বে সময়কে আর সেই স্বাধীনতা দেওয়া যায় না — লরেন্ৎস রূপান্তরের চতুর্থ সমীকরণ সে কথা পরিষ্কার করেই বলে। তাছাড়া ওই সমীকরণ থেকে দেখা যাচ্ছে, K-নির্দেশ-বস্তুর সাপেক্ষে দুটি ঘটনার সময়-ব্যবধান শূন্য হলেও K′-এর সাপেক্ষে সেই একই দুই ঘটনার সময়-ব্যবধান সাধারণত শূন্য হয় না; K-তে যা বিশুদ্ধ ‘স্থান-দূরত্ব’, K′-তে তা একই সঙ্গে ‘কাল-দূরত্ব’ হয়ে দাঁড়ায়। এই কারণেই স্থান-কালকে চার মাত্রার একটিমাত্র কন্টিনিউয়াম হিসেবে দেখা আপেক্ষিকতাতত্ত্বে অনেক স্বাভাবিক।
+</p>
+
+<p class="para-bangla">
+  তবু মিনকভস্কির আসল অবদান এখানে নয়। তাঁর অবদান হলো এই বোধ — আপেক্ষিকতাতত্ত্বের চারমাত্রিক স্থান-কাল কন্টিনিউয়ামটি, তার সবচেয়ে মৌলিক আনুষ্ঠানিক বৈশিষ্ট্যে, ইউক্লিডীয় ত্রিমাত্রিক জ্যামিতিক স্থানের সঙ্গে এক গভীর আত্মীয়তা বহন করে।<sup><a href="#fn1" id="fnref1">১</a></sup> এই আত্মীয়তা চোখে দেখাতে হলে চতুর্থ স্থানাঙ্ক হিসেবে সাধারণ সময় <em>t</em>-র বদলে একটি কাল্পনিক রাশি বসাতে হবে — <em>t</em>-র সমানুপাতিক, কিন্তু √(−1) দিয়ে গুণ করা। তখন বিশেষ আপেক্ষিকতার দাবি মেনে চলা প্রাকৃতিক নিয়মগুলোর গাণিতিক রূপে চারটি স্থানাঙ্ক একই ভূমিকা নেয় — কাল-স্থানাঙ্কও তিনটি স্থান-স্থানাঙ্কের মতোই আচরণ করে, ঠিক যেন ইউক্লিডীয় জ্যামিতির চতুর্থ অক্ষ।
+</p>
+
+<div class="equation">ds² = dx² + dy² + dz² − c²dt²</div>
+
+<p class="para-bangla">
+  এই <span class="term">অন্তর্বর্তী <span class="en">(interval, ds²)</span></span>-র সূত্রটিই মিনকভস্কির চারমাত্রিক জ্যামিতির হৃৎস্পন্দন। স্থানাঙ্ক-ব্যবস্থা বদলালে <em>dx, dy, dz, dt</em> আলাদা আলাদা মান নেবে, কিন্তু <em>ds²</em> অপরিবর্তিত — সমস্ত গ্যালিলীয়-সদৃশ পর্যবেক্ষকের কাছে একই। কাল্পনিক স্থানাঙ্ক <em>x</em>₄ = <em>ict</em> বসালে সমীকরণটি আরও প্রতিসম হয়ে দাঁড়ায়:
+</p>
+
+<div class="equation">ds² = dx₁² + dx₂² + dx₃² + dx₄²</div>
+
+<div class="passage">
+  <p class="en">… we must replace the usual time co-ordinate t by an imaginary magnitude √(−1)·ct proportional to it. Under these conditions, the natural laws satisfying the demands of the (special) theory of relativity assume mathematical forms, in which the time co-ordinate plays exactly the same role as the three space co-ordinates.</p>
+  <p class="bn">… চিরাচরিত কাল-স্থানাঙ্ক <em>t</em>-র জায়গায় বসাতে হবে একটি কাল্পনিক রাশি √(−1)·<em>ct</em> — <em>t</em>-র সমানুপাতিক। এই শর্তে বিশেষ আপেক্ষিকতার দাবি-মানা প্রাকৃতিক নিয়মগুলো এমন গাণিতিক রূপ ধারণ করে, যেখানে কাল-স্থানাঙ্ক ঠিক তিনটি স্থান-স্থানাঙ্কেরই মতো ভূমিকা পালন করে।</p>
+</div>
+
+<div class="simple-words">
+  <p>‘<em>ict</em>’ বসানোটা প্রথমে গাণিতিক একটা চাতুরী বলে মনে হয় — কাল্পনিক সংখ্যা দিয়ে সময়কে ছদ্মবেশে স্থান বানিয়ে দেওয়া। কিন্তু এর ভেতর থেকে যা বেরিয়ে আসে, সেটি কোনও চাতুরী নয় — সত্যিকার পদার্থবিদ্যা। স্থান আর কাল আর দুটি আলাদা মঞ্চ নয়; একটাই চারমাত্রিক মঞ্চের চারটে অভিমুখ। মঞ্চটি কাত হলে স্থান-অংশ আর কাল-অংশ পরস্পরের মধ্যে মিশে যায় — সেটাই লরেন্ৎস রূপান্তর।</p>
+</div>
+
+<p class="para-bangla">
+  অ-গণিতজ্ঞের কাছেও এতটুকু স্পষ্ট হওয়া উচিত — এই নিছক আনুষ্ঠানিক সংযোজনের ফলে তত্ত্বটি যে অসামান্য স্বচ্ছতা অর্জন করে, তা মোটেই ছোট কথা নয়। এই অপর্যাপ্ত মন্তব্যগুলো পাঠককে মিনকভস্কির অবদানের কেবল একটি আবছা ধারণাই দিতে পারে। কিন্তু তাঁর কাজ ছাড়া এই বইয়ের পরবর্তী পৃষ্ঠাগুলোয় যে সাধারণ আপেক্ষিকতার মৌলিক ধারণা বিকশিত হচ্ছে, তা হয়তো শৈশবের জামাকাপড় ছেড়ে এক পা-ও এগোতে পারত না।
+</p>
+
+<div class="passage">
+  <p class="en">Without it the general theory of relativity, of which the fundamental ideas are developed in the following pages, would perhaps have got no farther than its long clothes.</p>
+  <p class="bn">তাঁর কাজ ছাড়া সাধারণ আপেক্ষিকতাতত্ত্ব — যার মৌলিক ধারণাগুলো এই বইয়ের পরের পৃষ্ঠায় বিকশিত হচ্ছে — হয়তো শিশুর লম্বা জামা ছেড়ে এক ধাপও এগোতে পারত না।</p>
+</div>
+
+<p class="para-bangla">
+  মিনকভস্কির রচনা গণিতে অপটু পাঠকের পক্ষে কঠিন, এ-বিষয়ে সন্দেহ নেই। কিন্তু বিশেষ বা সাধারণ — কোনও আপেক্ষিকতাতত্ত্বের মৌলিক ধারণা বুঝতে হলে সেই গণিতের সঙ্গে অতিনিবিড় পরিচয় অপরিহার্য নয়। তাই আইনস্টাইন এখানেই বিষয়টি ছেড়ে দিচ্ছেন, এবং দ্বিতীয় খণ্ডের শেষদিকে আবার সেদিকে ফিরবেন।
+</p>
+
+<div class="takeaway">
+  <p>স্থান আর কাল আলাদা দুই মঞ্চ নয় — একটিই <span class="term">চারমাত্রিক স্থান-কাল কন্টিনিউয়াম <span class="en">(four-dimensional space-time continuum)</span></span>, যার তিন অক্ষ স্থানের আর চতুর্থ অক্ষ কালের। প্রতিটি ঘটনা এর একটি বিন্দু; পর্যবেক্ষক বদলালে স্থান-অংশ আর কাল-অংশ পরস্পরের মধ্যে মিশে যায়, কিন্তু চারমাত্রিক <em>ds²</em> অপরিবর্তিত থাকে। এই বোধই সাধারণ আপেক্ষিকতার দিকে আইনস্টাইনকে নিয়ে যাওয়া সেতু।</p>
+  <p class="en-restate">Space and time are not two separate stages but one four-dimensional space-time continuum, in which every event is a point and the interval ds² remains invariant under change of observer — the bridge to general relativity.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+<div class="footnotes">
+  <h3>টীকা</h3>
+  <ol>
+    <li id="fn1">এই সাদৃশ্যের আরেকটু বিশদ আলোচনা পাওয়া যাবে দ্বিতীয় পরিশিষ্টে। <a href="#fnref1" aria-label="ফিরে যান">↩</a></li>
+  </ol>
+</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch16_experience-special.html">← অধ্যায় ১৬</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch18_special-general-principle.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ১৭ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch17_minkowski-space'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

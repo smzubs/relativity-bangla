@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>তত্ত্বের সাধারণ ফলাফল — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ১৫ — General Results of the Theory · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a class="active" href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part I · §15</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">XV</div>
+      <h1 class="chapter-title">তত্ত্বের সাধারণ ফলাফল</h1>
+      <p class="chapter-title-en">General Results of the Theory</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  আগের অধ্যায়গুলোতে আমরা মূলত গঠনের কাজ করেছি — একসঙ্গে-ঘটা, দূরত্ব, সময়, লরেন্ৎস রূপান্তর। এ-অধ্যায়ে আইনস্টাইন একটু দম নেন, পেছন ফিরে দাঁড়ান, এবং বলেন — এই নতুন তত্ত্ব এতদিনের পদার্থবিদ্যাকে আসলে কী কী দিল। উত্তরটা চমকপ্রদ — বিশেষ আপেক্ষিকতা একদিকে পুরোনো তড়িৎগতিবিদ্যা ও আলোকবিজ্ঞানের ভবিষ্যদ্বাণীগুলো প্রায় বদলায়ই না; অন্যদিকে তত্ত্বের কাঠামোকে অসামান্যভাবে সরল করে দেয় — যে স্বাধীন অনুমানগুলো ছাড়া পদার্থবিদ্যা দাঁড়াতেই পারত না, তাদের সংখ্যা অনেক কমে আসে।
+</p>
+
+<div class="passage">
+  <p class="en">It is clear from our previous considerations that the (special) theory of relativity has grown out of electrodynamics and optics. In these fields it has not appreciably altered the predictions of theory, but it has considerably simplified the theoretical structure, i.e. the derivation of laws, and — what is incomparably more important — it has considerably reduced the number of independent hypotheses forming the basis of theory. The special theory of relativity has rendered the Maxwell-Lorentz theory so plausible, that the latter would have been generally accepted by physicists even if experiment had decided less unequivocally in its favour.</p>
+  <p class="bn">আগের আলোচনাগুলো থেকে এ-কথা স্পষ্ট — বিশেষ আপেক্ষিকতা গজিয়েছে তড়িৎগতিবিদ্যা <span class="en">(electrodynamics)</span> ও আলোকবিজ্ঞান <span class="en">(optics)</span> থেকেই। এই দু’য়ের ভবিষ্যদ্বাণীগুলোকে এ-তত্ত্ব উল্লেখযোগ্যভাবে বদলায়নি; কিন্তু তত্ত্বের অভ্যন্তরীণ কাঠামো — অর্থাৎ সূত্রগুলোর উৎসারণ — অনেকটা সরল করে দিয়েছে; এবং তুলনার অতীত গুরুত্বের যে কাজটি তা করেছে তা হলো — তত্ত্বের ভিত্তিতে যেসব স্বাধীন অনুমান লাগে, তাদের সংখ্যা অনেক কমিয়ে এনেছে। বিশেষ আপেক্ষিকতা ম্যাক্সওয়েল-লরেন্ৎস তত্ত্বকে এমন প্রতীয়মান করে তুলেছে যে — পরীক্ষা যদি একটু কম-স্পষ্ট রায়ও দিত, পদার্থবিদেরা ও-তত্ত্ব মেনেই নিতেন।</p>
+</div>
+
+<p class="para-bangla">
+  কিন্তু একদিকে যেখানে ম্যাক্সওয়েল-লরেন্ৎসের কাঠামো নতুন তত্ত্বের ভেতর প্রায় নিরুপদ্রবে এঁটে যায়, সেখানে ক্লাসিক্যাল বলবিদ্যার গায়ে আঘাত লাগে — তাকে কিছুটা সংশোধন না-করলে আপেক্ষিকতার দাবি সে মেটাতে পারে না। তবে এই সংশোধন বেশিরভাগটাই কেবল <em>দ্রুতগতির</em> ক্ষেত্রে — যেখানে বস্তুর বেগ <em>v</em> আলোর বেগ <em>c</em>-এর তুলনায় উপেক্ষণীয় ছোট নয়। এমন গতি আমরা চর্মচক্ষে দেখি কেবল ইলেকট্রন আর আয়নদের ক্ষেত্রেই; দৈনন্দিন বস্তুর ক্ষেত্রে ক্লাসিক্যাল সূত্র থেকে এই বিচ্যুতি এতই ক্ষুদ্র যে ব্যবহারিকভাবে তা ধরা পড়ে না। নক্ষত্রদের গতির কথা পরে আসবে — যখন আমরা সাধারণ আপেক্ষিকতায় পৌঁছাব।
+</p>
+
+<p class="para-bangla">
+  সংশোধনের প্রথম জায়গা — <span class="term">গতিশক্তি <span class="en">(kinetic energy)</span></span>। ক্লাসিক্যাল বলবিদ্যায় <em>m</em> ভরের একটি বস্তুর গতিশক্তি লেখা হতো ½<em>mv</em>² — এ-সূত্রটি স্কুল থেকেই আমাদের চেনা। আপেক্ষিকতার নিরিখে এই সরল রাশিটি আর যথেষ্ট নয়। তার বদলে আইনস্টাইন দেন একটি নতুন রাশি, যেটি বেগ <em>v</em> আলোর বেগ <em>c</em>-এর কাছে পৌঁছাতে থাকলে ক্রমে অসীমের দিকে এগোয়।
+</p>
+
+<div class="equation">E = mc² · 1 / √(1 − v²/c²)</div>
+
+<p class="para-bangla">
+  এই রাশির দিকে তাকালেই একটি গভীর ইঙ্গিত পাওয়া যায় — <em>v</em> যখন <em>c</em>-এর দিকে এগোয়, হরের √(1 − v²/c²) শূন্যের দিকে নামে, ফলে পুরো রাশিটি অসীমের দিকে ছোটে। অর্থাৎ কোনও বস্তুকে আলোর বেগে পৌঁছাতে গেলে অসীম পরিমাণ শক্তি লাগবে — যা পদার্থবিদ্যার পক্ষে অসম্ভব। তাই <em>যত বিপুল শক্তি দিয়েই</em> ত্বরণ ঘটানো হোক না কেন, বস্তুর বেগ সর্বদা <em>c</em>-এর চেয়ে কম থেকে যাবে। আলোর বেগ এক স্বাভাবিক, লঙ্ঘনাতীত উচ্চসীমা — এ-উপলব্ধিই আপেক্ষিকতার একটি বিখ্যাত ফলাফল।
+</p>
+
+<div class="simple-words">
+  <p>সরল কথায় — কোনও বস্তুর বেগ যত বাড়ে, তাকে আরও বাড়ানোর জন্য প্রয়োজনীয় শক্তির পরিমাণ অসমানুপাতিকভাবে বাড়তে থাকে। বেগ <em>c</em>-এর কাছাকাছি গেলে এই খরচ এত দ্রুত আকাশছোঁয়া হতে থাকে যে কার্যত আর বাড়ানো যায় না। অসীম শক্তি ছাড়া কোনও বস্তুকে আলোর বেগে পৌঁছানো যায় না — এই কারণেই আলো সব বেগের সর্বশেষ সীমা।</p>
+</div>
+
+<p class="para-bangla">
+  এই নতুন রাশিটিকে যদি ধারাবাহিকভাবে — অর্থাৎ <em>v</em>/<em>c</em>-এর ঘাত ধরে — বিস্তৃত করা হয়, তবে তিনটি প্রাথমিক পদ পাওয়া যায়। প্রথম পদ <em>mc</em>², যাতে বেগ একদমই নেই। দ্বিতীয় পদ ½<em>mv</em>² — অর্থাৎ ক্লাসিক্যাল বলবিদ্যার সেই চেনা গতিশক্তি। তৃতীয় পদটি (³⁄₈)<em>mv</em>⁴/<em>c</em>² — যা <em>v</em>/<em>c</em> ক্ষুদ্র হলে দ্বিতীয় পদের তুলনায় উপেক্ষণীয় ছোট। অর্থাৎ ধীরগতির ক্ষেত্রে আপেক্ষিকতার গতিশক্তি ক্লাসিক্যাল সূত্রের সঙ্গে কার্যত মিলে যায়; বিচ্যুতি দ্রুতগতিতেই দেখা দেয়।
+</p>
+
+<div class="passage">
+  <p class="en">If we develop the expression for the kinetic energy in the form of a series, we obtain… When v²/c² is small compared with unity, the third of these terms is always small in comparison with the second, which last is alone considered in classical mechanics. The first term mc² does not contain the velocity, and requires no consideration if we are only dealing with the question as to how the energy of a point-mass depends on the velocity. We shall speak of its essential significance later.</p>
+  <p class="bn">গতিশক্তির রাশিকে ধারা-আকারে বিস্তৃত করলে আমরা পাই — প্রথম পদ <em>mc</em>², দ্বিতীয় পদ ½<em>mv</em>², তৃতীয় পদ একটি ছোট সংশোধন। <em>v</em>²/<em>c</em>² একের তুলনায় ক্ষুদ্র হলে, তৃতীয় পদ দ্বিতীয়টির তুলনায় সর্বদা উপেক্ষণীয়; এই দ্বিতীয় পদটিকেই কেবল ক্লাসিক্যাল বলবিদ্যা ব্যবহার করে। প্রথম পদ <em>mc</em>²-এ বেগ নেই — তাই বস্তুর শক্তি বেগের সঙ্গে কীভাবে বদলায় সেই প্রশ্নে এটি গুরুত্বহীন। কিন্তু এই পদটির <em>স্বরূপগত</em> তাৎপর্য নিয়ে কথা বলব একটু পরেই।</p>
+</div>
+
+<p class="para-bangla">
+  অর্থাৎ গতিশক্তির পুরো রাশিকে আমরা একটু ঘুরিয়ে লিখলে পাই —
+</p>
+
+<div class="equation">KE = mc² · ( 1/√(1 − v²/c²) − 1 )</div>
+
+<p class="para-bangla">
+  এতদূর এসে আইনস্টাইন এবার যে ফলাফলটি ঘোষণা করছেন, তা বিশেষ আপেক্ষিকতা যা-কিছু দিয়েছে তার মধ্যে সবচেয়ে সাধারণ এবং সম্ভবত সবচেয়ে দূরপ্রসারীও — <span class="term">ভর-শক্তি সমতা <span class="en">(mass-energy equivalence)</span></span>। আপেক্ষিকতার আগে পদার্থবিদ্যা মাথায় রাখত দু’টি স্বতন্ত্র <span class="term">সংরক্ষণ <span class="en">(conservation)</span></span> নিয়ম — শক্তির সংরক্ষণ এবং ভরের সংরক্ষণ। দু’টিকে একে অন্যের থেকে স্বাধীন বলে মনে হতো। কিন্তু আপেক্ষিকতা এ-দুটিকে এক নিয়মে গেঁথে দেয়। আইনস্টাইন এখন সংক্ষেপে দেখাচ্ছেন কেমন করে এই ঐক্য জন্ম নিল, এবং তার অর্থই-বা কী।
+</p>
+
+<p class="para-bangla">
+  আপেক্ষিকতার নীতি দাবি করে — শক্তির সংরক্ষণ-নিয়ম কেবল একটি স্থানাঙ্ক ব্যবস্থা <em>K</em>-এর সাপেক্ষে নয়, <em>K</em>-এর সাপেক্ষে সমান সঞ্চারণে গতিশীল প্রতিটি স্থানাঙ্ক ব্যবস্থা <em>K′</em>-এর সাপেক্ষেও সমানভাবে সত্য হবে; সংক্ষেপে — প্রতিটি গ্যালিলীয় ব্যবস্থার সাপেক্ষে। ক্লাসিক্যাল বলবিদ্যার বিপরীতে, এক ব্যবস্থা থেকে অন্য ব্যবস্থায় যাওয়ার সেতুটি এখন আর গ্যালিলিও রূপান্তর নয় — লরেন্ৎস রূপান্তর। ম্যাক্সওয়েলের তড়িৎগতিবিদ্যার মৌল সমীকরণগুলো এর সঙ্গে যোগ করলে অপেক্ষাকৃত সরল হিসেব থেকে যে সিদ্ধান্ত আসে, তা চমকপ্রদ।
+</p>
+
+<div class="passage">
+  <p class="en">A body moving with the velocity v, which absorbs an amount of energy E₀ in the form of radiation without suffering an alteration in velocity in the process, has, as a consequence, its energy increased by an amount E₀/√(1 − v²/c²). … Thus the body has the same energy as a body of mass m + E₀/c² moving with the velocity v. Hence we can say: If a body takes up an amount of energy E₀, then its inertial mass increases by an amount E₀/c²; the inertial mass of a body is not a constant but varies according to the change in the energy of the body.</p>
+  <p class="bn"><em>v</em> বেগে চলমান একটি বস্তু যদি বিকিরণের আকারে <em>E</em>₀ পরিমাণ শক্তি গ্রহণ করে — কিন্তু এই প্রক্রিয়ায় তার বেগ অপরিবর্তিত থাকে — তবে তার শক্তি বাড়ে <em>E</em>₀/√(1 − v²/c²) পরিমাণে। গতিশক্তির রাশির সঙ্গে মিলিয়ে দেখলে পরিষ্কার — এই নতুন শক্তি সেই বস্তুর সমান, যার ভর <em>m</em> + <em>E</em>₀/<em>c</em>² এবং বেগ <em>v</em>। অর্থাৎ — কোনও বস্তু যদি <em>E</em>₀ পরিমাণ শক্তি গ্রহণ করে, তবে তার <span class="term">জড় ভর <span class="en">(inertial mass)</span></span> বৃদ্ধি পায় <em>E</em>₀/<em>c</em>² পরিমাণে; ভর তাই কোনও ধ্রুবক নয় — শক্তির পরিবর্তনের সঙ্গে সঙ্গে সে-ও বদলায়।</p>
+</div>
+
+<p class="para-bangla">
+  ফলে যা হয় তা হলো — কোনও বস্তু-ব্যবস্থার জড় ভরকে আমরা সরাসরি তার শক্তির পরিমাপ হিসেবেই গণ্য করতে পারি। ভরের সংরক্ষণ-নিয়মটি এখন আর কোনও স্বাধীন বিধান নয়, সে শক্তির সংরক্ষণ-নিয়মেরই একটি রূপ; এবং এ-নিয়ম তখনই কেবল কার্যকর যখন ব্যবস্থাটি বাইরে থেকে শক্তি নিচ্ছে না বা বাইরে শক্তি পাঠাচ্ছে না। বস্তু আর শক্তি — দুটি আলাদা সত্তা নয়, একই সত্তার দুই মুখ। শক্তির রাশিটিকে ঘুরিয়ে লিখলে আমরা পাই — শক্তি = <em>mc</em>² + (বাকি অংশ) — এবং দেখি, বহুদিন ধরে যে <em>mc</em>² পদটির দিকে আমরা কৌতূহল-ভরা চোখে তাকিয়ে আছি, সেটি আসলে <em>E</em>₀ গ্রহণ করার <em>আগে</em> বস্তুটির যে শক্তি ছিল তা-ই।
+</p>
+
+<div class="equation">E₀ = m₀c²</div>
+
+<div class="simple-words">
+  <p>সহজ কথায় — প্রতিটি স্থিতিশীল বস্তু নিজের ভেতরে এক বিপুল পরিমাণ শক্তি বহন করছে; সেই শক্তির পরিমাণ তার <span class="term">নিজ-ভর <span class="en">(rest mass, m₀)</span></span>-কে আলোর বেগের বর্গ দিয়ে গুণ করলেই পাওয়া যায়। <em>c</em>² একটি প্রকাণ্ড সংখ্যা; ফলে এক গ্রাম ভরের ভেতরও আছে অকল্পনীয় পরিমাণ শক্তি। ভর আর শক্তি — দু’টি আলাদা মুদ্রা নয়; একই মুদ্রার দু’টি পিঠ, যার বিনিময়-হার <em>c</em>²।</p>
+</div>
+
+<div class="takeaway">
+  <p>বিশেষ আপেক্ষিকতার সবচেয়ে বিখ্যাত ফলাফল — ভর আর শক্তি অভিন্ন: <em>E</em>₀ = <em>m</em>₀<em>c</em>²। ভরের সংরক্ষণ আর শক্তির সংরক্ষণ — দু’টি স্বতন্ত্র নিয়ম নয়, একই নিয়মের দু’টি রূপ। প্রতিটি বস্তুর ভেতর তার নিজ-ভরের অনুপাতে এক বিপুল শক্তি লুকিয়ে আছে।</p>
+  <p class="en-restate">Mass and energy are one and the same — E₀ = m₀c². The conservation of mass and the conservation of energy merge into a single law: the inertial mass of a body is a measure of its energy content.</p>
+</div>
+
+<p class="para-bangla">
+  আইনস্টাইন এ-প্রসঙ্গে সততার সঙ্গে একটি কথা যোগ করছেন — ১৯২০ সালের এই লেখার সময় পর্যন্ত এই সম্পর্কটিকে সরাসরি পরীক্ষাগারে যাচাই করা যাচ্ছিল না; কারণ <em>E</em>₀-এর যে পরিবর্তন আমরা কোনও ব্যবস্থায় ঘটাতে পারি, তা এত ছোট যে এর ফলে ভরের বদল চোখে পড়ার মতো হয় না। <em>E</em>₀/<em>c</em>² রাশিটি বস্তুর মূল ভর <em>m</em>-এর তুলনায় উপেক্ষণীয়। এই কারণেই — এবং কেবল এই কারণেই — ক্লাসিক্যাল বলবিদ্যা ভরের সংরক্ষণকে একটি স্বাধীন বিধান হিসেবে এতদিন সফলভাবে দাঁড় করিয়ে রাখতে পেরেছিল।<sup><a href="#fn1" id="fnref1">১</a></sup>
+</p>
+
+<div class="passage">
+  <p class="en">Let me add a final remark of a fundamental nature. The success of the Faraday-Maxwell interpretation of electromagnetic action at a distance resulted in physicists becoming convinced that there are no such things as instantaneous actions at a distance (not involving an intermediary medium) of the type of Newton's law of gravitation. According to the theory of relativity, action at a distance with the velocity of light always takes the place of instantaneous action at a distance or of action at a distance with an infinite velocity of transmission.</p>
+  <p class="bn">একটি মৌলিক প্রকৃতির শেষ মন্তব্য যোগ করে নিই। ফ্যারাডে-ম্যাক্সওয়েলের যে ব্যাখ্যা দূরবর্তী তড়িৎ-চৌম্বক ক্রিয়াকে মাধ্যম-নির্ভর করে দেখিয়েছে — তার সাফল্যে পদার্থবিদেরা এখন এই বিশ্বাসে এসেছেন যে নিউটনের মাধ্যাকর্ষণ-সূত্রের মতো <em>তাৎক্ষণিক দূর-ক্রিয়া</em> বলে আসলে কিছু নেই; এমন কোনও ক্রিয়া যা কোনও মাধ্যম ছাড়াই দূরবর্তী বস্তুতে এক লহমায় পৌঁছে যায়। আপেক্ষিকতার নিরিখে তাৎক্ষণিক দূর-ক্রিয়া অথবা অসীম বেগে ছুটে যাওয়া দূর-ক্রিয়ার জায়গা নেয় সর্বদা একটি দূর-ক্রিয়া যা আলোর বেগে সংক্রমিত হয়। আলোর বেগ <em>c</em> যে এই তত্ত্বে এত মৌলিক ভূমিকা নেয়, এ-ও তারই একটি দিক। দ্বিতীয় খণ্ডে আমরা দেখব — সাধারণ আপেক্ষিকতায় এই ফলাফলটি কেমনভাবে আরও বদলে যায়।</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+<div class="footnotes">
+  <h3>টীকা</h3>
+  <ol>
+    <li id="fn1">আইনস্টাইনের ১৯২০-পরবর্তী একটি সংক্ষিপ্ত টীকায় উল্লেখ আছে — পরীক্ষামূলকভাবে <em>E</em> = <em>mc</em>² সম্পর্কটি বহুবার নিঃসন্দেহে প্রমাণিত হয়েছে। পারমাণবিক বিক্রিয়া আর নক্ষত্রের ভেতরের নিউক্লিয় প্রক্রিয়াগুলো এ-সম্পর্কের প্রাত্যহিক সাক্ষী। <a href="#fnref1" aria-label="ফিরে যান">↩</a></li>
+  </ol>
+</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch14_heuristic-value.html">← অধ্যায় ১৪</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch16_experience-special.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ১৫ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch15_general-results'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

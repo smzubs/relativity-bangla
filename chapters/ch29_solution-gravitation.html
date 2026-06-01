@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>মাধ্যাকর্ষণ সমস্যার সমাধান — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ২৯ — The Solution of the Problem of Gravitation on the Basis of the General Principle of Relativity · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a class="active" href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part II · §29</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">XXIX</div>
+      <h1 class="chapter-title">মাধ্যাকর্ষণ সমস্যার সমাধান</h1>
+      <p class="chapter-title-en">The Solution of the Problem of Gravitation on the Basis of the General Principle of Relativity</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  এতদূর পথ যিনি আমাদের সঙ্গে এসেছেন, তাঁর কাছে এই অধ্যায়ে পৌঁছে মাধ্যাকর্ষণ সমস্যার সমাধান-পদ্ধতি বুঝে নেওয়া আর কঠিন কাজ নয়। আইনস্টাইন এখানে দেখাচ্ছেন — সাধারণ আপেক্ষিকতার নীতি কীভাবে নিউটনের পুরোনো ধাঁধাটি — “মহাকর্ষ কী?” — এক নতুন ভাষায় বলে দেয়; এবং সেই ভাষা শুধুই সুন্দর নয়, পর্যবেক্ষণেও মাথা উঁচু করে দাঁড়িয়ে আছে।
+</p>
+
+<p class="para-bangla">
+  শুরু হচ্ছে এমন একটি অঞ্চল থেকে যেখানে মাধ্যাকর্ষণ বলতে কিছু নেই — অর্থাৎ একটি <span class="term">গ্যালিলীয় অঞ্চল <span class="en">(Galileian domain)</span></span>, যেখানে কোনও <span class="term">গ্যালিলীয় নির্দেশ-বস্তু <span class="en">(reference-body K)</span></span>-এর সাপেক্ষে মাধ্যাকর্ষণ ক্ষেত্র শূন্য। এই K-এর সাপেক্ষে মাপ-দণ্ড, ঘড়ি ও বিচ্ছিন্ন বস্তু-বিন্দুদের আচরণ আমরা ইতিমধ্যেই বিশেষ আপেক্ষিকতা থেকে জানি — “বিচ্ছিন্ন” বস্তুরা সরলরেখায় ও সমান বেগে চলে।
+</p>
+
+<div class="passage">
+  <p class="en">We start off on a consideration of a Galileian domain, i.e. a domain in which there is no gravitational field relative to the Galileian reference-body K. … Now let us refer this domain to a random Gauss coordinate system or to a “mollusc” as reference-body K1. Then with respect to K1 there is a gravitational field G (of a particular kind).</p>
+  <p class="bn">আমরা শুরু করি একটি গ্যালিলীয় অঞ্চল দিয়ে — যে অঞ্চলে গ্যালিলীয় নির্দেশ-বস্তু K-এর সাপেক্ষে কোনও মাধ্যাকর্ষণ ক্ষেত্র নেই। এবার সেই একই অঞ্চলটিকে যদি যেকোনো একটি যথেচ্ছ <span class="term">গাউস স্থানাঙ্ক-ব্যবস্থায় <span class="en">(Gauss coordinate system)</span></span> — অর্থাৎ একটি “মোলাস্ক” নির্দেশ-বস্তু K1-এর সাপেক্ষে — প্রকাশ করি, তবে K1-এর সাপেক্ষে একটি বিশেষ ধরনের মাধ্যাকর্ষণ ক্ষেত্র G জেগে ওঠে।</p>
+</div>
+
+<p class="para-bangla">
+  K1-এ মাপ-দণ্ড, ঘড়ি ও মুক্ত বস্তু-বিন্দু কীভাবে চলবে — সেটি কেবল গাণিতিক রূপান্তরের মাধ্যমেই বের হয়ে আসে। এই আচরণটিকেই আইনস্টাইন ব্যাখ্যা করেন “G ক্ষেত্রের প্রভাবে মাপ-দণ্ড, ঘড়ি ও বস্তু-বিন্দুর আচরণ” বলে। তারপর তিনি একটি অনুমান যোগ করেন — অত্যন্ত সাহসী অথচ অত্যন্ত স্বাভাবিক একটি অনুমান: এই একই নিয়মেই মাধ্যাকর্ষণ ক্ষেত্র মাপ-দণ্ড, ঘড়ি ও মুক্ত বস্তু-বিন্দুর উপর প্রভাব ফেলবে — তখনও, যখন ক্ষেত্রটি আর কোনও গ্যালিলীয় বিশেষ-ক্ষেত্র থেকে স্রেফ স্থানাঙ্ক-রূপান্তরে পাওয়া যাচ্ছে না।
+</p>
+
+<p class="para-bangla">
+  পরের ধাপ — G ক্ষেত্রের স্থান-সময়-আচরণটিকে এমন একটি নিয়মে গাঁথা, যে নিয়ম যে-কোনও মোলাস্ক বেছে নিলেই সমান-সত্য থাকবে। কিন্তু এই নিয়মটি এখনও মাধ্যাকর্ষণের সাধারণ নিয়ম নয় — কারণ এতদূর পর্যন্ত আমরা কেবল একটি বিশেষ ধরনের ক্ষেত্রের কথা বলেছি, যেটি গ্যালিলীয় বিশেষ-ক্ষেত্র থেকে রূপান্তরে পাওয়া। সাধারণ নিয়মে পৌঁছাতে হলে এই বিশেষ নিয়মটিরই একটি সাধারণীকরণ লাগবে। আইনস্টাইন বলেন, খেয়াল-খুশিমতো সাধারণীকরণ নয় — তিনটি দাবি মেনে চলতে হবে:
+</p>
+
+<div class="simple-words">
+  <p>সংক্ষেপে বললে — (ক) সাধারণীকৃত নিয়মটিও সাধারণ আপেক্ষিকতার নীতি মেনে চলবে; (খ) ক্ষেত্র উদ্‌দীপ্ত করার ক্ষেত্রে পদার্থের কেবল জড় ভর — অর্থাৎ §১৫ অনুযায়ী কেবল তার শক্তি — গুরুত্বপূর্ণ; (গ) মাধ্যাকর্ষণ ক্ষেত্র ও পদার্থ মিলিয়ে শক্তি (ও ভরবেগ) সংরক্ষণের নিয়ম মেনে চলবে।</p>
+</div>
+
+<p class="para-bangla">
+  এই তিনটি দাবির ভেতর দিয়ে আইনস্টাইন পৌঁছে যান মাধ্যাকর্ষণের সাধারণ <span class="term">ক্ষেত্র-সমীকরণ <span class="en">(field equations)</span></span>-এ — সেই সমীকরণ, যেখানে পদার্থ-শক্তির বিন্যাসই বলে দেয় কন্টিনিউয়ামের জ্যামিতি কেমন হবে। এরপর সাধারণ আপেক্ষিকতার নীতি আমাদের আরও একটি ক্ষমতা দেয় — মাধ্যাকর্ষণ ক্ষেত্র অনুপস্থিত থাকলে যেসব প্রক্রিয়া পরিচিত নিয়মে চলত (যেমন বিশেষ আপেক্ষিকতা যেগুলোকে ইতিমধ্যেই ধরে নিয়েছে), মাধ্যাকর্ষণ ক্ষেত্র থাকলে সেই একই প্রক্রিয়াগুলোর উপর ক্ষেত্রের প্রভাব ঠিক কেমন হবে — সেটিও আমরা একই পদ্ধতিতে বের করে নিতে পারি।
+</p>
+
+<p class="para-bangla">
+  এইভাবে সাধারণ আপেক্ষিকতা থেকে যে মাধ্যাকর্ষণ-তত্ত্ব বেরিয়ে আসে, তার সৌন্দর্য তো আছেই; §২১-এ ক্লাসিক্যাল বলবিদ্যার যে দুর্বলতা ধরা পড়েছিল, সেটিও দূর হয়; জড় ও মাধ্যাকর্ষীয় ভরের সমতা — যা এতকাল কেবল পর্যবেক্ষণমূলক সত্য ছিল — তারও একটি ব্যাখ্যা মেলে। কিন্তু এর বাইরেও একটি বড় পাওয়া আছে — জ্যোতির্বিজ্ঞানের একটি পুরোনো পর্যবেক্ষণ, যার সামনে ক্লাসিক্যাল বলবিদ্যা অক্ষম, তার ব্যাখ্যাও এই তত্ত্ব দিয়ে দেয়।
+</p>
+
+<p class="para-bangla">
+  যদি আমরা তত্ত্বটির প্রয়োগ কেবল দুর্বল মাধ্যাকর্ষণ ক্ষেত্রে সীমাবদ্ধ রাখি, এবং যদি স্থানাঙ্ক-ব্যবস্থার সাপেক্ষে সমস্ত ভরের বেগ আলোর বেগের তুলনায় ছোট হয়, তবে প্রথম অনুমান হিসেবে আমরা নিউটনের তত্ত্বটিই পাই। অর্থাৎ নিউটনের নিয়মটি এখানে কোনও বাড়তি অনুমান ছাড়াই বেরিয়ে আসে — অথচ নিউটনকে নিজেই অনুমান করতে হয়েছিল যে দুটি পরস্পর-আকর্ষণকারী বস্তু-বিন্দুর মধ্যে আকর্ষণ-বল তাদের দূরত্বের বর্গের বিপরীত-অনুপাতিক।
+</p>
+
+<div class="passage">
+  <p class="en">If we confine the application of the theory to the case where the gravitational fields can be regarded as being weak, and in which all masses move with respect to the coordinate system with velocities which are small compared with the velocity of light, we then obtain as a first approximation the Newtonian theory.</p>
+  <p class="bn">যদি তত্ত্বটির প্রয়োগ আমরা এমন ক্ষেত্রে সীমাবদ্ধ রাখি যেখানে মাধ্যাকর্ষণ ক্ষেত্রকে দুর্বল ধরা যায়, এবং স্থানাঙ্ক-ব্যবস্থার সাপেক্ষে সমস্ত ভরের বেগ আলোর বেগের তুলনায় ছোট, তবে প্রথম অনুমান হিসেবে আমরা ঠিক <span class="term">নিউটনীয় সীমা <span class="en">(Newtonian limit)</span></span>-তেই পৌঁছাই — অর্থাৎ নিউটনের তত্ত্বই।</p>
+</div>
+
+<p class="para-bangla">
+  হিসেব আরেকটু সূক্ষ্ম করলে নিউটনের তত্ত্ব থেকে কিছু বিচ্যুতি দেখা দেয়। এদের প্রায় সবই এত ছোট যে বর্তমান পর্যবেক্ষণের ক্ষমতায় ধরা পড়ার কথা নয়। কিন্তু এর মধ্যে একটি বিচ্যুতির দিকে আইনস্টাইন বিশেষভাবে আমাদের মনোযোগ আকর্ষণ করেন। নিউটনের তত্ত্ব অনুযায়ী একটি গ্রহ সূর্যের চারদিকে উপবৃত্তে ঘুরে; এবং যদি অন্যান্য গ্রহের প্রভাব ও স্থির-তারাদের নিজস্ব গতি বাদ দেওয়া যায়, তবে সেই উপবৃত্তটি স্থির-তারাদের সাপেক্ষে চিরকাল একই অবস্থানে থাকার কথা। পর্যবেক্ষিত গতিকে এই দুটি প্রভাবের জন্য সংশোধন করার পর নিউটনের তত্ত্ব যদি পুরোপুরি ঠিক হয়, তবে গ্রহের কক্ষপথ স্থির-তারাদের সাপেক্ষে স্থির একটি উপবৃত্তই হওয়ার কথা। এই সিদ্ধান্ত একটি ব্যতিক্রম ছাড়া সমস্ত গ্রহের জন্য নিশ্চিতভাবে যাচাই হয়ে গিয়েছে। ব্যতিক্রমটি একটিই — সূর্যের সবচেয়ে কাছের গ্রহ, <span class="term">বুধ <span class="en">(Mercury)</span></span>।
+</p>
+
+<div class="passage">
+  <p class="en">Since the time of Leverrier, it has been known that the ellipse corresponding to the orbit of Mercury, after it has been corrected for the influences mentioned above, is not stationary with respect to the fixed stars, but that it rotates exceedingly slowly in the plane of the orbit and in the sense of the orbital motion. The value obtained for this rotary movement of the orbital ellipse was 43 seconds of arc per century.</p>
+  <p class="bn">লেভেরিয়ের সময় থেকে জানা ছিল — উপরোক্ত প্রভাবগুলোর জন্য সংশোধনের পরও বুধের কক্ষপথের উপবৃত্তটি স্থির-তারাদের সাপেক্ষে স্থির থাকে না; বরং কক্ষপথের তলেই, কক্ষপথের ঘূর্ণনের দিকেই সে অত্যন্ত ধীরে ঘুরতে থাকে। এই ঘূর্ণনের পরিমাপ পাওয়া গিয়েছিল — শতাব্দীতে ৪৩ আর্কসেকেন্ড, যে মান কয়েক আর্কসেকেন্ডের ভিতরই নিশ্চিতভাবে শুদ্ধ। ক্লাসিক্যাল বলবিদ্যা এই প্রভাবটি ব্যাখ্যা করতে গিয়ে এমন সব অনুমান বানাতে বাধ্য হয়েছিল, যাদের সম্ভাবনা প্রায় শূন্য — এবং যেগুলো কেবল এই একটি ফল ব্যাখ্যার জন্যই কাঁধে চাপানো হয়েছিল।</p>
+</div>
+
+<p class="para-bangla">
+  সাধারণ আপেক্ষিকতার ভিত্তিতে হিসেব কষলে দেখা যায় — সূর্যকে কেন্দ্র করে প্রত্যেক গ্রহের উপবৃত্তই ঠিক ওই দিকেই ঘুরবে; অধিকাংশ গ্রহের ক্ষেত্রে সেই ঘূর্ণন এত ছোট যে আজকের পর্যবেক্ষণে ধরা পড়ার নয়; কিন্তু বুধের ক্ষেত্রে তা দাঁড়াবে শতাব্দীতে ঠিক ৪৩ আর্কসেকেন্ড — পর্যবেক্ষণের সঙ্গে নিখুঁত মিলে। আইনস্টাইনের তত্ত্ব দিয়ে এই <span class="term">অনুসূর-গতি <span class="en">(perihelion precession)</span></span>-র ব্যাখ্যা মেলে কোনও বাড়তি অনুমান ছাড়াই — যা নিউটনীয় বলবিদ্যা শতবর্ষেও পারেনি।
+</p>
+
+<p class="para-bangla">
+  এই একটির বাইরে এ-তত্ত্ব থেকে আরও দু’টি সিদ্ধান্ত আজ পর্যন্ত পর্যবেক্ষণে যাচাই করা গেছে — প্রথমটি, সূর্যের মাধ্যাকর্ষণ ক্ষেত্রে আলোর রশ্মির বক্রতা;<sup><a href="#fn1" id="fnref1">১</a></sup> এবং দ্বিতীয়টি, বড় তারা থেকে আসা আলোর বর্ণালি-রেখার স্থানচ্যুতি — পৃথিবীতে একই ধরনের পরমাণু থেকে যে বর্ণালি-রেখা পাওয়া যায়, তার তুলনায়।<sup><a href="#fn2" id="fnref2">২</a></sup> তত্ত্বের এই দুটি ভবিষ্যদ্বাণীই পর্যবেক্ষণে নিশ্চিত হয়ে গেছে।
+</p>
+
+<div class="passage">
+  <p class="en">… the curvature of light rays by the gravitational field of the sun, and a displacement of the spectral lines of light reaching us from large stars, as compared with the corresponding lines for light produced in an analogous manner terrestrially. … These two deductions from the theory have both been confirmed.</p>
+  <p class="bn">… সূর্যের মাধ্যাকর্ষণ ক্ষেত্রে আলোর রশ্মির বক্রতা, এবং বড় তারা থেকে আসা আলোর বর্ণালি-রেখার সেই স্থানচ্যুতি — পৃথিবীতে একই উপায়ে তৈরি (অর্থাৎ একই ধরনের পরমাণু থেকে উৎপন্ন) আলোর সংশ্লিষ্ট রেখার তুলনায়। … তত্ত্বের এই দু’টি সিদ্ধান্তই পর্যবেক্ষণে নিশ্চিত হয়ে গেছে।</p>
+</div>
+
+<div class="takeaway">
+  <p>সাধারণ আপেক্ষিকতা-ভিত্তিক মাধ্যাকর্ষণ-তত্ত্ব আজ পর্যন্ত তিনটি পর্যবেক্ষণে নিজেকে প্রমাণ করেছে — (১) সূর্যের পাশে আলোর রশ্মির বক্রতা (≈ ১.৭ আর্কসেকেন্ড); (২) বুধের অনুসূর-গতি (শতাব্দীতে ৪৩ আর্কসেকেন্ড — এতকালের রহস্য); (৩) মাধ্যাকর্ষণীয় <span class="term">লাল-সরণ <span class="en">(gravitational redshift)</span></span>। দুর্বল ক্ষেত্রের সীমায় তত্ত্বটি নিউটনের সূত্রকেই ফিরিয়ে দেয় — কোনও বাড়তি অনুমান ছাড়াই।</p>
+  <p class="en-restate">Three observational confirmations — light deflection by the sun, the 43″/century perihelion advance of Mercury, and gravitational redshift; with Newton's law recovered as the weak-field limit.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+<div class="footnotes">
+  <h3>টীকা</h3>
+  <ol>
+    <li id="fn1">প্রথম পর্যবেক্ষণ করেছিলেন এডিংটন ও অন্যরা ১৯১৯ সালে। (দ্রষ্টব্য পরিশিষ্ট III, পৃষ্ঠা ১২৬–১২৯।) <a href="#fnref1" aria-label="ফিরে যান">↩</a></li>
+    <li id="fn2">প্রতিষ্ঠা করেন অ্যাডামস্‌, ১৯২৪ সালে। (দ্রষ্টব্য পৃষ্ঠা ১৩২।) <a href="#fnref2" aria-label="ফিরে যান">↩</a></li>
+  </ol>
+</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch28_exact-formulation.html">← অধ্যায় ২৮</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch30_cosmological-newton.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ২৯ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch29_solution-gravitation'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="পরিশিষ্ট I — Simple Derivation of the Lorentz Transformation · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a class="active" href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Appendix I</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">পরিশিষ্ট</div>
+      <div class="chapter-number-glyph">I</div>
+      <h1 class="chapter-title">লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</h1>
+      <p class="chapter-title-en">Simple Derivation of the Lorentz Transformation</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  মূল গ্রন্থের §১১-এ আইনস্টাইন <span class="term">লরেন্‌ৎস রূপান্তর <span class="en">(Lorentz transformation)</span></span>-এর চারটি সমীকরণ সরাসরি লিখে দিয়েছেন, কিন্তু সেগুলো কোথা থেকে এল — সেই ব্যুৎপত্তি বইয়ের মূল-পাঠে দেননি। এই পরিশিষ্টে তিনি সেই ফাঁকটাই পূরণ করছেন। দু’টি অনুমান-পাথরের উপর দাঁড়িয়ে — <em>আপেক্ষিকতার নীতি</em> এবং <em>আলোর বেগের ধ্রুবতা</em> — তিনি ধাপে ধাপে দেখাবেন, কেবল প্রাথমিক বীজগণিতের সাহায্যে কীভাবে চারটি রূপান্তর-সমীকরণ অনিবার্যভাবে বেরিয়ে আসে।
+</p>
+
+<p class="para-bangla">
+  ছবির বিন্যাসটি §১১-এর ‘Fig. 2’-এর মতোই। আমাদের দু’টি <span class="term">স্থানাঙ্ক ব্যবস্থা <span class="en">(coordinate system)</span></span> — K এবং K′ — যাদের x-অক্ষ চিরকাল মিলে রয়েছে; K′ চলছে K-এর সাপেক্ষে x-অক্ষ বরাবর সমান বেগে v। সমস্যাটিকে সরল করতে আইনস্টাইন প্রথমে কেবল সেই ঘটনাগুলোই বিবেচনা করছেন যেগুলো x-অক্ষের উপর ঘটে। K-তে এমন একটি ঘটনার স্থান-সময় হলো (x, t), আর K′-তে সেই একই ঘটনার স্থান-সময় (x′, t′)। আমাদের কাজ — x ও t দেওয়া থাকলে x′ ও t′ বের করা।
+</p>
+
+<p class="para-bangla">
+  প্রথমে x-অক্ষের ধনাত্মক দিকে যাওয়া একটি আলো-সংকেতের কথা ভাবি। K-এর সাপেক্ষে এই সংকেতের গতি c, তাই এর সমীকরণ x = ct, অর্থাৎ x − ct = 0। কিন্তু আলোর বেগের ধ্রুবতার নীতি অনুযায়ী একই আলো-সংকেত K′-এর সাপেক্ষেও বেগ c-তেই চলছে; কাজেই K′-তে তাকে অবশ্যই বাধ্য থাকতে হবে অনুরূপ সমীকরণে — x′ − ct′ = 0।
+</p>
+
+<div class="equation">x − ct = 0&nbsp;&nbsp;&nbsp;&nbsp;…(১)</div>
+<div class="equation">x′ − ct′ = 0&nbsp;&nbsp;&nbsp;&nbsp;…(২)</div>
+
+<div class="passage">
+  <p class="en">Those space-time points (events) which satisfy (1) must also satisfy (2). Obviously this will be the case when the relation (x′ − ct′) = λ(x − ct) … (3) is fulfilled in general, where λ indicates a constant; for, according to (3), the disappearance of (x − ct) involves the disappearance of (x′ − ct′).</p>
+  <p class="bn">যে স্থান-সময়-বিন্দুগুলো (১) মেনে চলে, তাদের অবশ্যই (২)-ও মেনে চলতে হবে। স্পষ্টতই তা ঘটবে যদি সাধারণভাবে একটি সম্পর্ক বজায় থাকে — (x′ − ct′) = λ(x − ct), যেখানে λ একটি ধ্রুবক; কারণ এই সম্পর্ক অনুযায়ী (x − ct) শূন্য হলেই (x′ − ct′)-ও শূন্য হয়ে যায়।</p>
+</div>
+
+<div class="equation">(x′ − ct′) = λ (x − ct)&nbsp;&nbsp;&nbsp;&nbsp;…(৩)</div>
+
+<div class="simple-words">
+  <p>একটু চমকে যাওয়ার কথা — কেন (১) আর (২) একসঙ্গে সত্যি হতে হলে দু’টিকে λ-গুণিতকের সম্পর্কে বাঁধতেই হবে? কারণ আইনস্টাইন ধরে নিচ্ছেন রূপান্তরটি <em>রৈখিক</em> (linear) — অর্থাৎ x′ আর t′ যথাক্রমে x ও t-এর প্রথম-ক্রমিক সমাহার। রৈখিকতা না-মানলে অভিন্ন কোনও জড়-ব্যবস্থা থাকে না, একই দণ্ড জায়গাভেদে অন্যরকম দেখাত। রৈখিক রূপান্তরে যদি ‘x − ct = 0’ ‘x′ − ct′ = 0’-এ যেতে বাধ্য, তবে দু’টিকে কেবল একটি ধ্রুবক λ দিয়ে গুণ করে পাওয়া যাবে — অন্যথা নয়।</p>
+</div>
+
+<p class="para-bangla">
+  ঠিক একইরকম যুক্তি যদি আমরা x-অক্ষের ঋণাত্মক দিকে যাওয়া আলো-সংকেতের ক্ষেত্রে প্রয়োগ করি, তবে পাব আরেকটি অনুরূপ সম্পর্ক। সেখানে x = −ct, অর্থাৎ x + ct = 0; এবং সেই কারণে K′-তেও x′ + ct′ = 0। সুতরাং একই যুক্তিতে —
+</p>
+
+<div class="equation">(x′ + ct′) = μ (x + ct)&nbsp;&nbsp;&nbsp;&nbsp;…(৪)</div>
+
+<p class="para-bangla">
+  এবার আমরা (৩) ও (৪)-কে যোগ করি ও বিয়োগ করি। সুবিধার জন্য নতুন দু’টি ধ্রুবক a ও b সংজ্ঞায়িত করি λ ও μ-এর জায়গায় — a = (λ + μ)/2 এবং b = (λ − μ)/2। তখন (৩) আর (৪) মিলে দাঁড়ায়:
+</p>
+
+<div class="equation">x′ = a x − b ct</div>
+<div class="equation">ct′ = a ct − b x&nbsp;&nbsp;&nbsp;&nbsp;…(৫)</div>
+
+<p class="para-bangla">
+  সমস্যাটি এখন কার্যত সমাধান হয়ে গেছে — কেবল a ও b-এর মান জানতে পারলেই হলো। সেই মান বের করতে এবার আইনস্টাইন তিনটি ভৌত শর্ত পরপর প্রয়োগ করবেন — প্রথমে <span class="term">মূল-বিন্দু শর্ত <span class="en">(origin condition)</span></span>, তারপর আপেক্ষিকতার নীতির <span class="term">পরস্পরা <span class="en">(reciprocity)</span></span>, এবং সবশেষে আলোর বেগের ধ্রুবতা।
+</p>
+
+<p class="para-bangla">
+  মূল-বিন্দু শর্ত কী? K′-এর মূল-বিন্দুর জন্য সর্বদা x′ = 0। আবার K-এর সাপেক্ষে এই মূল-বিন্দু v বেগে চলছে, তাই K-তে তার অবস্থান x = vt। (৫)-এর প্রথম সমীকরণে x′ = 0 আর x = vt বসিয়ে পাই 0 = a vt − b ct, অর্থাৎ —
+</p>
+
+<div class="equation">b = (v / c) · a&nbsp;&nbsp;&nbsp;&nbsp;…(৬)</div>
+
+<div class="passage">
+  <p class="en">If we call v the velocity with which the origin of K′ is moving relative to K, we then have b = (v/c) a … In short, we can designate v as the relative velocity of the two systems.</p>
+  <p class="bn">K-এর সাপেক্ষে K′-এর মূল-বিন্দু যে বেগে চলছে তাকে যদি v বলি, তবে আমরা পাই b = (v/c) a … সংক্ষেপে, v-কে আমরা দু’টি ব্যবস্থার পরস্পর-সাপেক্ষ বেগ বলে চিহ্নিত করতে পারি।</p>
+</div>
+
+<p class="para-bangla">
+  লক্ষ করুন — একই v আমরা পেতাম যদি K′-এর অন্য কোনও বিন্দুর K-সাপেক্ষ বেগ মাপতাম, কিংবা K-এর কোনও বিন্দুর K′-সাপেক্ষ বেগ (যা x-অক্ষের ঋণাত্মক দিকে নির্দেশিত) মাপতাম। তাই v সত্যিই দু’টি ব্যবস্থার আপেক্ষিক বেগ — কোনও পক্ষপাতমূলক নাম নয়।
+</p>
+
+<p class="para-bangla">
+  এবার আসে দ্বিতীয় শর্ত — পরস্পরা। আপেক্ষিকতার নীতি বলছে, K-এর সাপেক্ষে স্থির অবস্থায় থাকা একটি একক-মাপ-দণ্ডের দৈর্ঘ্য K′ থেকে যেভাবে মাপা হবে, K′-এর সাপেক্ষে স্থির একটি একক-মাপ-দণ্ডের দৈর্ঘ্যও K থেকে ঠিক সেইভাবেই মাপা যাবে — দু’টি ব্যবস্থার ভূমিকা অদলবদল করলেও ফল একই। এই প্রতিসাম্যই সংকোচন-সহগের সংখ্যা নির্ধারণ করে দেয়।
+</p>
+
+<div class="simple-words">
+  <p>পরস্পরা মানে — “তুমি আমাকে যতটুকু সংকুচিত দেখো, আমিও তোমাকে ঠিক ততটুকুই সংকুচিত দেখব।” কোনও একপক্ষীয় সুবিধা নেই; কোনও জড়-ব্যবস্থাই অন্যটির চেয়ে বিশেষ নয়। এই প্রতিসাম্য না-থাকলে আপেক্ষিকতার নীতিই মিথ্যা হয়ে যেত।</p>
+</div>
+
+<p class="para-bangla">
+  এই শর্তটি গণিতে ফলাতে আইনস্টাইন একটি কৌশল দেখান — তিনি প্রথমে K থেকে K′-এর একটি ‘মুহূর্ত-চিত্র’ (snapshot) নিচ্ছেন, অর্থাৎ K-এর t-এর কোনও একটি নির্দিষ্ট মান, বলা যাক t = 0, বসিয়ে দিচ্ছেন। তখন (৫)-এর প্রথম সমীকরণ দাঁড়ায় x′ = a x। সুতরাং K′-এ যে দু’টি বিন্দু Δx′ = 1 দূরত্বে আছে, এই মুহূর্ত-চিত্রে তারা পরস্পর থেকে দূরে দেখাবে Δx = 1/a দূরত্বে।
+</p>
+
+<p class="para-bangla">
+  এবার ঠিক বিপরীত মুহূর্ত-চিত্র — এবার K′ থেকে K-কে দেখা, অর্থাৎ t′ = 0 বসানো। (৫) থেকে t-কে নিকেশ করে এবং (৬)-এর সম্পর্ক ব্যবহার করে আইনস্টাইন পান x′ = a (1 − v²/c²) x। অর্থাৎ K-এর দু’টি বিন্দু যাদের পারস্পরিক দূরত্ব ১, তারা এই মুহূর্ত-চিত্রে দেখাবে Δx′ = a (1 − v²/c²) দূরত্বে। পরস্পরা শর্ত বলছে — দুই মুহূর্ত-চিত্র একই হতে হবে; কাজেই 1/a = a (1 − v²/c²), যা থেকে সরাসরি বেরিয়ে আসে —
+</p>
+
+<div class="equation">a = 1 / √(1 − v² / c²)&nbsp;&nbsp;&nbsp;&nbsp;…(৭)</div>
+
+<p class="para-bangla">
+  এই a আর (৬)-এর b — দু’টি ধ্রুবকের মান (৫)-এ বসালে বেরিয়ে আসে x ও t-এর জন্য §১১-এর প্রথম ও চতুর্থ লরেন্‌ৎস সমীকরণ, যথাক্রমে x′ = (x − vt)/√(1 − v²/c²) এবং t′ = (t − vx/c²)/√(1 − v²/c²)। এই দু’টিই হলো x-অক্ষের উপর ঘটে যাওয়া ঘটনাগুলোর জন্য পূর্ণ লরেন্‌ৎস রূপান্তর। এটি যে চিরাচরিতভাবে x′² − c²t′² = x² − c²t² সম্পর্কটি বজায় রাখে — সেটিও সহজেই যাচাই করা যায়।
+</p>
+
+<div class="equation">x′² − c²t′² = x² − c²t²&nbsp;&nbsp;&nbsp;&nbsp;…(৮ক)</div>
+
+<p class="para-bangla">
+  এবার বাকি দু’টি সমীকরণ — y′ = y এবং z′ = z — শুধু সংযোজন করে দিলেই হলো। কারণ K এবং K′-এর আপেক্ষিক চলন x-অক্ষ বরাবর; অক্ষের প্রস্থ-দিকে দু’টি ব্যবস্থায় কোনও পার্থক্যই নেই। এই সংযোজনের পর সমগ্র লরেন্‌ৎস রূপান্তরটি সব দিকেই — শুধু x-অক্ষ বরাবর নয়, যে-কোনও দিকে চলমান আলোর বেগের ধ্রুবতা সিদ্ধ রাখে।
+</p>
+
+<p class="para-bangla">
+  এটি দেখাতে আইনস্টাইন একটি শেষ পরীক্ষা চালান। K-এর মূল-বিন্দু থেকে t = 0 সময়ে একটি আলো-সংকেত ছড়িয়ে পড়ছে — বর্গে নিলে এর প্রসারণ-সমীকরণ x² + y² + z² − c²t² = 0। আলোর বেগের ধ্রুবতার পোস্টুলেট দাবি করছে, K′-তেও এই একই সংকেত মেনে চলবে অনুরূপ সমীকরণ — x′² + y′² + z′² − c²t′² = 0।
+</p>
+
+<div class="equation">x² + y² + z² − c²t² = 0&nbsp;&nbsp;&nbsp;&nbsp;…(১০)</div>
+<div class="equation">x′² + y′² + z′² − c²t′² = 0&nbsp;&nbsp;&nbsp;&nbsp;…(১০ক)</div>
+
+<p class="para-bangla">
+  (১০) থেকে (১০ক) যেন স্বতঃসিদ্ধভাবে আসে — এজন্য চাই x′² + y′² + z′² − c²t′² = σ (x² + y² + z² − c²t²)। কিন্তু x-অক্ষের জন্য আমরা ইতিমধ্যে (৮ক) প্রমাণ করেছি, যা বলছে σ অবশ্যই ১। সহজেই দেখা যায় σ = 1 মানে আমাদের পূর্ণ লরেন্‌ৎস রূপান্তর সত্যিই (১১)-কে সিদ্ধ করছে। সুতরাং সমস্ত দিকেই আলোর বেগের ধ্রুবতা অক্ষুণ্ণ থাকে — যা থেকেই লরেন্‌ৎস রূপান্তর জন্ম নিয়েছিল।
+</p>
+
+<div class="equation">x′² + y′² + z′² − c²t′² = x² + y² + z² − c²t²&nbsp;&nbsp;&nbsp;&nbsp;…(১১ক)</div>
+
+<p class="para-bangla">
+  শেষে একটি সাধারণীকরণের কথা। K′-এর অক্ষগুলো যে K-এর অক্ষের সঙ্গে সমান্তরাল হতে হবে, এমন কোনও বাধ্যবাধকতা নেই; এমনকি K′-এর সঞ্চারণ-বেগ যে x-অক্ষ বরাবরই হতে হবে — সেটিও জরুরি নয়। একটি সাধারণ লরেন্‌ৎস রূপান্তর সবসময়ই দু’টি অংশের সমাহার হিসেবে গড়া যায় — উপরে-পাওয়া বিশেষ-অর্থে লরেন্‌ৎস রূপান্তর, আর কেবল স্থানিক রূপান্তর (অর্থাৎ আগের সমকোণী স্থানাঙ্ক-ব্যবস্থা ছেড়ে অন্য কোণে নির্দেশিত নতুন এক ব্যবস্থায় যাওয়া)। গাণিতিকভাবে সাধারণীকৃত লরেন্‌ৎস রূপান্তরকে এভাবে চেনা যায় — তা x′, y′, z′, t′-কে প্রকাশ করে x, y, z, t-এর রৈখিক সমজাতীয় (linear homogeneous) ফাংশন হিসেবে এমনভাবে যে (১১ক) সম্পর্কটি অভিন্নরূপে সিদ্ধ থাকে।
+</p>
+
+<div class="passage">
+  <p class="en">Mathematically, we can characterise the generalised Lorentz transformation thus: It expresses x′, y′, z′, t′, in terms of linear homogeneous functions of x, y, z, t, of such a kind that the relation x′² + y′² + z′² − c²t′² = x² + y² + z² − c²t² is satisfied identically.</p>
+  <p class="bn">গাণিতিকভাবে সাধারণীকৃত লরেন্‌ৎস রূপান্তরকে আমরা এভাবে চিহ্নিত করতে পারি — তা x′, y′, z′, t′-কে x, y, z, t-এর রৈখিক সমজাতীয় ফাংশন হিসেবে এমন রূপে প্রকাশ করে, যে সম্পর্কটি x′² + y′² + z′² − c²t′² = x² + y² + z² − c²t² অভিন্নরূপে সিদ্ধ থাকে।</p>
+</div>
+
+<div class="takeaway">
+  <p>মাত্র দু’টি অনুমান — আপেক্ষিকতার নীতি ও আলোর বেগের ধ্রুবতা — থেকেই বীজগণিতের একটি সরল শৃঙ্খলে লরেন্‌ৎস রূপান্তরের চারটি সমীকরণ অনিবার্যভাবে বেরিয়ে আসে; এই রূপান্তরই স্থান-কাল-অন্তরাল x² + y² + z² − c²t² কে অপরিবর্তনীয় রাখে।</p>
+  <p class="en-restate">From just two postulates — the principle of relativity and the constancy of the velocity of light — the four equations of the Lorentz transformation follow inevitably by a short chain of algebra; this transformation is precisely the one that keeps the space-time interval x² + y² + z² − c²t² invariant.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch32_structure-of-space.html">← অধ্যায় ৩২</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="app2_minkowski-four-dim.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— পরিশিষ্ট I —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['app1_lorentz-derivation'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

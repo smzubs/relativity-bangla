@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>সসীম অথচ অসীম মহাবিশ্ব — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ৩১ — The Possibility of a "Finite" and yet "Unbounded" Universe · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a class="active" href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part III · §31</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</div>
+      <div class="chapter-number-glyph">XXXI</div>
+      <h1 class="chapter-title">সসীম অথচ অসীম মহাবিশ্ব</h1>
+      <p class="chapter-title-en">The Possibility of a "Finite" and yet "Unbounded" Universe</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  মহাবিশ্বের গঠন নিয়ে চিন্তা কেবল এক পথেই চলে না — আরেকটি ভিন্ন পথও আছে। উনিশ শতকে অ-ইউক্লিডীয় জ্যামিতির (non-Euclidean geometry) বিকাশ থেকে আমরা একটি অভাবিত সম্ভাবনার মুখোমুখি হই: আমাদের <span class="term">স্থানের <span class="en">(space)</span></span> অসীমতা নিয়ে সন্দেহ পোষণ করা যেতে পারে — অথচ চিন্তার নিয়ম বা অভিজ্ঞতা, কোনওটার সঙ্গেই তা সংঘর্ষে যাবে না। এই দরজা খুলেছিলেন রিম্যান (Riemann) আর হেল্‌মহোল্ৎস (Helmholtz); পরে পোয়াঁকারে (Poincaré) সেটিকে নিপুণ স্বচ্ছতায় উপস্থাপন করেন। আমি এখানে বিষয়টিকে কেবল ছুঁয়ে যাব।
+</p>
+
+<p class="para-bangla">
+  প্রথমে কল্পনা করা যাক একটি দ্বিমাত্রিক জগৎ। ভাবুন কিছু চ্যাপ্টা প্রাণীর কথা — যাদের যন্ত্রপাতিও চ্যাপ্টা, বিশেষ করে তাদের দৃঢ় <span class="term">মাপ-দণ্ড <span class="en">(measuring-rods)</span></span> চ্যাপ্টা — যারা একটি সমতলে ঘুরে বেড়াতে পারে। এই সমতলের বাইরে তাদের কাছে কিছুই নেই; নিজেদের শরীর আর চ্যাপ্টা ‘বস্তু’গুলোর সঙ্গে যা কিছু ঘটে, সেটিই তাদের পূর্ণ বাস্তবতা। মাপ-দণ্ড দিয়ে তারা সমতল-ইউক্লিডীয় জ্যামিতির সব নির্মাণ চালাতে পারে — উদাহরণ হিসেবে ২৪ পরিচ্ছেদে আলোচিত জাল-নির্মাণটি (lattice construction) এ-ক্ষেত্রেও খাটে। আমাদের জগতের বিপরীতে এদের জগৎ দ্বিমাত্রিক, কিন্তু আমাদেরটার মতোই অসীমে বিস্তৃত: চিরকাল মাপ-দণ্ড পাশাপাশি বসিয়ে গেলেও দণ্ড-নির্মিত একই-আকারের অসংখ্য বর্গক্ষেত্র সেখানে এঁটে যাবে। অর্থাৎ তাদের জগতের ‘আয়তন’ (এখানে যা আসলে তল-ক্ষেত্রফল) অসীম।
+</p>
+
+<div class="passage">
+  <p class="en">Let us consider now a second two-dimensional existence, but this time on a spherical surface instead of on a plane. The flat beings with their measuring-rods and other objects fit exactly on this surface and they are unable to leave it. Their whole universe of observation extends exclusively over the surface of the sphere.</p>
+  <p class="bn">এবার একটি দ্বিতীয় দ্বিমাত্রিক জগৎ ভাবি — তবে এবার সমতলে নয়, একটি <span class="term">গোলকীয় তলে <span class="en">(spherical surface)</span></span>। চ্যাপ্টা প্রাণীরা তাদের মাপ-দণ্ড আর অন্য বস্তু-সহ ঠিকঠাক বসে যায় সেই গোলকীয় তলের গায়ে; তারা সেটি থেকে কোথাও বেরিয়ে যেতে পারে না। তাদের পর্যবেক্ষণের পুরো জগৎটিই কেবল ওই গোলকের তল-জুড়ে বিস্তৃত।</p>
+</div>
+
+<p class="para-bangla">
+  এখন প্রশ্ন: এই গোলক-নিবাসী প্রাণীরা কি নিজেদের জ্যামিতিকে সমতল-জ্যামিতি বলে চালাতে পারবে — মাপ-দণ্ডকে কি ‘দূরত্বে’র সরাসরি বাস্তবায়ন ধরতে পারবে? পারবে না। তারা যদি একটি ‘সরলরেখা’ আঁকার চেষ্টা করে, যা পাবে তা আসলে একটি বক্ররেখা — আমরা ‘ত্রিমাত্রিক প্রাণীরা’ যাকে বলি <em>মহাবৃত্ত</em> (great circle): সসীম দৈর্ঘ্যের একটি আপনাতেই বন্ধ রেখা, যা মাপ-দণ্ড দিয়ে মেপে ফেলা যায়। একইভাবে এই জগতের আছে একটি সসীম ক্ষেত্রফল, যা মাপ-দণ্ড দিয়ে গড়া একটি বর্গের ক্ষেত্রফলের সঙ্গে তুলনীয়। আর এখানেই আসে এই ভাবনার মস্ত আকর্ষণ —
+</p>
+
+<div class="passage">
+  <p class="en">The great charm resulting from this consideration lies in the recognition of the fact that the universe of these beings is finite and yet has no limits.</p>
+  <p class="bn">এই বিবেচনার সবচেয়ে চমকপ্রদ উপলব্ধিটি হলো — এই প্রাণীদের জগৎ <span class="term">সসীম <span class="en">(finite)</span></span>, অথচ তার কোনও <span class="term">সীমা নেই <span class="en">(unbounded)</span></span>।</p>
+</div>
+
+<div class="simple-words">
+  <p>‘সসীম অথচ সীমাহীন’ — কথাটা প্রথমে স্ববিরোধী মনে হয়। কিন্তু পৃথিবীর পৃষ্ঠের কথা ভাবুন: তার মোট ক্ষেত্রফল সসীম (আনুমানিক ৫১ কোটি বর্গকিলোমিটার), অথচ আপনি যেদিকেই হাঁটতে থাকুন — কোথাও গিয়ে কোনও ‘কিনারা’য় পড়ে যাবেন না। পৃথিবীর পৃষ্ঠ <em>আপনাতেই বন্ধ</em>; তাই আয়তনে সীমিত হলেও পরিধির অর্থে অসীম-পরিসীমাহীন। গোলক-প্রাণীদের জগৎটিও ঠিক এমন।</p>
+</div>
+
+<p class="para-bangla">
+  মজার ব্যাপার হলো, গোলক-নিবাসী প্রাণীদের নিজেদের জগৎ-প্রদক্ষিণে বেরোতে হয় না এই বুঝতে যে তারা ইউক্লিডীয় জগতে বাস করছে না; নিজের ‘দুনিয়া’র যেকোনও জায়গায় বসেই তারা সেটা প্রমাণ করতে পারে — শর্ত একটাই, পরীক্ষার এলাকাটি যেন বেশি ছোট না হয়। কোনও একটি বিন্দু থেকে শুরু করে তারা চারদিকে সমান-দৈর্ঘ্যের ‘সরলরেখা’ (ত্রিমাত্রিকভাবে দেখলে যা আসলে বৃত্তচাপ) আঁকে; এই রেখাগুলোর মুক্ত প্রান্তগুলোকে যোগ করে যে রেখা পাওয়া যায় তাকেই তারা বলে ‘বৃত্ত’। সমতলে — ইউক্লিডীয় জ্যামিতি অনুসারে — একই মাপ-দণ্ড দিয়ে মাপা বৃত্তের পরিধি ও ব্যাসের অনুপাত একটি ধ্রুব রাশি π, যা বৃত্তের ব্যাসের ওপর নির্ভর করে না। কিন্তু গোলকীয় তলে আমাদের চ্যাপ্টা প্রাণীরা এই অনুপাতের মান পাবে π-এর চেয়ে <em>ছোট</em>; এবং পার্থক্যটি ততই বেশি হবে, যত বৃত্তটির ব্যাসার্ধ ‘বিশ্ব-গোলকের’ ব্যাসার্ধ R-এর কাছাকাছি হবে। এই সম্পর্ক ব্যবহার করেই গোলক-প্রাণীরা নিজেদের জগতের ব্যাসার্ধ R নির্ণয় করতে পারে — এমনকি যদি পুরো বিশ্ব-গোলকের ছোট্ট এক টুকরোই তাদের মাপজোকের জন্য পাওয়া যায়। অবশ্য সেই টুকরো যদি একেবারেই ক্ষুদ্র হয়, তবে তারা আর প্রমাণ করতে পারবে না যে তারা গোলকীয় ‘দুনিয়া’য় আছে, ইউক্লিডীয় সমতলে নয় — কারণ গোলকীয় তলের একটি ছোট অংশ একই আকারের সমতল টুকরো থেকে সামান্যই আলাদা।
+</p>
+
+<p class="para-bangla">
+  সুতরাং এই গোলক-প্রাণীরা যদি এমন কোনও গ্রহে থাকে যেখানে গোটা সৌরজগৎটাই তাদের বিশ্ব-গোলকের কাছে নগণ্য, তবে তাদের জগৎ সসীম না অসীম — সেটা সিদ্ধান্ত করার কোনও উপায় তাদের হাতে থাকবে না; কারণ যে ‘জগৎ-খণ্ডে’ তাদের প্রবেশাধিকার, সেটি দু-ক্ষেত্রেই কার্যত সমতল, অর্থাৎ ইউক্লিডীয়। এই আলোচনা থেকে আরেকটি কথা সরাসরি বেরিয়ে আসে: গোলক-প্রাণীদের জন্য কোনও বৃত্তের পরিধি প্রথমে ব্যাসার্ধের সঙ্গে বাড়তে থাকবে, যতক্ষণ না সেটি ‘বিশ্বের পরিধি’তে পৌঁছায়; তারপর ব্যাসার্ধ আরও বাড়ালে পরিধি ধীরে ধীরে কমতে কমতে শূন্যে নেমে আসবে। এই সারাটা সময় বৃত্তের ক্ষেত্রফল কিন্তু বেড়েই চলবে — শেষে এসে তা গোটা ‘বিশ্ব-গোলকের’ মোট ক্ষেত্রফলের সমান হয়ে যাবে।
+</p>
+
+<p class="para-bangla">
+  পাঠক হয়তো প্রশ্ন তুলতে পারেন: আমরা ‘প্রাণী’গুলোকে গোলকের ওপর কেন বসালাম, অন্য কোনও বদ্ধ তলের ওপর কেন নয়? এ-নির্বাচনের যুক্তি আছে। সকল বদ্ধ তলের মধ্যে গোলকেরই একটি অনন্য গুণ — তার ওপরকার সব বিন্দু তুল্যমান (equivalent)। আমি স্বীকার করছি বৃত্তের পরিধি c আর ব্যাসার্ধ r-এর অনুপাতটি r-এর ওপর নির্ভর করে; কিন্তু একটি নির্দিষ্ট r-এর জন্য সেই অনুপাত ‘বিশ্ব-গোলকের’ প্রতিটি বিন্দুতে একই — অন্য কথায়, ‘বিশ্ব-গোলক’ একটি <em>সমান বক্রতার তল</em> (surface of constant curvature)।
+</p>
+
+<div class="passage">
+  <p class="en">To this two-dimensional sphere-universe there is a three-dimensional analogy, namely, the three-dimensional spherical space which was discovered by Riemann. Its points are likewise all equivalent. It possesses a finite volume, which is determined by its “radius” (2π²R³). … It is finite (i.e. of finite volume), and has no bounds.</p>
+  <p class="bn">এই দ্বিমাত্রিক গোলক-বিশ্বের একটি ত্রিমাত্রিক প্রতিরূপ আছে — রিম্যানের আবিষ্কৃত <em>ত্রিমাত্রিক গোলকীয় স্থান</em>। সেখানেও সব বিন্দু তুল্যমান। এর আয়তন সসীম, এবং নির্ধারিত হয় তার ‘ব্যাসার্ধ’ দিয়ে (২π²R³)। … এটি সসীম (অর্থাৎ সসীম আয়তনের), অথচ সীমাহীন।</p>
+</div>
+
+<p class="para-bangla">
+  ‘গোলকীয় স্থান কি কল্পনা করা যায়?’ — এই প্রশ্নের জবাব আইনস্টাইন দেন বিশেষ এক ভঙ্গিতে। কোনও স্থান কল্পনা করা মানে আসলে আমাদের ‘স্থান-অভিজ্ঞতা’র সারাংশ কল্পনা করা — অর্থাৎ দৃঢ় বস্তু-নাড়াচাড়া করতে গিয়ে আমরা যা অনুভব করি, তার নির্যাস কল্পনা করা। এই অর্থে গোলকীয় স্থানকেও কল্পনা করা সম্ভব। কোনও একটি বিন্দু থেকে চারদিকে রেখা টানি (বা সুতো টানটান করে ছড়াই), এবং প্রতিটি রেখার ওপর মাপ-দণ্ড দিয়ে দূরত্ব r চিহ্নিত করি। এই দৈর্ঘ্যগুলোর মুক্ত প্রান্তগুলো একটি গোলকীয় তলের ওপর অবস্থান করবে। সেই তলের ক্ষেত্রফল F-কে মাপ-দণ্ড দিয়ে গড়া একটি বর্গের সাহায্যে আমরা পৃথকভাবে মেপে নিতে পারি। মহাবিশ্ব যদি ইউক্লিডীয় হয়, তবে F = ৪πR²; কিন্তু যদি গোলকীয় হয়, তবে F সর্বদাই ৪πR²-এর চেয়ে কম। r বাড়লে F শূন্য থেকে বাড়তে বাড়তে একটি সর্বোচ্চ মানে পৌঁছায় — এই সর্বোচ্চ মানটি ‘বিশ্ব-ব্যাসার্ধ’ দ্বারা নির্ধারিত; r আরও বাড়ালে ক্ষেত্রফলটি আবার ধীরে ধীরে কমে শূন্যে নেমে আসে। শুরুতে যে সরলরেখাগুলো ওই কেন্দ্রবিন্দু থেকে চারদিকে ছড়াচ্ছিল, তারা প্রথমে পরস্পর থেকে দূরে সরতে থাকে; পরে আবার কাছাকাছি আসতে শুরু করে; এবং শেষে কেন্দ্রের ঠিক বিপরীত দিকে একটি <span class="term">বিপরীত-বিন্দুতে <span class="en">(counter-point)</span></span> এসে আবার মিলিত হয়। এই দশায় তারা গোটা গোলকীয় স্থানটিই অতিক্রম করে ফেলেছে। সহজেই দেখা যায়, ত্রিমাত্রিক গোলকীয় স্থানের সঙ্গে দ্বিমাত্রিক গোলকীয় তলের পুরোপুরি সাদৃশ্য — সেটিও সসীম (অর্থাৎ সসীম আয়তনের), অথচ সীমাহীন।
+</p>
+
+<div class="simple-words">
+  <p>সাদৃশ্যটি এক বাক্যে: দ্বিমাত্রিক গোলক-জগৎ যেমন একটি গোলকের <em>তল</em> — তেমনি আমাদের ত্রিমাত্রিক মহাবিশ্ব হয়তো এক চতুর্মাত্রিক <span class="term">অতি-গোলকের <span class="en">(hypersphere)</span></span> ‘তল’। গোলক-প্রাণী যেমন কোনও দিকে অনন্তকাল হাঁটলে কিনারা পায় না, কেবল ঘুরে এসে শুরুর জায়গায় ফেরে — তেমনি আমরাও যথেষ্ট বহুদূর সরলরেখায় চললে কোনও ‘দেয়াল’-এ ধাক্কা খাব না, বরং আমাদেরই বিপরীত-বিন্দুতে গিয়ে পৌঁছাব। মহাবিশ্বটি সেক্ষেত্রে আয়তনে সসীম, অথচ পরিসীমাহীন।</p>
+</div>
+
+<p class="para-bangla">
+  উল্লেখ করা যেতে পারে, বক্র স্থানের আরও একটি ধরন আছে — <span class="term">উপবৃত্তীয় স্থান <span class="en">(elliptical space)</span></span>। একে এমন একটি বক্র স্থান হিসেবে দেখা যায়, যেখানে দুটি ‘বিপরীত-বিন্দু’ আসলে একই — তাদের আলাদা করার কোনও উপায় নেই। এই অর্থে একটি উপবৃত্তীয় মহাবিশ্বকে অনেকটা কেন্দ্রীয়-প্রতিসাম্য-সম্পন্ন (centrally symmetric) বক্র মহাবিশ্ব বলে ভাবা যায়।
+</p>
+
+<p class="para-bangla">
+  উপরের আলোচনা থেকে এটাই দাঁড়ায় — সীমা ছাড়া বদ্ধ স্থান কল্পনাযোগ্য। এ-ধরনের স্থানের মধ্যে গোলকীয় (এবং উপবৃত্তীয়) স্থানের সরলতা সর্বোচ্চ, কারণ সেখানে সব বিন্দু তুল্যমান। এই আলোচনার ফল হিসেবে জ্যোতির্বিদ ও পদার্থবিদদের সামনে এসে দাঁড়ায় একটি অতিশয় কৌতূহলোদ্দীপক প্রশ্ন: আমরা যে মহাবিশ্বে বাস করি, সেটি কি অসীম, না কি গোলকীয় মহাবিশ্বের ঢঙে সসীম? কেবল অভিজ্ঞতা দিয়ে এই প্রশ্নের জবাব দেওয়ার মতো জায়গায় আমরা এখনও পৌঁছাইনি। কিন্তু সাধারণ আপেক্ষিকতার তত্ত্ব মাঝারি মাত্রার নিশ্চয়তা নিয়ে এর জবাবের পথ খুলে দেয় — এবং এই সূত্রেই ৩০ পরিচ্ছেদে উল্লিখিত সমস্যাটিরও সমাধান বেরিয়ে আসে।
+</p>
+
+<div class="takeaway">
+  <p>সসীম আয়তন আর কিনারাহীনতা পরস্পরবিরোধী নয় — গোলকের তল তার সরল প্রমাণ। আমাদের ত্রিমাত্রিক মহাবিশ্বও তেমনি এক <span class="term">অতি-গোলকের <span class="en">(hypersphere)</span></span> ‘তল’ হতে পারে: আয়তনে <span class="term">সসীম <span class="en">(finite)</span></span>, অথচ <span class="term">সীমাহীন <span class="en">(unbounded)</span></span>। ইউক্লিডীয় অসীমতাই মহাবিশ্বের একমাত্র সম্ভাব্য আকার নয়।</p>
+  <p class="en-restate">A closed space without limits is conceivable: our universe may be finite in volume yet have no boundary, like the surface of a sphere generalised to three dimensions.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch30_cosmological-newton.html">← অধ্যায় ৩০</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch32_structure-of-space.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ৩১ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch31_finite-unbounded'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>পদার্থবিদ্যায় ‘সময়’ — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ৮ — On the Idea of Time in Physics · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a class="active" href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part I · §8</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">VIII</div>
+      <h1 class="chapter-title">পদার্থবিদ্যায় ‘সময়’</h1>
+      <p class="chapter-title-en">On the Idea of Time in Physics</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  আগের অধ্যায়গুলোতে আইনস্টাইন ‘স্থান’ শব্দটিকে নাড়া দিয়েছিলেন — দেখিয়েছিলেন, স্থান বলতে স্বাধীন কোনও পটভূমি নয়, বরং কোনও <span class="term">নির্দেশ-বস্তুর <span class="en">(body of reference)</span></span> সাপেক্ষে অবস্থান। এই অধ্যায়ে তিনি একই ধরনের কোপ মারেন ‘সময়’ শব্দটির গায়ে। প্রশ্নটি যেভাবে শুরু হয়, তা মনে হয় বড় নিরীহ — কিন্তু একটু চাপ দিলেই দেখা যায়, ভেতরে দাঁড়িয়ে আছে আপেক্ষিকতার একটি মৌলিক কাঠামো। তিনি পাঠকের সঙ্গে সরাসরি কথোপকথনে নামেন, একটি বাজ পড়ার দৃশ্য কল্পনা করতে বলেন, এবং ধাপে ধাপে দেখান — “একসঙ্গে ঘটা” বলতে আসলে কী বোঝায় তা ঠিক করার জন্য আমাদের একটি <em>সংজ্ঞা</em> দরকার, প্রাকৃতিক স্বজ্ঞা যথেষ্ট নয়।
+</p>
+
+<div class="passage">
+  <p class="en">Lightning has struck the rails on our railway embankment at two places A and B far distant from each other. I make the additional assertion that these two lightning flashes occurred simultaneously. If I ask you whether there is sense in this statement, you will answer my question with a decided “Yes.” But if I now approach you with the request to explain to me the sense of the statement more precisely, you find after some consideration that the answer to this question is not so easy as it appears at first sight.</p>
+  <p class="bn">ধরা যাক, আমাদের রেল-বাঁধের রেললাইনে দু’টি জায়গায় — A এবং B — বাজ পড়েছে; দু’টি জায়গা পরস্পর থেকে অনেক দূরে। আমি এবার অতিরিক্ত দাবি করছি — এই দু’টি বজ্রপাত <em>একসঙ্গে</em> ঘটেছে। যদি আপনাকে জিজ্ঞেস করি, কথাটির কোনও মানে দাঁড়ায় কিনা — আপনি জোর দিয়ে “হ্যাঁ” বলবেন। কিন্তু একটু পরই যদি জিজ্ঞেস করি, এই কথাটার ঠিক ঠিক অর্থ কী — তখন কিছুক্ষণ ভেবে দেখবেন, প্রশ্নটি প্রথম দেখায় যেমন সহজ লাগছিল, আসলে তত সহজ নয়।</p>
+</div>
+
+<p class="para-bangla">
+  পাঠকের প্রথম স্বাভাবিক উত্তর হবে — “কথাটার অর্থ তো নিজেই স্পষ্ট, আলাদা ব্যাখ্যার দরকার নেই; অবশ্য সত্যিই দু’টি বজ্রপাত একসঙ্গে ঘটেছে কিনা তা পরীক্ষা করে দেখতে গেলে কিছুটা মাথা ঘামাতে হবে।” আইনস্টাইন স্পষ্ট ভাষায় জানিয়ে দেন — এই উত্তরে তিনি সন্তুষ্ট নন। কারণটি গূঢ় নয়, একদম পদার্থবিদের ব্যবহারিক যুক্তি: ধরা যাক, কোনও দক্ষ আবহাওয়াবিদ চতুর হিসাব করে দেখালেন, A আর B জায়গায় বাজ <em>সবসময়</em> একসঙ্গেই পড়ে। তখন আমাদের সামনে দাঁড়াবে একটি কাজ — এই তাত্ত্বিক ফলাফল বাস্তবের সঙ্গে মেলে কিনা সেটা যাচাই করা। কিন্তু যাচাই করব কীভাবে, যদি “একসঙ্গে ঘটা” কথাটির কোনও পরীক্ষাযোগ্য সংজ্ঞাই হাতে না থাকে?
+</p>
+
+<p class="para-bangla">
+  এই জায়গাটিতে আইনস্টাইন একটি অত্যন্ত গুরুত্বপূর্ণ নীতি ছেড়ে দেন: যে ধারণা পরীক্ষার দ্বারা পরীক্ষাযোগ্য নয়, পদার্থবিদের কাছে সেই ধারণাটির অস্তিত্বই নেই। স্বজ্ঞা যাই বলুক, পদার্থবিদ্যায় কোনও শব্দ কাজে লাগবে কেবল তখনই, যখন বাস্তব ক্ষেত্রে তা সত্য কি মিথ্যা — সেই প্রশ্নের উত্তর কোনও নির্দিষ্ট পদ্ধতিতে বের করা যায়। তাই “একসঙ্গে” শব্দটির এমন একটি সংজ্ঞা চাই, যা একই সঙ্গে আমাদের হাতে তুলে দেবে দুই বজ্রপাত আদৌ একসঙ্গে ঘটেছে কিনা তা পরীক্ষা করে দেখার <em>পদ্ধতি</em>। যতক্ষণ পর্যন্ত এই শর্ত মানা না হয়, ততক্ষণ পদার্থবিদ হিসেবে নিজেকে আমি ফাঁকি দিই — যখন কল্পনা করি যে “একসঙ্গে ঘটা”র বাক্যের সঙ্গে কোনও অর্থ আমি যুক্ত করতে পারছি।
+</p>
+
+<div class="passage">
+  <p class="en">The concept does not exist for the physicist until he has the possibility of discovering whether or not it is fulfilled in an actual case. We thus require a definition of simultaneity such that this definition supplies us with the method by means of which, in the present case, he can decide by experiment whether or not both the lightning strokes occurred simultaneously. (I would ask the reader not to proceed farther until he is fully convinced on this point.)</p>
+  <p class="bn">যতক্ষণ পদার্থবিদের হাতে কোনও বাস্তব ক্ষেত্রে শর্তটি মানা হলো কি না তা বের করার সম্ভাবনা না থাকছে, ততক্ষণ ধারণাটির পদার্থবিদের কাছে অস্তিত্বই নেই। তাই আমাদের চাই “একসঙ্গে ঘটা”র এমন একটি সংজ্ঞা, যা একই সঙ্গে আমাদের জোগাবে সেই পদ্ধতি — যা দিয়ে বর্তমান ক্ষেত্রে পরীক্ষা করেই বলা যাবে দু’টি বজ্রপাত একসঙ্গে ঘটেছে কি না। (এই বিন্দুতে পাঠক সম্পূর্ণ সংশয়মুক্ত না হওয়া পর্যন্ত আমি অনুরোধ করব — এগিয়ে যাবেন না।)</p>
+</div>
+
+<div class="simple-words">
+  <p>আইনস্টাইনের যুক্তিটি ছোট করে: কোনও কথাকে পদার্থবিদ্যার বাক্য বলব তখনই, যখন তা পরীক্ষা করে দেখা যাবে। “দু’টি বাজ একসঙ্গে পড়েছে” — এই বাক্যটির অর্থ নির্ভর করছে আপনি কীভাবে মাপবেন তার ওপর। মাপার নিয়ম না বললে বাক্যটি ফাঁকা।</p>
+</div>
+
+<p class="para-bangla">
+  কিছুক্ষণ চিন্তা করার পর পাঠক একটি প্রস্তাব নিয়ে আসেন — এবং এই প্রস্তাবটিই আইনস্টাইনের সমগ্র অধ্যায়ের কেন্দ্র। রেললাইন বরাবর মেপে A আর B জায়গা দু’টিকে যোগ করা রেখাটির ঠিক মাঝখানে — বিন্দু M-এ — একজন পর্যবেক্ষককে বসানো হোক। তাঁর হাতে থাকবে এমন একটি ব্যবস্থা (যেমন ৯০° কোণে হেলানো দু’টি আয়না) — যা দিয়ে তিনি একসঙ্গে A আর B দু’দিকেই দৃষ্টি দিতে পারবেন। শর্তটি তখন স্পষ্ট: যদি দু’টি বাজের ঝলক ঐ মধ্যবর্তী পর্যবেক্ষকের চোখে <em>একই মুহূর্তে</em> এসে পড়ে — তবেই বলব, তারা একসঙ্গে ঘটেছিল।
+</p>
+
+<div class="passage">
+  <p class="en">By measuring along the rails, the connecting line AB should be measured up and an observer placed at the mid-point M of the distance AB. This observer should be supplied with an arrangement (e.g. two mirrors inclined at 90°) which allows him visually to observe both places A and B at the same time. If the observer perceives the two flashes of lightning at the same time, then they are simultaneous.</p>
+  <p class="bn">রেললাইন বরাবর মেপে AB-এর সংযোজক রেখাটি বের করা হোক, এবং AB-এর ঠিক মধ্যবিন্দু M-এ একজন পর্যবেক্ষক বসানো হোক। তাঁকে এমন একটি ব্যবস্থা (যেমন ৯০° কোণে হেলানো দু’টি আয়না) দেওয়া হোক, যাতে তিনি একসঙ্গে A আর B — দু’টি জায়গাই দেখতে পান। যদি পর্যবেক্ষক দু’টি বজ্র-ঝলককে একই মুহূর্তে দেখেন, তবে সেগুলো একসঙ্গে ঘটেছে।</p>
+</div>
+
+<div class="simple-words">
+  <p>সংজ্ঞাটি ধাপে ধাপে ভাবুন। (১) রেললাইন বরাবর মাপ-দণ্ড দিয়ে A থেকে B পর্যন্ত দূরত্ব মাপুন। (২) ঠিক অর্ধেক দূরত্বে — বিন্দু M-এ — একজন পর্যবেক্ষককে বসান। (৩) তাঁকে এমন একটি যন্ত্র দিন (দু’টি বাঁকা আয়না) যা দিয়ে তিনি একই সময়ে দু’দিকেই তাকাতে পারেন। (৪) এখন সংজ্ঞা: A আর B-এর বজ্রপাত একসঙ্গে — যদি সেই দু’টির আলো M-এ একই মুহূর্তে এসে পৌঁছায়। সরল, পরিমাপযোগ্য, পরীক্ষার যোগ্য।</p>
+</div>
+
+<p class="para-bangla">
+  আইনস্টাইন প্রস্তাবটিতে খুশি হন — কিন্তু পুরোপুরি সন্তুষ্ট হতে পারেন না। তিনি একটি আপত্তি তুলে ধরেন, যেটি প্রথমে শুনলে মনে হয় বিষয়টিকে আবার শুরুর জায়গায় ফিরিয়ে দিচ্ছে। আপত্তিটি হলো: এই সংজ্ঞা ঠিক তখনই কাজ করবে, যখন আমি আগে থেকেই জানি — যে আলো M-এর পর্যবেক্ষকের চোখে A-এর ঝলক বয়ে আনছে, সেটি AM দূরত্ব অতিক্রম করছে যে বেগে, BM দূরত্বও সেই একই বেগে অতিক্রম করছে। কিন্তু এই অনুমানটি যাচাই করতে হলে আমাদের আগে থেকেই সময় মাপার একটি উপায় হাতে চাই — অর্থাৎ আমরা যেন একটি যৌক্তিক বৃত্তের ভেতর ঘুরপাক খাচ্ছি।
+</p>
+
+<div class="passage">
+  <p class="en">Your definition would certainly be right, if only I knew that the light by means of which the observer at M perceives the lightning flashes travels along the length A M with the same velocity as along the length B M. But an examination of this supposition would only be possible if we already had at our disposal the means of measuring time. It would thus appear as though we were moving here in a logical circle.</p>
+  <p class="bn">তোমার সংজ্ঞা নিশ্চয়ই ঠিক — যদি আমি জানতাম, M-এর পর্যবেক্ষক যে আলো দিয়ে বজ্র-ঝলক দেখছেন, সে আলো AM দূরত্ব যে বেগে অতিক্রম করছে, BM দূরত্বও ঠিক সেই বেগে অতিক্রম করছে। কিন্তু এই অনুমানটি পরীক্ষা করে দেখা তখনই সম্ভব, যখন আমাদের হাতে আগে থেকেই সময় মাপার একটি উপায় থাকবে। অর্থাৎ মনে হচ্ছে — আমরা যৌক্তিক বৃত্তের ভেতর ঘুরছি।</p>
+</div>
+
+<p class="para-bangla">
+  আরও কিছুক্ষণ ভাবনার পর পাঠক — খানিকটা বিরক্ত চোখে আইনস্টাইনের দিকে তাকিয়ে, এবং এই বিরক্তি যথার্থই — দৃঢ়স্বরে বলেন: আমি আমার আগের সংজ্ঞাতেই অটল আছি। কারণ বাস্তবে এই সংজ্ঞা আলোর সম্পর্কে <em>কিছুই</em> অনুমান করছে না। “একসঙ্গে ঘটা”র সংজ্ঞার কাছে আমাদের একমাত্র দাবি — প্রতিটি বাস্তব ক্ষেত্রে যেন সে আমাদের জানিয়ে দিতে পারে, সংজ্ঞাটির শর্ত পূরণ হলো কি হলো না। সেই দাবি যে এই সংজ্ঞা সফলভাবে পূরণ করে, সে বিষয়ে কোনও সন্দেহ নেই। আর A থেকে M পৌঁছাতে আলোর যত সময় লাগছে, B থেকে M পৌঁছাতেও যে ঠিক ততটাই সময় লাগছে — এটি আদৌ আলোর প্রকৃতি সম্পর্কে কোনও অনুমান বা প্রকল্প নয়, এটি একটি <em>স্থিরীকৃত শর্ত</em> — যা আমি স্বেচ্ছায় বেছে নিচ্ছি, একটি “একসঙ্গে ঘটা”র সংজ্ঞা পাবার উদ্দেশ্যে।
+</p>
+
+<div class="passage">
+  <p class="en">I maintain my previous definition nevertheless, because in reality it assumes absolutely nothing about light. … That light requires the same time to traverse the path A M as for the path B M is in reality neither a supposition nor a hypothesis about the physical nature of light, but a stipulation which I can make of my own freewill in order to arrive at a definition of simultaneity.</p>
+  <p class="bn">তবু আমি আমার আগের সংজ্ঞায় অনড় — কারণ বাস্তবে এই সংজ্ঞা আলোর সম্পর্কে কিছুই অনুমান করছে না। … AM পথ অতিক্রম করতে আলোর যত সময় লাগে, BM পথের জন্যও ঠিক সেই একই সময় লাগে — এটি বাস্তবে আলোর ভৌত প্রকৃতি সম্পর্কে কোনও অনুমান বা প্রকল্প নয়, বরং একটি <em>স্থিরীকরণ <span class="en">(stipulation)</span></em>, যা “একসঙ্গে ঘটা”র সংজ্ঞায় পৌঁছানোর জন্য আমি নিজের ইচ্ছায় স্থির করছি।</p>
+</div>
+
+<p class="para-bangla">
+  এই সিদ্ধান্তটি আইনস্টাইনের সমগ্র বিশেষ আপেক্ষিকতার তত্ত্বে এক নীরব কিন্তু গভীর মোড়। দু’টি ঘটনার ক্ষেত্রে নয়, যত খুশি ঘটনা পর্যন্ত একই সংজ্ঞা প্রসারিত করা যায় — এবং তা একদম স্বাধীনভাবে, ঘটনাগুলো নির্দেশ-বস্তু (এ-ক্ষেত্রে রেল-বাঁধ) সাপেক্ষে কোথায় ঘটছে তা না-দেখেই।<sup><a href="#fn1" id="fnref1">১</a></sup> এই সংজ্ঞা থেকে স্বাভাবিকভাবেই আমরা পদার্থবিদ্যায় “সময়”-এর একটি সংজ্ঞায় পৌঁছাই। ধরা যাক, রেললাইনের A, B এবং C — এই বিন্দুগুলোতে অভিন্ন গঠনের ঘড়ি বসানো হলো, এবং সেগুলোকে এমনভাবে মেলানো হলো যেন তাদের কাঁটার অবস্থানগুলো (উপরের সংজ্ঞা অনুযায়ী) একসঙ্গেই একইরূপ থাকে। তখন কোনও ঘটনার “সময়” বলতে আমরা বুঝব — সেই ঘড়ির পাঠ (কাঁটার অবস্থান), যে ঘড়িটি স্থানগতভাবে ঐ ঘটনার একদম কাছে আছে।
+</p>
+
+<p class="para-bangla">
+  এই স্থিরীকরণের ভেতরে আরও একটি ভৌত প্রকল্প লুকিয়ে আছে, যা বাস্তবে কেউ পরীক্ষামূলক প্রমাণ ছাড়া সহজে অস্বীকার করবেন না। ধরে নেওয়া হয়েছে, একই গঠনের ঘড়িগুলো একই হারে চলবে। আরও সঠিক করে বললে — কোনও নির্দেশ-বস্তুর ভিন্ন ভিন্ন জায়গায় স্থির অবস্থায় বসানো দু’টি ঘড়িকে যদি এমনভাবে মেলানো হয়, যেন একটির কাঁটার একটি নির্দিষ্ট অবস্থান অপরটির কাঁটার একই অবস্থানের সঙ্গে (উপরের অর্থে) একসঙ্গে থাকে, তবে একই “সেটিং”-গুলো সর্বদাই (উপরের সংজ্ঞা অনুসারে) একসঙ্গে থাকবে।
+</p>
+
+<div class="takeaway">
+  <p>পদার্থবিদ্যায় “একসঙ্গে ঘটা”র অর্থ স্বজ্ঞা দিয়ে স্থির হয় না — তা স্থির হয় একটি <em>পরিচালনাযোগ্য সংজ্ঞা</em> দিয়ে: A আর B-এর দু’টি ঘটনা একসঙ্গে, যদি তাদের আলো ঠিক মধ্যবিন্দু M-এ একই মুহূর্তে এসে পৌঁছায়। পদার্থবিদ্যা কাজ করে কেবল পরিমাপযোগ্য রাশি নিয়ে।</p>
+  <p class="en-restate">Two events at A and B are defined to be simultaneous if their light reaches the midpoint M at the same instant. Physics deals only with measurable magnitudes.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+<div class="footnotes">
+  <h3>টীকা</h3>
+  <ol>
+    <li id="fn1">আমরা আরও ধরে নিচ্ছি — যদি A, B এবং C — তিনটি ঘটনা ভিন্ন ভিন্ন জায়গায় এমনভাবে ঘটে যে A আর B একসঙ্গে এবং B আর C একসঙ্গে (উপরের সংজ্ঞার অর্থে), তবে A আর C-র জোড়ের জন্যও একসঙ্গে-ঘটার শর্ত পূরণ হয়। এই অনুমানটি আলোর সঞ্চারণ সম্পর্কে একটি ভৌত প্রকল্প — শূন্যস্থানে আলোর বেগের ধ্রুবতার নিয়ম <span class="term">(law of the constancy of the velocity of light in vacuo)</span> ধরে রাখতে হলে এটি নিশ্চিতভাবেই মানতে হবে। <a href="#fnref1" aria-label="ফিরে যান">↩</a></li>
+  </ol>
+</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch07_light-incompatibility.html">← অধ্যায় ৭</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch09_relativity-of-simultaneity.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ৮ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch08_time-in-physics'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

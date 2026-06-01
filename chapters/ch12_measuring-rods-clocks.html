@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>চলন্ত দণ্ড ও ঘড়ির আচরণ — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ১২ — The Behaviour of Measuring-Rods and Clocks in Motion · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a class="active" href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part I · §12</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">XII</div>
+      <h1 class="chapter-title">চলন্ত দণ্ড ও ঘড়ির আচরণ</h1>
+      <p class="chapter-title-en">The Behaviour of Measuring-Rods and Clocks in Motion</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  আগের অধ্যায়ে <span class="term">লোরেনৎস রূপান্তর <span class="en">(Lorentz transformation)</span></span> হাতে পেয়ে আইনস্টাইন এবার সেই সূত্রটিকে বাস্তব বস্তুর গায়ে চাপাচ্ছেন। প্রশ্ন সরল — যে মাপ-দণ্ড আর ঘড়ি দিয়ে আমরা স্থান-কাল মাপি, একটি স্থানাঙ্ক-ব্যবস্থা থেকে অন্যটির সাপেক্ষে দেখলে তারা ঠিক কেমন আচরণ করে? উত্তরটি দু’টি — দৈর্ঘ্য-সংকোচন এবং সময়-প্রসারণ — এবং দু’টিই সরাসরি বেরিয়ে আসে রূপান্তরের প্রথম ও চতুর্থ সমীকরণ থেকে।
+</p>
+
+<div class="passage">
+  <p class="en">Place a metre-rod in the x'-axis of K' in such a manner that one end (the beginning) coincides with the point x' = 0 whilst the other end (the end of the rod) coincides with the point x' = 1. What is the length of the metre-rod relatively to the system K?</p>
+  <p class="bn">K' ব্যবস্থায় একটি মাপ-দণ্ডকে x'-অক্ষ বরাবর এমনভাবে রাখো যাতে দণ্ডটির এক প্রান্ত (শুরু) থাকে x' = 0 বিন্দুতে, অন্য প্রান্ত (শেষ) থাকে x' = ১ বিন্দুতে। প্রশ্ন — K ব্যবস্থার সাপেক্ষে এই <span class="term">মাপ-দণ্ডের <span class="en">(measuring-rod)</span></span> দৈর্ঘ্য কত?</p>
+</div>
+
+<p class="para-bangla">
+  প্রশ্নটির ভেতরে একটি সূক্ষ্ম শর্ত লুকিয়ে আছে — দণ্ডের দুই প্রান্ত K ব্যবস্থায় কোথায় আছে, তা জানতে হবে <em>একই সময়ে</em>, অর্থাৎ K-এর কোনও নির্দিষ্ট মুহূর্ত t-তে। সরলতার খাতিরে আইনস্টাইন t = 0 ধরে নেন। এখন লোরেনৎস রূপান্তরের প্রথম সমীকরণ থেকে দণ্ডের দুই প্রান্তের x-মান বের করে আনা যায়। হিসেব শেষে দেখা যায়, দুই প্রান্তের মধ্যেকার দূরত্বটি আর ১ মিটার নেই — তা সংকুচিত হয়ে এসে দাঁড়িয়েছে √(১ − v²/c²) মিটারে।
+</p>
+
+<div class="passage">
+  <p class="en">But the metre-rod is moving with the velocity v relative to K. It therefore follows that the length of a rigid metre-rod moving in the direction of its length with a velocity v is √(1 − v²/c²) of a metre. The rigid rod is thus shorter when in motion than when at rest, and the more quickly it is moving, the shorter is the rod.</p>
+  <p class="bn">কিন্তু দণ্ডটি তো K-এর সাপেক্ষে v বেগে চলছে। তাই সিদ্ধান্ত — যে <span class="term">দৃঢ় দণ্ড <span class="en">(rigid rod)</span></span> তার নিজ-দৈর্ঘ্য বরাবর v বেগে চলছে, K-এর সাপেক্ষে তার দৈর্ঘ্য দাঁড়ায় √(১ − v²/c²) মিটার। অর্থাৎ চলন্ত অবস্থায় দৃঢ় দণ্ড স্থির অবস্থার চেয়ে ছোট হয়ে যায় — এবং যত দ্রুত চলে, তত বেশি সংকুচিত।</p>
+</div>
+
+<div class="equation">দৈর্ঘ্য = √(১ − v²/c²) মিটার</div>
+
+<div class="simple-words">
+  <p>K' গাড়িতে যে দণ্ডটি ঠিক এক মিটার, K বাঁধ থেকে দেখলে সেটি এক মিটার নয় — কিছুটা ছোট। সংকোচনের পরিমাণ √(১ − v²/c²)। বেগ v যত বাড়বে, ভগ্নাংশটি তত শূন্যের কাছে যাবে, দণ্ড তত খাটো দেখাবে। এ-কিন্তু কেবল চোখের ভুল নয় — এটি মাপের ফলাফল, যে-কোনও পরীক্ষায় বেরিয়ে আসবে।</p>
+</div>
+
+<p class="para-bangla">
+  v = c ধরলে বর্গমূলটি দাঁড়ায় শূন্যে — অর্থাৎ আলোর বেগে চললে দণ্ডটির দৈর্ঘ্য একেবারে শূন্য হয়ে যেত। আর v > c হলে বর্গমূলের ভেতরের রাশি ঋণাত্মক, ফল হয় কাল্পনিক। এ থেকেই আইনস্টাইন একটি গভীর সিদ্ধান্ত টানেন — আপেক্ষিকতার তত্ত্বে c কেবল আলোর বেগ নয়, এটি একটি <em>সীমান্ত-বেগ</em>; কোনও বাস্তব বস্তু এই বেগ ছুঁতেও পারে না, পেরিয়ে যেতেও পারে না। বস্তুত লোরেনৎস রূপান্তরের সমীকরণগুলোই v > c হলে অর্থহীন হয়ে যায়।
+</p>
+
+<p class="para-bangla">
+  উল্টোটিও সমান-সত্য। যদি দণ্ডটি K-এর x-অক্ষে স্থিরভাবে রাখা থাকত, তবে K' থেকে দেখলে তারও দৈর্ঘ্য একইভাবে √(১ − v²/c²) মিটার দেখাত। এটি কাকতালীয় নয় — এটি ঠিক সেই <span class="term">আপেক্ষিকতার নীতি <span class="en">(principle of relativity)</span></span>-রই দাবি, যার উপর গোটা যুক্তি দাঁড়িয়ে। কোনও ব্যবস্থা অপরটির চেয়ে বিশেষ-মর্যাদা পায় না; যা K দেখে K'-তে, তা K'-ও দেখে K-তে।
+</p>
+
+<p class="para-bangla">
+  আইনস্টাইন এখানে একটি জরুরি কথা যোগ করেন — রূপান্তর-সমীকরণ থেকে মাপ-দণ্ড আর ঘড়ির আচরণ সম্পর্কে কিছু-না-কিছু বেরিয়ে আসবেই, কারণ x, y, z, t — এই চারটি রাশি আসলে মাপ-দণ্ড আর ঘড়ির পরিমাপ-ফল ছাড়া কিছু নয়। যদি আমরা গ্যালিলীয় রূপান্তরের উপর ভিত্তি করে হিসেব কষতাম, তাহলে গতির ফলে দণ্ডের সংকোচন আমরা পেতাম না — সেই রূপান্তরে দূরত্ব দুই ব্যবস্থায় একই থাকে।
+</p>
+
+<div class="passage">
+  <p class="en">Let us now consider a seconds-clock which is permanently situated at the origin (x' = 0) of K'. t' = 0 and t' = 1 are two successive ticks of this clock. As judged from K, the clock is moving with the velocity v; as judged from this reference-body, the time which elapses between two strokes of the clock is not one second, but 1/√(1 − v²/c²) seconds, i.e. a somewhat larger time. As a consequence of its motion the clock goes more slowly than when at rest.</p>
+  <p class="bn">এবার ধরো একটি সেকেন্ড-ঘড়ি যা সবসময় K'-এর উৎসে (x' = 0) রাখা আছে। t' = 0 এবং t' = ১ — এই ঘড়ির পরপর দু’টি টিক। K-এর সাপেক্ষে ঘড়িটি v বেগে চলছে; এই নির্দেশ-বস্তু থেকে দেখলে দু’টি টিকের মাঝখানে যে সময় কাটে, তা এক সেকেন্ড নয় — তা ১/√(১ − v²/c²) সেকেন্ড, অর্থাৎ কিছুটা বেশি সময়। গতির কারণে ঘড়িটি স্থির অবস্থার চেয়ে ধীরে চলে।</p>
+</div>
+
+<div class="equation">দুই টিকের ব্যবধান = ১/√(১ − v²/c²) সেকেন্ড</div>
+
+<div class="simple-words">
+  <p>চলন্ত ঘড়ি স্থির ঘড়ির চেয়ে ধীরে চলে — এটিই <span class="term">সময়-প্রসারণ <span class="en">(time dilation)</span></span>। K'-তে যে ঘড়ি প্রতি সেকেন্ডে একবার টিক করছে, K থেকে দেখলে তার দু’টি টিকের মাঝখানে এক সেকেন্ডের চেয়ে বেশি সময় কাটছে। সংকোচনের ভগ্নাংশটিই এখানে উল্টে গিয়ে বিস্তারের গুণনীয়ক হয়ে যাচ্ছে। এখানেও c একই সীমান্ত-বেগের ভূমিকা নেয় — তার কাছে পৌঁছালে ঘড়ি কার্যত থেমে যেত।</p>
+</div>
+
+<p class="para-bangla">
+  মাপ-দণ্ড আর ঘড়ির এই দুই আচরণ — একটি সংকুচিত হয়, অন্যটি ধীর হয় — দেখে মনে হতে পারে এ যেন কোনও কৌশল, কোনও দেখার-ভঙ্গির বিভ্রম। তা নয়। দু’টিই বাস্তব পরিমাপ-ফল, আপেক্ষিকতার নীতি ও আলোর বেগের ধ্রুবতা — এই দু’টি স্বীকৃত নীতির সরাসরি যুক্তি-পরিণাম। যে নিজ-দৈর্ঘ্য বা <span class="term">নিজ-দৈর্ঘ্য <span class="en">(proper length)</span></span> দণ্ডটির নিজস্ব ব্যবস্থায়, এবং যে নিজ-সময় ঘড়িটির নিজস্ব ব্যবস্থায় — অন্য কোনও ব্যবস্থা থেকে দেখলে সে-মান বদলে যাবেই।
+</p>
+
+<div class="takeaway">
+  <p><span class="term">দৈর্ঘ্য-সংকোচন <span class="en">(length contraction)</span></span> এবং <span class="term">সময়-প্রসারণ <span class="en">(time dilation)</span></span> — দু’টিই আপেক্ষিকতার নীতি ও আলোর বেগের ধ্রুবতার অবশ্যম্ভাবী পরিণাম। চলন্ত দৃঢ় দণ্ডের দৈর্ঘ্য তার নিজ-দৈর্ঘ্যকে √(১ − v²/c²) দিয়ে গুণ করে পাওয়া যায়; চলন্ত ঘড়ির দু’টি টিকের ব্যবধান তার নিজ-সময়কে ১/√(১ − v²/c²) দিয়ে গুণ করে পাওয়া যায়। আলোর বেগ c এক অলঙ্ঘ্য সীমান্ত — কোনও বাস্তব বস্তু একে ছুঁতেও পারে না, পেরিয়ে যেতেও পারে না।</p>
+  <p class="en-restate">A moving rigid rod is shortened by the factor √(1 − v²/c²), and a moving clock is slowed by the factor 1/√(1 − v²/c²); both are real consequences of the principle of relativity, and c stands as an unattainable limiting velocity.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch11_lorentz-transformation.html">← অধ্যায় ১১</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch13_fizeau.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ১২ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch12_measuring-rods-clocks'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ৬ — The Theorem of the Addition of Velocities Employed in Classical Mechanics · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a class="active" href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part I · §6</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">VI</div>
+      <h1 class="chapter-title">ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</h1>
+      <p class="chapter-title-en">The Theorem of the Addition of Velocities Employed in Classical Mechanics</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  পুরোনো অধ্যায়গুলো জুড়ে আমরা একটাই ছবি বারবার ফিরিয়ে আনছি — চলন্ত রেলগাড়ি আর তার পাশের বাঁধ। আইনস্টাইন এই অধ্যায়ে সেই চেনা দৃশ্যেই আরেকটি ছোট দৃশ্য জুড়ে দেন: কামরার ভেতরে একজন মানুষ গাড়ির চলার দিকেই হেঁটে যাচ্ছেন। প্রশ্ন সরল — বাঁধের সাপেক্ষে ওই মানুষটি কত দ্রুত এগোচ্ছেন? এই প্রশ্নের উত্তরই হলো <span class="term">বেগের যোগের উপপাদ্য <span class="en">(theorem of the addition of velocities)</span></span>, যা ক্লাসিক্যাল বলবিদ্যা একদম স্বাভাবিকভাবে ধরে নেয়।
+</p>
+
+<div class="passage">
+  <p class="en">Let us suppose our old friend the railway carriage to be travelling along the rails with a constant velocity v, and that a man traverses the length of the carriage in the direction of travel with a velocity w. How quickly or, in other words, with what velocity W does the man advance relative to the embankment during the process?</p>
+  <p class="bn">ধরা যাক, আমাদের সেই পুরোনো বন্ধু রেলগাড়িটি লাইনের উপর দিয়ে সমান বেগ <em>v</em>-তে চলছে; এবং কামরার ভেতরে একজন মানুষ গাড়ির চলার দিক বরাবরই বেগ <em>w</em>-তে হেঁটে কামরাটির এক প্রান্ত থেকে আরেক প্রান্তে যাচ্ছেন। প্রশ্ন: এই গোটা সময়টায় বাঁধের সাপেক্ষে ওই মানুষটি কত দ্রুত — অর্থাৎ কোন বেগ <em>W</em>-তে — সামনে এগোচ্ছেন?</p>
+</div>
+
+<p class="para-bangla">
+  উত্তরটি বের করতে আইনস্টাইন এক সেকেন্ডের একটা ছোট হিসেব করেন। কল্পনা করুন, ওই মানুষটি যদি এক সেকেন্ডের জন্য স্থির হয়ে দাঁড়িয়ে থাকেন, তাহলে সেই সেকেন্ডে গাড়ি যতটুকু এগোয় ঠিক ততটুকু দূরত্বই তিনি বাঁধের সাপেক্ষে এগিয়ে যাবেন — সংখ্যার দিক থেকে যা গাড়ির বেগ <em>v</em>-এর সমান। কিন্তু তিনি স্থির নন; ঐ একই সেকেন্ডে তিনি কামরার সাপেক্ষে আরও <em>w</em> পরিমাণ দূরত্ব হেঁটে ফেলেন — এবং কামরার সাপেক্ষে এই দূরত্বটি অতিক্রম করার অর্থ বাঁধের সাপেক্ষেও সেই দূরত্বটিই অতিরিক্তভাবে যোগ হবে।
+</p>
+
+<div class="simple-words">
+  <p>সহজ ছবিতে দেখুন — এক সেকেন্ডে গাড়িটি বাঁধের সাপেক্ষে <em>v</em> দূরত্ব এগোয়। আর সেই একই সেকেন্ডে কামরার ভেতরের মানুষটি কামরার মেঝের সাপেক্ষে আরও <em>w</em> দূরত্ব এগোন। দুটো দূরত্ব একই দিকে — তাই বাঁধে দাঁড়িয়ে যিনি দেখছেন, তাঁর চোখে মানুষটি এক সেকেন্ডে মোট <em>v</em> + <em>w</em> পরিমাণ পথ পাড়ি দিল।</p>
+</div>
+
+<p class="para-bangla">
+  সুতরাং বিবেচ্য ওই এক সেকেন্ডে বাঁধের সাপেক্ষে মানুষটির অতিক্রান্ত মোট দূরত্ব <em>W = v + w</em>, এবং সেটিই তাঁর বাঁধ-সাপেক্ষ বেগ। আইনস্টাইন একে আনুষ্ঠানিকভাবে লেখেন:
+</p>
+
+<div class="equation">W = v + w</div>
+
+<div class="passage">
+  <p class="en">Thus in total he covers the distance W = v + w relative to the embankment in the second considered. We shall see later that this result, which expresses the theorem of the addition of velocities employed in classical mechanics, cannot be maintained; in other words, the law that we have just written down does not hold in reality. For the time being, however, we shall assume its correctness.</p>
+  <p class="bn">এভাবে বিবেচ্য সেই এক সেকেন্ডে বাঁধের সাপেক্ষে তিনি মোট <em>W = v + w</em> দূরত্ব অতিক্রম করেন। পরে আমরা দেখব — এই ফলাফল, যা ক্লাসিক্যাল বলবিদ্যায় ব্যবহৃত বেগের যোগের উপপাদ্যকে প্রকাশ করে, আসলে টিকে থাকতে পারে না; অর্থাৎ এইমাত্র যে নিয়মটি আমরা লিখলাম, বাস্তবে তা সত্য নয়। আপাতত তবু আমরা এটিকে সঠিক বলে ধরে নেব।</p>
+</div>
+
+<p class="para-bangla">
+  আইনস্টাইনের এই শেষ বাক্যটি অধ্যায়ের পুরো ভঙ্গি বদলে দেয়। <em>W = v + w</em> — এই ছোট্ট সূত্রটি এতই স্বাভাবিক যে কেউ একে চ্যালেঞ্জ করার কথা ভাবেই না; এক সেকেন্ডের হিসেবেই তো সবটা পরিষ্কার। অথচ পরবর্তী অধ্যায়গুলোতে আলোর বেগের ধ্রুবতা যখন সামনে এসে দাঁড়াবে, তখন এই “স্বাভাবিক” যোগ-সূত্রটিই হবে প্রথম শিকার। তাই এই অধ্যায়টি আসলে একটি ঈষৎ-বিদ্রূপাত্মক প্রস্তুতি — পাঠককে চেনা সত্যটিকে শক্ত করে ধরিয়ে দিয়ে, পরের অধ্যায়ে সেটিকেই নাড়িয়ে দেওয়ার মঞ্চ সাজানো।
+</p>
+
+<div class="takeaway">
+  <p>ক্লাসিক্যাল বলবিদ্যার <span class="term">বেগের যোগের উপপাদ্য <span class="en">(theorem of the addition of velocities)</span></span> বলছে — একই দিকে দু’টি বেগ <em>v</em> ও <em>w</em>-এর সমষ্টি <em>W = v + w</em>। আপাতত আমরা একে সত্য ধরে এগোই, যদিও পরে দেখা যাবে — বাস্তবে এই সরল যোগ টিকে থাকে না।</p>
+  <p class="en-restate">In classical mechanics, the velocity W of the man relative to the embankment equals v + w — the carriage's velocity plus the man's velocity within it. We shall accept this for now, though it will later prove untenable.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch05_principle-of-relativity.html">← অধ্যায় ৫</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch07_light-incompatibility.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ৬ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch06_addition-of-velocities-classical'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ৩০ — Cosmological Difficulties of Newton's Theory · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a class="active" href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part III · §30</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</div>
+      <div class="chapter-number-glyph">XXX</div>
+      <h1 class="chapter-title">নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</h1>
+      <p class="chapter-title-en">Cosmological Difficulties of Newton's Theory</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  এই অধ্যায় থেকেই বইয়ের <em>তৃতীয় অংশের</em> সূচনা — যেখানে আইনস্টাইন ব্যক্তিগত পরীক্ষাগার থেকে নজর সরিয়ে নিয়ে যান গোটা <span class="term">মহাবিশ্বের <span class="en">(universe)</span></span> দিকে। প্রশ্ন বদলে যাচ্ছে — আর শুধু “একটি বস্তু কোন নির্দেশ-বস্তুর সাপেক্ষে কীভাবে চলে” নয়, এবার জিজ্ঞাসা — “পুরো মহাবিশ্বকে সামগ্রিকভাবে কীভাবে দেখব?” এই <span class="term">মহাজাগতিক সমস্যা <span class="en">(cosmological problem)</span></span> নিয়েই পরবর্তী কয়েকটি অধ্যায়ের কাজ।
+</p>
+
+<p class="para-bangla">
+  ২১ অনুচ্ছেদে আলোচিত অসুবিধাটি ছাড়াও ক্লাসিক্যাল মহাকাশ-বলবিদ্যার আরও একটি মৌলিক সমস্যা রয়েছে — আইনস্টাইনের জানা মতে যেটি প্রথম সবিস্তারে আলোচনা করেন জ্যোতির্বিদ <span class="term">সিলিগের <span class="en">(Seeliger)</span></span>। মহাবিশ্বকে সামগ্রিকভাবে ভাবতে গেলে স্বতঃস্ফূর্ত যে উত্তরটি মাথায় আসে তা হল — স্থান ও সময়ের দিক থেকে মহাবিশ্ব অসীম, সর্বত্র তারা আছে, এবং পদার্থের ঘনত্ব বিস্তারিত পর্যায়ে অনেক বদলালেও গড়পড়তায় সর্বত্র একই। অর্থাৎ যত দূরেই যাত্রা করি না কেন, প্রায় একই ধরনের ও ঘনত্বের তারার একটি বিরল ঝাঁক চারপাশে দেখব।
+</p>
+
+<div class="passage">
+  <p class="en">As regards space (and time) the universe is infinite. There are stars everywhere, so that the density of matter, although very variable in detail, is nevertheless on the average everywhere the same. … However far we might travel through space, we should find everywhere an attenuated swarm of fixed stars of approximately the same kind and density.</p>
+  <p class="bn">স্থান (এবং সময়) — উভয়ের দিক থেকেই মহাবিশ্ব অসীম। সর্বত্র তারা ছড়িয়ে আছে; কাজেই পদার্থের ঘনত্ব বিস্তারিতভাবে অনেক রকম হলেও গড়ে সর্বত্র একই। … মহাশূন্যের ভিতরে যত দূরেই ভ্রমণ করি না কেন, সর্বত্রই প্রায় একই ধরনের ও একই ঘনত্বের তারার একটি বিরল ঝাঁক চোখে পড়বে।</p>
+</div>
+
+<p class="para-bangla">
+  এই সাদামাটা ছবিটি — অসীম মহাবিশ্বে সমানভাবে ছড়ানো পদার্থ — নিউটনের তত্ত্বের সঙ্গে খাপ খায় না। কারণ নিউটনের মাধ্যাকর্ষণ-নিয়ম এমন একটি বিন্যাস দাবি করে যেখানে মহাবিশ্বের একটি কেন্দ্র আছে, ওই কেন্দ্রে তারার ঘনত্ব সর্বাধিক, এবং কেন্দ্র থেকে যত বাইরে যাই তত ঘনত্ব কমতে থাকে — শেষপর্যন্ত বহু দূরে গিয়ে একটি অসীম শূন্যতার অঞ্চল শুরু হয়। অর্থাৎ নক্ষত্র-জগৎটি অসীম মহাশূন্য-সমুদ্রের ভিতর একটি <em>সসীম দ্বীপ</em> মাত্র।<sup><a href="#fn1" id="fnref1">১</a></sup>
+</p>
+
+<div class="passage">
+  <p class="en">The stellar universe ought to be a finite island in the infinite ocean of space.</p>
+  <p class="bn">নক্ষত্র-মহাবিশ্বটি হওয়ার কথা — অসীম মহাশূন্য-সমুদ্রের বুকে ভাসমান একটি সসীম দ্বীপ।</p>
+</div>
+
+<p class="para-bangla">
+  এই ‘দ্বীপ-মহাবিশ্ব’-এর ছবিটি নিজেই বিশেষ সন্তোষজনক নয়। আরও কম সন্তোষজনক এই কারণে যে — এর ফলে দাঁড়ায়, তারাগুলির পাঠানো আলো এবং নক্ষত্র-জগতের একক তারাগুলিও ক্রমাগত অসীম মহাশূন্যে বেরিয়ে যাচ্ছে, কখনও ফিরবে না, এবং প্রকৃতির অন্য কোনও বস্তুর সঙ্গে আর কোনওদিন মিথস্ক্রিয়াও করবে না। এমন একটি সসীম জড়-মহাবিশ্ব ধীরে কিন্তু নিয়মিতভাবে দরিদ্রতর হয়ে যেতে নিয়তিনির্ধারিত — শেষে শূন্য হয়ে আসবে।
+</p>
+
+<div class="simple-words">
+  <p>সংক্ষেপে দু’টি ছবি, দুটোই বিপদে পড়ে। (১) যদি মহাবিশ্ব অসীমভাবে এবং সমানভাবে পদার্থে ভরা হয়, নিউটনের নিয়ম মানতে গেলে মাধ্যাকর্ষণ-ক্ষেত্র যেকোনও জায়গায় অসীম হয়ে পড়ে। (২) যদি তা বদলে একটি সসীম ‘দ্বীপ’ হয়, তবে আলো ও তারা চিরতরে বাইরে বেরিয়ে চলে যায় — মহাবিশ্ব ক্রমে নিঃস্ব হতে থাকে।</p>
+</div>
+
+<p class="para-bangla">
+  এই উভয় সঙ্কট থেকে বেরোতেই সিলিগের নিউটনের নিয়মের একটি সংশোধন প্রস্তাব করলেন। তিনি ধরে নিলেন — খুব বড় দূরত্বে দুটি ভরের মধ্যকার আকর্ষণ-বল <span class="term">বর্গের ব্যস্তানুপাত নিয়ম <span class="en">(inverse square law)</span></span> অনুসারে যতটা কমার কথা, তার চেয়েও দ্রুত কমে যায়। এর ফলে একটি সুবিধা ঘটে — পদার্থের গড় ঘনত্ব সর্বত্র, এমনকি অসীম পর্যন্তও, ধ্রুব রাখা যায়, অথচ অসীম-মাপের <span class="term">মাধ্যাকর্ষণ ক্ষেত্র <span class="en">(gravitational field)</span></span> তৈরি হয় না। এইভাবে আমরা সেই অস্বস্তিকর ধারণা — যে জড়-মহাবিশ্বের একটি কেন্দ্র-জাতীয় কিছু থাকতে হবে — সেটি থেকেও মুক্তি পাই।
+</p>
+
+<div class="passage">
+  <p class="en">In order to escape this dilemma, Seeliger suggested a modification of Newton's law, in which he assumes that for great distances the force of attraction between two masses diminishes more rapidly than would result from the inverse square law.</p>
+  <p class="bn">এই উভয়সঙ্কট থেকে রেহাই পেতে সিলিগের নিউটনের নিয়মের একটি সংশোধন প্রস্তাব করেন; তিনি ধরে নেন — বড় দূরত্বে দুটি ভরের মাঝে আকর্ষণ-বল বর্গের ব্যস্তানুপাত নিয়ম থেকে যা পাওয়া যেত তার চেয়েও দ্রুত হ্রাস পায়।</p>
+</div>
+
+<p class="para-bangla">
+  কিন্তু এই মুক্তিরও একটি মূল্য আছে। উল্লেখিত মৌলিক অসুবিধা থেকে সরে আসতে গিয়ে আমরা নিউটনের নিয়মে এমন একটি সংশোধন ও জটিলতা ঢোকাচ্ছি যার পেছনে না আছে কোনও পরীক্ষালব্ধ ভিত্তি, না আছে কোনও তাত্ত্বিক ভিত্তি। একই উদ্দেশ্য সাধনে সক্ষম অসংখ্য নিয়ম কল্পনা করা যায়, এবং তার মধ্য থেকে কেন একটি নিয়মকে অন্যগুলির ওপর পছন্দ করব — তার সপক্ষে কোনও যুক্তি আমরা দাঁড় করাতে পারি না। কারণ এই বিকল্প নিয়মগুলির যে-কোনওটিই কোনও অধিকতর সাধারণ তাত্ত্বিক নীতির ওপর ঠিক ততটাই সামান্য দাঁড়িয়ে থাকবে যতটা নিউটনের নিয়ম নিজে দাঁড়িয়ে আছে।
+</p>
+
+<div class="simple-words">
+  <p>সিলিগের সমস্যাটি ‘মেরামত’ করছেন বটে, কিন্তু মেরামতটি স্বেচ্ছাচারী। তিনি বলছেন না কেন এই নির্দিষ্ট সংশোধন — শুধু বলছেন এটি দিলে অসুবিধাটা সরে। তার মানে সমস্যাটি গভীর — নিউটনের কাঠামোতেই কোথাও দুর্বলতা আছে, যেটি একটি বহিরাগত প্যাচ দিয়ে নয়, নতুন একটি তত্ত্ব দিয়েই সারাতে হবে। আইনস্টাইন পরের অধ্যায়গুলিতে ঠিক সেই পথেই যাবেন।</p>
+</div>
+
+<div class="takeaway">
+  <p>অসীমে সমান-ঘনত্বের নিউটনীয় মহাবিশ্ব হয় ভেতরে অসীম মাধ্যাকর্ষণ ক্ষেত্র জন্ম দেয়, নয়তো অসীম শূন্যতার ভেতর একটি ক্রমে-নিঃস্ব ‘দ্বীপ’ হয়ে দাঁড়ায় — এবং সিলিগের প্রস্তাবিত সংশোধন একটি কাজ-চালানো প্যাচ মাত্র, কোনও মৌলিক সমাধান নয়।</p>
+  <p class="en-restate">A Newtonian universe of uniform mean density is either ridden with infinite gravitational potential or condemned to be a finite, slowly emptying island — and Seeliger's modification is an arbitrary patch, not a foundational answer.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+<div class="footnotes">
+  <h3>টীকা</h3>
+  <ol>
+    <li id="fn1">প্রমাণ — নিউটনের তত্ত্ব অনুসারে অসীম থেকে আসা যে “বল-রেখাগুলি” একটি ভর <em>m</em>-এ এসে শেষ হয়, তাদের সংখ্যা <em>m</em>-এর সমানুপাতিক। যদি গড়ে পদার্থের ঘনত্ব ρ<sub>০</sub> মহাবিশ্বের ভেতর ধ্রুব হয়, তবে আয়তন <em>V</em>-এর একটি গোলক ঘিরে রাখবে গড় ভর ρ<sub>০</sub><em>V</em>। কাজেই গোলকের পৃষ্ঠ <em>F</em>-এর ভেতর দিয়ে এর অভ্যন্তরে প্রবেশকারী বল-রেখার সংখ্যা ρ<sub>০</sub><em>V</em>-এর সমানুপাতিক। এক একক পৃষ্ঠের ওপর প্রবেশকারী বল-রেখার সংখ্যা তাহলে ρ<sub>০</sub><em>V</em>/<em>F</em> বা ρ<sub>০</sub><em>R</em>-এর সমানুপাতিক। অতএব গোলকের ব্যাসার্ধ <em>R</em> বাড়লে পৃষ্ঠে ক্ষেত্রের তীব্রতা পরিণামে অসীম হয়ে দাঁড়াবে — যা অসম্ভব। <a href="#fnref1" aria-label="ফিরে যান">↩</a></li>
+  </ol>
+</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch29_solution-gravitation.html">← অধ্যায় ২৯</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch31_finite-unbounded.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ৩০ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch30_cosmological-newton'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

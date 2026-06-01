@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>তত্ত্বের হিউরিস্টিক মূল্য — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ১৪ — The Heuristic Value of the Theory of Relativity · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a class="active" href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part I · §14</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">XIV</div>
+      <h1 class="chapter-title">তত্ত্বের হিউরিস্টিক মূল্য</h1>
+      <p class="chapter-title-en">The Heuristic Value of the Theory of Relativity</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  এতগুলো অধ্যায়ের পর এখন আইনস্টাইন এক মুহূর্তের জন্য থামেন এবং পেছনে তাকান — আমরা ঠিক কী অর্জন করলাম? তাঁর ভাষায় গোটা যুক্তি-শৃঙ্খলটি কয়েকটি বাক্যে গুটিয়ে আনা যায়। অভিজ্ঞতা আমাদের দু’টি দৃঢ় বিশ্বাসের কাছে এনে দাঁড় করিয়েছে: একদিকে <span class="term">আপেক্ষিকতার নীতি <span class="en">(principle of relativity)</span></span> সত্য, অন্যদিকে শূন্যস্থানে আলোর সঞ্চারণ-বেগ একটি ধ্রুবক c। এই দু’টি স্বীকৃতিকে এক সঙ্গে জুড়ে দিয়েই আমরা পেয়েছি ঘটনার আয়তাকার স্থানাঙ্ক x, y, z এবং সময় t-এর রূপান্তর-নিয়ম। আর সে নিয়ম গ্যালিলেই-রূপান্তর নয় — ক্লাসিক্যাল বলবিদ্যার থেকে আলাদা — সে নিয়ম <span class="term">লরেন্‌ৎস-রূপান্তর <span class="en">(Lorentz transformation)</span></span>।
+</p>
+
+<p class="para-bangla">
+  এই পথ ধরে এগোতে গিয়ে আলোর সঞ্চারণ-নিয়ম একটি বড় ভূমিকা পালন করেছিল — আমাদের প্রকৃত পরীক্ষামূলক জ্ঞানই এর গ্রহণযোগ্যতা নিশ্চিত করেছে। তবু লরেন্‌ৎস-রূপান্তর একবার হাতে পেয়ে যাওয়ার পর সেটিকে আপেক্ষিকতার নীতির সঙ্গে মিলিয়ে আমরা পুরো তত্ত্বটির সারকথা এভাবে গাঁথতে পারি — প্রকৃতির প্রতিটি সাধারণ নিয়মকে এমনভাবে গড়া থাকতে হবে, যাতে এক স্থানাঙ্ক ব্যবস্থা থেকে অন্যটিতে গেলে নিয়মটির আকৃতি বদলায় না।
+</p>
+
+<div class="passage">
+  <p class="en">Every general law of nature must be so constituted that it is transformed into a law of exactly the same form when, instead of the space-time variables x, y, z, t of the original coordinate system K, we introduce new space-time variables x₁, y₁, z₁, t₁ of a co-ordinate system K₁. In this connection the relation between the ordinary and the accented magnitudes is given by the Lorentz transformation. Or in brief: General laws of nature are co-variant with respect to Lorentz transformations.</p>
+  <p class="bn">প্রকৃতির প্রতিটি সাধারণ নিয়মকে এমনভাবে গঠিত হতে হবে, যাতে মূল স্থানাঙ্ক ব্যবস্থা K-এর স্থান-কাল চলরাশি x, y, z, t-এর জায়গায় অন্য একটি স্থানাঙ্ক ব্যবস্থা K₁-এর নতুন স্থান-কাল চলরাশি x₁, y₁, z₁, t₁ বসিয়ে দিলেও নিয়মটি ঠিক একই আকারে রূপান্তরিত হয়। এক্ষেত্রে সাধারণ ও ‘অ্যাকসেন্ট-চিহ্নিত’ রাশিগুলোর মধ্যে সম্পর্ক ঠিক করে দেয় লরেন্‌ৎস-রূপান্তর। সংক্ষেপে — প্রকৃতির সাধারণ নিয়মগুলো লরেন্‌ৎস-রূপান্তরের সাপেক্ষে সহ-পরিবর্তী (co-variant)।</p>
+</div>
+
+<p class="para-bangla">
+  এটি এক সুনির্দিষ্ট গাণিতিক শর্ত — আপেক্ষিকতার তত্ত্ব প্রকৃতির যে-কোনও নিয়মের কাছে এই শর্তটিই দাবি করে। আর ঠিক এই শর্তের কারণেই তত্ত্বটি কেবল একটি ব্যাখ্যা-যন্ত্র থেকে এক ধাপ এগিয়ে হয়ে ওঠে অত্যন্ত মূল্যবান <span class="term">হিউরিস্টিক <span class="en">(heuristic / অনুসন্ধানমূলক)</span></span> সহায়ক — প্রকৃতির নতুন নিয়ম খোঁজার পথে এক নির্ভরযোগ্য দিকনির্দেশক। কোনও প্রস্তাবিত নিয়মকে আমরা প্রথমেই এই ছাঁকনির ভেতর দিয়ে চালিয়ে নিই; যে নিয়ম এই ছাঁকনি পেরোতে পারে না, সেটি সম্ভাব্য তালিকার বাইরে চলে যায়।
+</p>
+
+<div class="simple-words">
+  <p>সহজ-কথায়: আপেক্ষিকতা তত্ত্ব শুধু পুরোনো নিয়মকে ব্যাখ্যা করে না — সে নতুন নিয়ম খোঁজার সময়ে একটি ছাঁকনির মতো কাজ করে। কোনও প্রস্তাবিত নিয়ম যদি লরেন্‌ৎস-রূপান্তরের ভেতর দিয়ে গিয়ে একই আকারে না-ফেরে, সেটি বাতিল। কোন নিয়ম খুঁজব, সেটি না বললেও, কোন নিয়ম খোঁজা যাবে না — এই কথাটি আমাদের আগেই হাতে এসে যায়।</p>
+</div>
+
+<div class="passage">
+  <p class="en">If a general law of nature were to be found which did not satisfy this condition, then at least one of the two fundamental assumptions of the theory would have been disproved.</p>
+  <p class="bn">যদি প্রকৃতির এমন কোনও সাধারণ নিয়ম পাওয়া যায় যা এই শর্তটি পূরণ করে না, তবে তত্ত্বটির দু’টি মূল স্বীকৃতির অন্তত একটি ভ্রান্ত প্রমাণিত হবে।</p>
+</div>
+
+<p class="para-bangla">
+  সুতরাং তত্ত্বটি নিজেও পরীক্ষাযোগ্য, আবার অন্য তত্ত্বদের জন্য পরীক্ষকও — দুই দিক থেকেই এটি কেটে কাজ করে। একদিকে প্রতিটি লরেন্‌ৎস-অপরিবর্তনীয় নিয়ম পরীক্ষার মুখে দাঁড়ানোর সুযোগ পায়; অন্যদিকে যে-নিয়মে এই <span class="term">লরেন্‌ৎস-অপরিবর্তনীয়তা <span class="en">(Lorentz-invariance)</span></span> নেই, সেটিকে আমরা পরীক্ষার আগেই বাতিল করি। এই দ্বিমুখী চরিত্রই বিশেষ আপেক্ষিকতার <em>হিউরিস্টিক মূল্য</em> — আবিষ্কারের পথে এক চুপচাপ অথচ অমোঘ পথ-প্রদর্শক। এবার দেখা যাক, এই তত্ত্ব আজ পর্যন্ত কী কী সাধারণ ফলাফল আমাদের হাতে এনে দিয়েছে।
+</p>
+
+<div class="takeaway">
+  <p>বিশেষ আপেক্ষিকতা শুধু এক ব্যাখ্যা-তত্ত্ব নয় — এটি প্রকৃতির নতুন নিয়ম খোঁজার এক ছাঁকনি। প্রতিটি বৈধ নিয়মকে লরেন্‌ৎস-রূপান্তরের সাপেক্ষে সহ-পরিবর্তী হতে হবে; না হলে সেটি বাতিল।</p>
+  <p class="en-restate">General laws of nature must be co-variant with respect to Lorentz transformations — and this single condition turns the theory into a heuristic filter for new physical laws.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch13_fizeau.html">← অধ্যায় ১৩</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch15_general-results.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ১৪ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch14_heuristic-value'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

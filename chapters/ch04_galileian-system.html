@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ৪ — The Galileian System of Co-ordinates · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a class="active" href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part I · §4</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">IV</div>
+      <h1 class="chapter-title">গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</h1>
+      <p class="chapter-title-en">The Galileian System of Co-ordinates</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  আগের অধ্যায়ে আইনস্টাইন দেখিয়েছেন — গতিপথ বলতে যা বোঝায়, তা সবসময়ই কোনও নির্দেশ-বস্তু-সাপেক্ষ। কিন্তু এতে এক নতুন সমস্যা মাথা তোলে — যে-কোনও নির্দেশ-বস্তু কি বলবিদ্যার নিয়ম লেখার জন্য সমানভাবে গ্রহণযোগ্য? এই অধ্যায়ে তিনি সেই প্রশ্নের জবাবে এগিয়ে আনছেন <span class="term">গ্যালিলীয়-নিউটনীয় বলবিদ্যার <span class="en">(Galilei-Newton mechanics)</span></span> মৌলিক নিয়ম — <span class="term">জড়তার নিয়ম <span class="en">(law of inertia)</span></span>।
+</p>
+
+<div class="passage">
+  <p class="en">As is well known, the fundamental law of the mechanics of Galilei-Newton, which is known as the law of inertia, can be stated thus: A body removed sufficiently far from other bodies continues in a state of rest or of uniform motion in a straight line.</p>
+  <p class="bn">সর্বজনবিদিত যে কথা — গ্যালিলীয়-নিউটনীয় বলবিদ্যার মৌলিক নিয়ম, যাকে জড়তার নিয়ম বলা হয়, তা এইভাবে বলা যায়: অন্য সব বস্তু থেকে যথেষ্ট দূরে সরিয়ে রাখা একটি বস্তু হয় স্থির অবস্থায় থাকে, নয়তো সরলরেখায় সমান বেগে চলতে থাকে।</p>
+</div>
+
+<p class="para-bangla">
+  এই নিয়মটি কেবল বস্তুর গতি সম্পর্কেই কিছু বলে না — সঙ্গে সঙ্গে এ-ও ইঙ্গিত দেয়, বলবিদ্যার বর্ণনায় কোন <span class="term">নির্দেশ-বস্তু <span class="en">(reference-body)</span></span> বা <span class="term">স্থানাঙ্ক ব্যবস্থা <span class="en">(system of coordinates)</span></span> ব্যবহার করা চলবে। অর্থাৎ যে স্থানাঙ্ক ব্যবস্থার সাপেক্ষে এই নিয়মটি খাটে, কেবল সেই ব্যবস্থাটিই বলবিদ্যার পক্ষে বৈধ। নিয়মটি তাই নিছক একটি গতি-সূত্র নয়, বরং স্থানাঙ্ক ব্যবস্থা বাছাইয়ের একটি মাপকাঠিও বটে।
+</p>
+
+<p class="para-bangla">
+  উদাহরণ হিসেবে আইনস্টাইন ধরছেন আকাশের <span class="term">দৃশ্যমান স্থির নক্ষত্রগুলোকে <span class="en">(visible fixed stars)</span></span> — এমন বস্তু, যাদের ক্ষেত্রে জড়তার নিয়ম যথেষ্ট ভালোভাবেই খাটে বলা যায়। কিন্তু এখন যদি আমরা পৃথিবীর সঙ্গে শক্তভাবে আঁটা একটি স্থানাঙ্ক ব্যবস্থা ব্যবহার করি, তবে এই ব্যবস্থার সাপেক্ষে প্রতিটি স্থির নক্ষত্রই একটি জ্যোতির্বৈজ্ঞানিক দিনের মধ্যে এক বিশাল ব্যাসার্ধের বৃত্ত আঁকতে দেখা যায় — যা জড়তার নিয়মের সরাসরি বিরোধী। কারণ নিয়ম বলছে দূরবর্তী বস্তু সরলরেখায় চলবে, আর পৃথিবী-আঁটা ব্যবস্থায় তারা চলছে বৃত্তে।
+</p>
+
+<div class="simple-words">
+  <p>একই নক্ষত্র, দুটি স্থানাঙ্ক ব্যবস্থা — পৃথিবী-আঁটা ব্যবস্থায় বৃত্তাকার পথ, নক্ষত্র-আঁটা ব্যবস্থায় কার্যত স্থির। জড়তার নিয়ম দ্বিতীয়টিতে খাটে, প্রথমটিতে খাটে না। সুতরাং বলবিদ্যার পক্ষে দ্বিতীয়টিই গ্রহণযোগ্য — প্রথমটি নয়।</p>
+</div>
+
+<p class="para-bangla">
+  সিদ্ধান্ত পরিষ্কার — জড়তার নিয়মটিকে আঁকড়ে ধরতে চাইলে আমাদের গতির বর্ণনা কেবলমাত্র সেই-সব স্থানাঙ্ক ব্যবস্থার সাপেক্ষেই করতে হবে, যাদের সাপেক্ষে স্থির নক্ষত্ররা বৃত্তে ঘোরে না। এমন একটি ব্যবস্থা — যার গতি-অবস্থা এমন যে তার সাপেক্ষে জড়তার নিয়ম খাটে — আইনস্টাইন একে দেন একটি নাম।
+</p>
+
+<div class="passage">
+  <p class="en">A system of co-ordinates of which the state of motion is such that the law of inertia holds relative to it is called a “Galileian system of co-ordinates.” The laws of the mechanics of Galilei-Newton can be regarded as valid only for a Galileian system of co-ordinates.</p>
+  <p class="bn">যে স্থানাঙ্ক ব্যবস্থার গতি-অবস্থা এমন যে তার সাপেক্ষে জড়তার নিয়ম খাটে, তাকেই বলা হয় “গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা।” গ্যালিলীয়-নিউটনীয় বলবিদ্যার নিয়মগুলো কেবল কোনও গ্যালিলীয় স্থানাঙ্ক ব্যবস্থার পক্ষেই বৈধ বলে ধরা যায়।</p>
+</div>
+
+<div class="takeaway">
+  <p>গ্যালিলীয় নির্দেশ-বস্তু হলো এমন একটি নির্দেশ-বস্তু যার সাপেক্ষে দূরবর্তী মুক্ত বস্তু সরলরেখায় সমান বেগে চলে — অর্থাৎ যার সাপেক্ষে <em>জড়তার নিয়ম</em> খাটে। ক্লাসিক্যাল বলবিদ্যার যাবতীয় নিয়ম কেবল এ-ধরনের ব্যবস্থার পক্ষেই বৈধ।</p>
+  <p class="en-restate">A Galileian reference-body is one relative to which the law of inertia holds, and only relative to such systems are the laws of classical mechanics valid.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch03_space-time-classical.html">← অধ্যায় ৩</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch05_principle-of-relativity.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ৪ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch04_galileian-system'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

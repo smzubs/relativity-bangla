@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ২১ — In What Respects are the Foundations of Classical Mechanics and of the Special Theory of Relativity Unsatisfactory? · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a class="active" href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part II · §21</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">XXI</div>
+      <h1 class="chapter-title">ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</h1>
+      <p class="chapter-title-en">In What Respects are the Foundations of Classical Mechanics and of the Special Theory of Relativity Unsatisfactory?</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  এতগুলো অধ্যায় পেরিয়ে আসার পর আইনস্টাইন এবার পেছন ফিরে তাকান — সাধারণ আপেক্ষিকতায় পা রাখার আগে তিনি জানতে চান, যে ভিত্তির উপর ক্লাসিক্যাল <span class="term">বলবিদ্যা <span class="en">(mechanics)</span></span> ও <span class="term">বিশেষ আপেক্ষিকতা <span class="en">(special theory of relativity)</span></span> দাঁড়িয়ে আছে, সে-ভিত্তিতে আদৌ কোথাও ফাটল আছে কি না। তাঁর সরল উত্তর — হ্যাঁ, আছে; এবং সেই ফাটলগুলো এত গভীর যে তাদের ঘিরেই পরবর্তী তত্ত্বের প্রয়োজন জন্মায়। এই ছোট অধ্যায়টি, তাই, ভাঙনের অধ্যায় — পুরোনো ভিতের ভেতরের অসঙ্গতিগুলো একে একে চিনিয়ে দেওয়ার অধ্যায়।
+</p>
+
+<p class="para-bangla">
+  প্রথম অসঙ্গতি — <span class="term">জড়তার নিয়ম <span class="en">(law of inertia)</span></span>। ক্লাসিক্যাল বলবিদ্যা আমাদের বলে: অন্য বস্তুদের থেকে যথেষ্ট দূরে থাকা একটি বস্তু হয় সমানগতিতে সরলরেখায় চলবে, নয়তো স্থির থাকবে। কিন্তু এই নিয়মটি, আইনস্টাইন মনে করিয়ে দেন, যেকোনো <span class="term">নির্দেশ-বস্তুর <span class="en">(reference-body)</span></span> সাপেক্ষে সত্যি নয় — কেবল কিছু বিশেষ অবস্থার নির্দেশ-বস্তুর সাপেক্ষেই সত্যি, যাদের আমরা <span class="term">গ্যালিলীয় ব্যবস্থা <span class="en">(Galileian system)</span></span> বলেছি। সমান-সঞ্চারণে চলমান এক-একটি গ্যালিলীয় ব্যবস্থার সাপেক্ষে নিয়মটি ঠিক ঠিক খাটে; অন্য <em>K</em>-দের সাপেক্ষে খাটে না। অর্থাৎ, প্রকৃতির স্বীকৃত নিয়ম কোন কাঠামোয় বসলে সত্যি হবে আর কোনটিতে হবে না — এই বিভাজনটাই উত্তরাধিকার সূত্রে দু’টি তত্ত্বের মধ্যেই ঢুকে বসে আছে।
+</p>
+
+<div class="passage">
+  <p class="en">Both in classical mechanics and in the special theory of relativity we therefore differentiate between reference-bodies K relative to which the recognised “laws of nature” can be said to hold, and reference-bodies K relative to which these laws do not hold.</p>
+  <p class="bn">তাই ক্লাসিক্যাল বলবিদ্যাতেও, এবং বিশেষ আপেক্ষিকতাতেও — আমরা পার্থক্য করি দুই ধরনের নির্দেশ-বস্তুর মধ্যে: এক ধরনের <em>K</em>-র সাপেক্ষে প্রকৃতির স্বীকৃত “নিয়মগুলো” খাটে বলে দাবি করা যায়, আর অন্য ধরনের <em>K</em>-র সাপেক্ষে সে-নিয়ম খাটে না।</p>
+</div>
+
+<p class="para-bangla">
+  যৌক্তিক চিন্তা যিনি করেন, তিনি কিন্তু এই বিভাজন মেনে চুপ করে বসে থাকতে পারেন না। তাঁর মনে সঙ্গে সঙ্গে প্রশ্ন জাগে — কেন কিছু নির্দেশ-বস্তু (বা তাদের গতির অবস্থা) অন্যদের চেয়ে অগ্রাধিকার পাবে? এই পক্ষপাতের কারণটা ঠিক কী? প্রশ্নটিকে স্পষ্ট করার জন্য আইনস্টাইন নিজেই একটি ঘরোয়া উপমা টানেন — গ্যাসের চুলার সামনে দাঁড়িয়ে দু’টি কড়াইয়ের তুলনা।
+</p>
+
+<div class="simple-words">
+  <p>আমি গ্যাসের চুলার সামনে দাঁড়িয়ে আছি। পাশাপাশি বসানো দুটো কড়াই — দেখতে এমনই হুবহু এক যে একটিকে অপরটি বলে ভুল হতে পারে। দু’টোতেই অর্ধেক জল। হঠাৎ লক্ষ করি, একটা কড়াই থেকে অনবরত বাষ্প উঠছে, অন্যটা থেকে উঠছে না। আমি অবাক হই। যদি প্রথম কড়াইয়ের নিচে কোনও নীলচে আলো দেখি — অন্যটার নিচে দেখি না — তাহলে আমার অবাক ভাব মিলিয়ে যায়; এই নীলচে আলোটাই বাষ্পের কারণ বলে ধরে নিতে পারি। কিন্তু যদি কোনো কড়াইয়ের নিচেই সেই নীলচে আলো না দেখি, অথচ পার্থক্যটা চোখে পড়েই চলে, তবে যতক্ষণ না কোনও কারণ খুঁজে পাই — ততক্ষণ আমার বিস্ময় আর অসন্তোষ যাবে না।</p>
+</div>
+
+<p class="para-bangla">
+  বলবিদ্যার ক্ষেত্রেও আইনস্টাইন ঠিক সেই একই অসন্তোষের কথা বলছেন। দুটি নির্দেশ-ব্যবস্থা <em>K</em> ও <em>K′</em> — একটির সাপেক্ষে জড়তার নিয়ম খাটছে, অন্যটির সাপেক্ষে খাটছে না। এই আচরণ-পার্থক্যের পেছনে যে “কারণ”টি খুঁজব, ক্লাসিক্যাল বলবিদ্যায় (এবং বিশেষ আপেক্ষিকতায়) সে-রকম কোনও বাস্তব কিছু পাওয়া যায় না। নিউটন এই আপত্তিটি দেখেছিলেন, তিনি একে নাকচ করার চেষ্টাও করেছিলেন; কিন্তু সফল হননি। দার্শনিক-পদার্থবিদ <strong>এ. মাখ</strong> (E. Mach) সবচেয়ে স্পষ্টভাবে এই অভিযোগটি চিনিয়েছিলেন — এবং এই অভিযোগের জোরেই তিনি দাবি করেছিলেন, বলবিদ্যাকে নতুন ভিত্তির উপর দাঁড় করাতে হবে।
+</p>
+
+<div class="passage">
+  <p class="en">Analogously, I seek in vain for a real something in classical mechanics (or in the special theory of relativity) to which I can attribute the different behaviour of bodies considered with respect to the reference systems K and K1. Newton saw this objection and attempted to invalidate it, but without success. But E. Mach recognised it most clearly of all, and because of this objection he claimed that mechanics must be placed on a new basis.</p>
+  <p class="bn">একইভাবে, ক্লাসিক্যাল বলবিদ্যায় (অথবা বিশেষ আপেক্ষিকতায়) আমি বৃথা খুঁজে ফিরি এমন কোনও বাস্তব কিছু — যার ঘাড়ে চাপাতে পারি <em>K</em> ও <em>K′</em> নির্দেশ-ব্যবস্থার সাপেক্ষে বস্তুদের আচরণের পার্থক্যের দায়। নিউটন এই আপত্তি দেখেছিলেন, একে খণ্ডন করতেও চেয়েছিলেন — পারেননি। কিন্তু এ. মাখ — মাখ-এর সমালোচনা — সকলের চেয়ে স্পষ্টভাবে এ-কথাটি ধরেছিলেন; এবং এই আপত্তির জোরেই তিনি বলেছিলেন, বলবিদ্যাকে এক নতুন ভিতের ওপর দাঁড় করানো ছাড়া উপায় নেই।</p>
+</div>
+
+<p class="para-bangla">
+  মাখ-এর সমালোচনার মর্ম এই — নিউটনের <span class="term">পরম স্থান <span class="en">(absolute space)</span></span> বস্তুদের গতিকে প্রভাবিত করে (জড়তার নিয়ম, কেন্দ্রাতিগ বল, ঘূর্ণনের প্রভাব — সবই তার সাপেক্ষে সংজ্ঞায়িত), কিন্তু বস্তুরা পাল্টা সেই স্থানকে কিছুই করতে পারে না। যে সত্তা একতরফাভাবে কাজ করে, অথচ যার উপর কাজ করা যায় না — সে-সত্তাকে বিজ্ঞান ভৌত বাস্তব বলে গ্রহণ করতে দ্বিধা করে। বিশেষ আপেক্ষিকতায়ও সমস্যাটি ফিরে আসে — এবার কেবল ভাষা পাল্টে যায়: পরম স্থানের জায়গায় বসে যায় বিশেষাধিকার-প্রাপ্ত <span class="term">জড় কাঠামো <span class="en">(inertial frame)</span></span> বা গ্যালিলীয় ব্যবস্থাগুলির পরিবার। কিন্তু এই কাঠামোগুলো অগ্রাধিকার পেল কেন, তার কোনও কার্যকারণ-উত্তর তত্ত্বটি নিজে দিতে পারে না। যেন আকাশ থেকে কেউ এসে বলে গেছে — “এই কয়েকটি কাঠামোই বিশেষ”; পদার্থবিদ্যা সেই ঘোষণাকে নিঃশব্দে মেনে নেয়।
+</p>
+
+<div class="simple-words">
+  <p>মাখের মূল কথাটি সরল — পদার্থবিদ্যার বাক্যে যা-কিছু “সত্যিকারের ভৌত”, তা শুধু বস্তুদের পারস্পরিক, আপেক্ষিক গতি হওয়া উচিত। অদৃশ্য পটভূমির সাপেক্ষে গতি — সে পটভূমি “পরম স্থান” হোক, বা একটি বিশেষাধিকার-প্রাপ্ত জড় কাঠামোর পরিবার হোক — শেষ পর্যন্ত একটি অদৃশ্য, অ-যাচাইযোগ্য সত্তার সাপেক্ষে গতি। মাখের চোখে সে-গতি ভৌত নয়, কেবল ভাষাগত।</p>
+</div>
+
+<div class="passage">
+  <p class="en">It can only be got rid of by means of a physics which is conformable to the general principle of relativity, since the equations of such a theory hold for every body of reference, whatever may be its state of motion.</p>
+  <p class="bn">এই অসঙ্গতি থেকে মুক্তি কেবল তখনই — যখন আমরা এমন এক পদার্থবিদ্যা গড়ব যা সাধারণ আপেক্ষিকতার নীতির সঙ্গে সামঞ্জস্যপূর্ণ; কারণ সে-তত্ত্বের সমীকরণগুলো প্রতিটি নির্দেশ-বস্তুর সাপেক্ষে খাটবে — সে-বস্তুর গতির অবস্থা যা-ই হোক না কেন।</p>
+</div>
+
+<p class="para-bangla">
+  এখানেই এই ছোট অধ্যায়টির আসল বার্তা। নিউটনীয় বলবিদ্যা এবং বিশেষ আপেক্ষিকতা দু’টোই প্রকৃতির একটি অংশ — কিছু বিশেষ কাঠামো — কে অযৌক্তিকভাবে বিশেষ করে রেখেছে। মাখ-এর সমালোচনার যৌক্তিক ভার বহন করতে হলে এই বৈষম্য তুলে দিতে হবে; প্রকৃতির নিয়মগুলোকে এমনভাবে লিখতে হবে, যাতে যেকোনো নির্দেশ-বস্তুর সাপেক্ষে — সমানগতি হোক, ত্বরিত হোক, ঘূর্ণমান হোক — তারা একই রূপে দাঁড়ায়। এই প্রয়োজন থেকেই জন্ম নেয় <span class="term">সাধারণ আপেক্ষিকতার নীতি <span class="en">(general principle of relativity)</span></span>। পরের কয়েক অধ্যায়ে আমরা ঠিক এই ভিতের নির্মাণ দেখতে যাচ্ছি।
+</p>
+
+<div class="takeaway">
+  <p>সাধারণ আপেক্ষিকতা গড়ে ওঠে কেবল গণিতের চাপে নয়, এক গভীর দার্শনিক অসন্তোষ থেকে — কোনো অদৃশ্য, অ-যাচাইযোগ্য কাঠামোকে প্রকৃতির নিয়মে অগ্রাধিকার দেওয়া যায় না। মাখ-এর সমালোচনাই এই তত্ত্বের প্রকৃত পূর্বসূরি; এবং পদার্থবিদ্যার সমীকরণ যেদিন প্রতিটি নির্দেশ-বস্তুর সাপেক্ষে একই রূপে দাঁড়াবে — সেদিনই এই অসন্তোষের নিরসন।</p>
+  <p class="en-restate">General relativity is motivated not only mathematically but philosophically: no hidden, unobservable frame may be privileged in nature's laws, and only a theory whose equations hold for every reference-body, whatever its state of motion, can answer Mach's objection.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+<div class="footnotes">
+  <h3>টীকা</h3>
+  <ol>
+    <li id="fn1">নির্দেশ-বস্তুর গতির অবস্থা যখন এমন যে তা টিকিয়ে রাখতে কোনও বাহ্যিক কারণের প্রয়োজন হয় না — যেমন সমানভাবে ঘূর্ণমান নির্দেশ-বস্তুর ক্ষেত্রে — তখন এই আপত্তির গুরুত্ব আরও স্পষ্ট হয়ে ওঠে। <a href="#fnref1" aria-label="ফিরে যান">↩</a></li>
+  </ol>
+</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch20_equivalence-of-mass.html">← অধ্যায় ২০</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch22_inferences-from-general.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ২১ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch21_classical-unsatisfactory'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

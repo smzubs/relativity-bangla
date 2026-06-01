@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ২৩ — Behaviour of Clocks and Measuring-Rods on a Rotating Body of Reference · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a class="active" href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part II · §23</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">XXIII</div>
+      <h1 class="chapter-title">ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</h1>
+      <p class="chapter-title-en">Behaviour of Clocks and Measuring-Rods on a Rotating Body of Reference</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  এতদিন সাধারণ আপেক্ষিকতার ক্ষেত্রে স্থান ও সময়ের তথ্য কীভাবে ভৌতভাবে অর্থ পায় — সে-প্রশ্নটি আমি ইচ্ছে করেই এড়িয়ে গেছি। ফলে আমার আলোচনায় একধরনের শৈথিল্য ঢুকে গেছে; বিশেষ আপেক্ষিকতা থেকে আমরা জানি, এই শৈথিল্য মোটেই তুচ্ছ বা মার্জনীয় কিছু নয়। এবার তবে ত্রুটিটি শোধরানোর সময় এসেছে। তবে গোড়াতেই সাবধান করে রাখি — এই অধ্যায়টি পাঠকের ধৈর্য ও <em>বিমূর্ত-চিন্তার ক্ষমতার</em> উপর নেহাত কম দাবি রাখে না।
+</p>
+
+<p class="para-bangla">
+  আমরা আবার সেই চিরচেনা বিশেষ পরিস্থিতি দিয়েই শুরু করি। ধরা যাক, একটি স্থান-কাল অঞ্চলে এমন একটি <span class="term">নির্দেশ-বস্তু <span class="en">(reference-body)</span></span> K বেছে নিলাম, যার সাপেক্ষে কোনও <span class="term">মাধ্যাকর্ষণ ক্ষেত্র <span class="en">(gravitational field)</span></span> নেই। সেই অঞ্চলে K তাহলে একটি <span class="term">গ্যালিলীয় ব্যবস্থা <span class="en">(Galileian reference-body)</span></span>, এবং বিশেষ আপেক্ষিকতার ফলাফলগুলো K-এর সাপেক্ষে নির্বিঘ্নে প্রযোজ্য। এখন এই একই অঞ্চলকে আমরা আরেকটি নির্দেশ-বস্তু K′-এর সাপেক্ষে দেখি, যা K-এর সাপেক্ষে সমান কৌণিক বেগে ঘুরছে। ছবিটিকে সুনির্দিষ্ট করতে কল্পনা করি — K′ একটি সমতল গোল চাকতি, যা নিজের কেন্দ্রের চারপাশে নিজের তলেই অবিরাম সমান বেগে ঘোরে।
+</p>
+
+<div class="passage">
+  <p class="en">An observer who is sitting eccentrically on the disc K1 is sensible of a force which acts outwards in a radial direction, and which would be interpreted as an effect of inertia (centrifugal force) by an observer who was at rest with respect to the original reference-body K. But the observer on the disc may regard his disc as a reference-body which is “at rest”; on the basis of the general principle of relativity he is justified in doing this. The force acting on himself, and in fact on all other bodies which are at rest relative to the disc, he regards as the effect of a gravitational field.</p>
+  <p class="bn">কেন্দ্র থেকে কিছুটা সরে চাকতির উপর বসে থাকা একজন পর্যবেক্ষক বুঝতে পারেন — তাঁর উপর বাইরের দিকে, ব্যাসার্ধ বরাবর একটি বল কাজ করছে। মূল নির্দেশ-বস্তু K-এর সাপেক্ষে যিনি স্থির, তিনি একে ব্যাখ্যা করবেন <span class="term">জড়তার <span class="en">(inertia)</span></span> ফল হিসেবে — যাকে আমরা চিনি <span class="term">কেন্দ্রাতিগ বল <span class="en">(centrifugal force)</span></span> নামে। কিন্তু চাকতির উপরকার পর্যবেক্ষক তাঁর চাকতিকে দিব্যি একটি “স্থির” নির্দেশ-বস্তু ধরে নিতে পারেন; সাধারণ আপেক্ষিকতার নীতি অনুসারে তাঁর সেই অধিকার আছে। তখন তাঁর নিজের উপর — এবং চাকতির সাপেক্ষে যাবতীয় স্থির বস্তুর উপর — যে বল কাজ করছে, তা তিনি দেখবেন একটি মাধ্যাকর্ষণ ক্ষেত্রের ফল হিসেবে।</p>
+</div>
+
+<p class="para-bangla">
+  অবশ্য এই মাধ্যাকর্ষণ ক্ষেত্রের স্থানিক বিস্তার এমন এক ধাঁচের, যা নিউটনের মাধ্যাকর্ষণ-তত্ত্বে কোনওভাবেই সম্ভব নয়।<sup><a href="#fn1" id="fnref1">১</a></sup> কিন্তু পর্যবেক্ষক যেহেতু সাধারণ আপেক্ষিকতায় বিশ্বাস করেন, এতে তিনি বিন্দুমাত্র বিচলিত নন; তিনি ঠিকই বুঝে নেন, এমন একটি সাধারণ মাধ্যাকর্ষণ-নিয়ম তৈরি করা সম্ভব যা শুধু তারাদের গতি নয়, তাঁর নিজের গায়ে অনুভূত বল-ক্ষেত্রকেও ঠিকঠাক ব্যাখ্যা করবে। এবার তিনি তাঁর চাকতিতে বসেই ঘড়ি আর <span class="term">মাপ-দণ্ড <span class="en">(measuring-rod)</span></span> নিয়ে পরীক্ষা শুরু করেন — উদ্দেশ্য, চাকতি K′-এর সাপেক্ষে স্থান ও সময়ের তথ্যের সুনির্দিষ্ট সংজ্ঞা বের করা, পর্যবেক্ষণের ভিত্তিতেই। প্রশ্ন — এই উদ্যোগে তিনি কী অভিজ্ঞতা সঞ্চয় করবেন?
+</p>
+
+<p class="para-bangla">
+  প্রথমে তিনি অভিন্ন গঠনের দুটি ঘড়ির একটি বসান চাকতির ঠিক কেন্দ্রে, আরেকটি বসান ধারে — দু’টিই চাকতির সাপেক্ষে স্থির। প্রশ্ন করি: অ-ঘূর্ণমান গ্যালিলীয় নির্দেশ-বস্তু K থেকে দেখলে এই দুটি ঘড়ি কি একই হারে চলে? K-এর সাপেক্ষে কেন্দ্রের ঘড়ির কোনও বেগ নেই, কিন্তু ঘূর্ণনের কারণে ধারের ঘড়িটি K-এর সাপেক্ষে গতিশীল। সেকশন ১২-এর ফল অনুসারে, K থেকে দেখা ধারের ঘড়িটি কেন্দ্রের ঘড়ির চেয়ে স্থায়ীভাবে ধীর গতিতে চলবে। স্পষ্টতই, কেন্দ্রে নিজের ঘড়ির পাশে বসে-থাকা পর্যবেক্ষকও একই ফল লক্ষ করবেন। অতএব আমাদের এই চাকতিতে — বা আরও ব্যাপকভাবে বললে, যে-কোনও মাধ্যাকর্ষণ ক্ষেত্রে — একটি ঘড়ি যেখানে (স্থির অবস্থায়) রাখা হয়েছে, সেই অবস্থান অনুযায়ী দ্রুত বা ধীরে চলবে। এই কারণে নির্দেশ-বস্তুর সাপেক্ষে স্থিরভাবে সাজানো ঘড়িগুলোর সাহায্যে সময়ের কোনও যুক্তিসঙ্গত সংজ্ঞা পাওয়া সম্ভব নয়। <span class="term">যৌগপদ্যের <span class="en">(simultaneity)</span></span> আগের সংজ্ঞাটি প্রয়োগ করতে গেলেও একই ধরনের অসুবিধা দেখা দেয় — তবে সে-প্রশ্নে আপাতত আর ঢুকছি না।
+</p>
+
+<div class="simple-words">
+  <p>সংক্ষেপে: চাকতির ধারে বসানো ঘড়ি কেন্দ্রের ঘড়ির চেয়ে স্থায়ীভাবে ধীরে চলে। তার মানে চাকতিতে “সময়” একটাই নয় — কোথায় ঘড়ি রাখা, তার উপর তা নির্ভর করে। যে-কোনও মাধ্যাকর্ষণ ক্ষেত্রেই এই কথা সত্য।</p>
+</div>
+
+<p class="para-bangla">
+  শুধু সময় নয়, স্থান-স্থানাঙ্কের সংজ্ঞা দেওয়াও এই পর্যায়ে দুর্লঙ্ঘ্য বাধার মুখে পড়ে। ধরা যাক, পর্যবেক্ষক তাঁর প্রমাণ মাপ-দণ্ড (চাকতির ব্যাসার্ধের তুলনায় ছোট একটি দণ্ড) ধারের কাছে <em>স্পর্শক বরাবর</em> (tangentially) বসালেন। তখন গ্যালিলীয় ব্যবস্থা K থেকে দেখলে ওই দণ্ডটির দৈর্ঘ্য একক ১-এর চেয়ে কম দেখা যাবে; কারণ সেকশন ১২ অনুসারে গতিশীল বস্তু গতির দিকে দৈর্ঘ্য-সংকোচন ভোগ করে। অন্যদিকে, একই দণ্ডটিকে যদি <em>ব্যাসার্ধ-বরাবর</em> (radially) চাকতির উপর বসানো হয়, K থেকে দেখলে তার দৈর্ঘ্যে কোনও সংকোচন হবে না — কেননা সে-সময় তার গতি দৈর্ঘ্যের লম্ব দিকে।
+</p>
+
+<div class="passage">
+  <p class="en">If, then, the observer first measures the circumference of the disc with his measuring-rod and then the diameter of the disc, on dividing the one by the other, he will not obtain as quotient the familiar number π = 3.14…, but a larger number, whereas of course, for a disc which is at rest with respect to K, this operation would yield π exactly.</p>
+  <p class="bn">এবার পর্যবেক্ষক যদি প্রথমে তাঁর মাপ-দণ্ড দিয়ে চাকতির <span class="term">পরিধি <span class="en">(circumference)</span></span> মাপেন এবং পরে চাকতির ব্যাস মাপেন, তারপর একটিকে অন্যটি দিয়ে ভাগ করেন — তখন তিনি ভাগফল হিসেবে আমাদের সুপরিচিত সংখ্যা π = ৩.১৪… পাবেন না, পাবেন তার চেয়ে বড় একটি সংখ্যা।<sup><a href="#fn2" id="fnref2">২</a></sup> অথচ K-এর সাপেক্ষে স্থির একটি চাকতির বেলায় এই একই হিসেব ঠিক π-ই দিত।</p>
+</div>
+
+<p class="para-bangla">
+  কারণটা স্পষ্ট: পরিধি বরাবর বসানো মাপ-দণ্ডগুলো স্পর্শক-দিকে গতির কারণে সংকুচিত, তাই পরিধি ঘুরে আসতে প্রয়োজনের চেয়ে বেশি বার দণ্ড বসাতে হবে; কিন্তু ব্যাস মাপার সময় দণ্ডটি ব্যাসার্ধ-বরাবর বসানো, সংকোচন নেই, তাই ব্যাসের সংখ্যাটি স্বাভাবিকই থাকছে। এর মানে — ঘূর্ণমান চাকতিতে পরিধি ও ব্যাসের অনুপাত আর π নয়। এ থেকে প্রমাণিত হয়, ঘূর্ণমান চাকতির উপর — বা সাধারণভাবে কোনও মাধ্যাকর্ষণ ক্ষেত্রের ভিতরে — <span class="term">ইউক্লিডীয় জ্যামিতির <span class="en">(Euclidean geometry)</span></span> প্রস্তাবনাগুলো হুবহু খাটে না, অন্তত যদি আমরা মাপ-দণ্ডটিকে যে-কোনও অবস্থানে ও যে-কোনও দিকনির্দেশে দৈর্ঘ্য ১ বরাদ্দ করি। ফলে “সরলরেখা”র ধারণাটিরও এখানে আর কোনও পরিষ্কার অর্থ থাকে না।
+</p>
+
+<div class="simple-words">
+  <p>সোজা কথায়: ঘূর্ণমান চাকতির উপর “পরিধি ÷ ব্যাস” আর π আসে না — আসে π-এর চেয়ে বড় কিছু। অর্থাৎ স্কুলে-শেখা সমতল-জ্যামিতি এখানে ভেঙে পড়ে। আর সমতুল্যতার নীতি বলছে, ঘূর্ণমান চাকতি = একটি মাধ্যাকর্ষণ ক্ষেত্র। তাই মাধ্যাকর্ষণ যেখানে, ইউক্লিডীয় জ্যামিতিও সেখানে অচল।</p>
+</div>
+
+<p class="para-bangla">
+  এই কারণে বিশেষ আপেক্ষিকতার সময় যে-পদ্ধতিতে স্থানাঙ্ক x, y, z চিহ্নিত করেছিলাম, ঘূর্ণমান চাকতির ক্ষেত্রে সেই পদ্ধতি প্রয়োগ করে সঠিকভাবে স্থানাঙ্ক সংজ্ঞায়িত করা সম্ভব নয়। আর যতক্ষণ ঘটনার স্থানাঙ্ক ও সময় ঠিকঠাক সংজ্ঞায়িত না হচ্ছে, ততক্ষণ যে-প্রাকৃতিক নিয়মগুলোতে এই রাশিগুলো ব্যবহৃত হয় — সেগুলোরও কোনও সুনির্দিষ্ট অর্থ আমরা দিতে পারি না।
+</p>
+
+<div class="passage">
+  <p class="en">Thus all our previous conclusions based on general relativity would appear to be called in question. In reality we must make a subtle detour in order to be able to apply the postulate of general relativity exactly. I shall prepare the reader for this in the following paragraphs.</p>
+  <p class="bn">ফলে সাধারণ আপেক্ষিকতা নিয়ে এতকাল আমরা যত সিদ্ধান্ত টেনেছি, সব যেন প্রশ্নের মুখে দাঁড়িয়ে যায়। বাস্তবে সাধারণ আপেক্ষিকতার স্বীকার্যকে নিখুঁতভাবে প্রয়োগ করতে হলে আমাদের একটি সূক্ষ্ম ঘুরপথ ধরতেই হবে। পরবর্তী অধ্যায়গুলোতে আমি পাঠককে সেই পথের জন্যই প্রস্তুত করব।</p>
+</div>
+
+<div class="takeaway">
+  <p>মাধ্যাকর্ষণ ক্ষেত্র মানেই — অনিবার্যভাবে — <em>জ্যামিতির বিকৃতি</em>। যেখানে মাধ্যাকর্ষণ আছে, সেখানে ইউক্লিডীয় জ্যামিতি আর হুবহু খাটে না; পরিধি ও ব্যাসের অনুপাত পর্যন্ত বদলে যায়। অতএব সাধারণ আপেক্ষিকতার ভাষা গড়তে হলে সমতল-জ্যামিতি ছেড়ে অ-ইউক্লিডীয় জ্যামিতির দিকে যেতেই হবে।</p>
+  <p class="en-restate">A gravitational field necessarily warps the geometry of space and time — Euclidean geometry cannot hold within it, and so general relativity must be built on a non-Euclidean foundation.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+<div class="footnotes">
+  <h3>টীকা</h3>
+  <ol>
+    <li id="fn1">এই ক্ষেত্রটি চাকতির ঠিক কেন্দ্রে শূন্য, এবং কেন্দ্র থেকে যত বাইরের দিকে যাওয়া যায়, দূরত্বের সমানুপাতে তত বাড়তে থাকে। <a href="#fnref1" aria-label="ফিরে যান">↩</a></li>
+    <li id="fn2">এই পুরো আলোচনায় গ্যালিলীয় (অ-ঘূর্ণমান) ব্যবস্থা K-কেই নির্দেশ-বস্তু হিসেবে ব্যবহার করতে হচ্ছে; কারণ আমরা ধরে নিতে পারি, বিশেষ আপেক্ষিকতার ফলাফলগুলো কেবল K-এর সাপেক্ষেই বৈধ (K′-এর সাপেক্ষে তো একটি মাধ্যাকর্ষণ ক্ষেত্র বিরাজমান)। <a href="#fnref2" aria-label="ফিরে যান">↩</a></li>
+  </ol>
+</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch22_inferences-from-general.html">← অধ্যায় ২২</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch24_non-euclidean.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ২৩ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch23_rotating-body'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল — আইনস্টাইনের আপেক্ষিকতা</title>
   <meta name="description" content="অধ্যায় ৩ — Space and Time in Classical Mechanics · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
@@ -16,65 +17,59 @@
 <div class="progress-bar" id="readingProgress"></div>
 
 <nav class="sidebar" id="sidebar">
-  <div class="book-info">
-    <div class="book-icon">⚛️</div>
-    <h2>আপেক্ষিকতা</h2>
-    <p class="book-author">Albert Einstein · 1916</p>
-  </div>
-
-  <div class="sidebar-label">সূচিপত্র</div>
-  <ul class="chapter-list">
-    <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
-
-    <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
-    <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
-    <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
-    <li><a class="active" href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়ম</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">৮</span><span>পদার্থবিদ্যায় 'সময়'</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
-
-    <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
-    <li><a class="pending" href="#"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
-
-    <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
-    <li><a class="pending" href="#"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
-
-    <li class="part-heading">পরিশিষ্ট</li>
-    <li><a class="pending" href="#"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
-    <li><a class="pending" href="#"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
-  </ul>
-
-  <div class="reading-stats">
-    <div class="stat-row"><span>অধ্যায় সম্পন্ন</span><b>৪ / ৩৭</b></div>
-    <div class="stat-row"><span>আনুমানিক সময়</span><b>৩ মিনিট</b></div>
-  </div>
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a class="active" href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
 </nav>
 
 <main class="content">
@@ -89,9 +84,9 @@
       <div class="part-label">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</div>
       <div class="chapter-number-glyph">III</div>
       <h1 class="chapter-title">ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</h1>
-      <p class="chapter-title-en">Space &amp; Time in Classical Mechanics</p>
+      <p class="chapter-title-en">Space and Time in Classical Mechanics</p>
       <div class="chapter-meta">
-        <span>আনুমানিক ৩ মিনিট</span>
+        <span>আনুমানিক ৪ মিনিট</span>
         <span>·</span>
         <span>মাঝারি</span>
         <span>·</span>
@@ -101,8 +96,7 @@
     </header>
 
     <article class="chapter-body">
-
-      <p class="para-bangla">
+<p class="para-bangla">
         আগের দুই অধ্যায়ে দূরত্ব আর স্থানাঙ্কের ভৌত অর্থ ঠিকঠাক করে নেওয়ার পর আইনস্টাইন এবার ক্লাসিক্যাল বলবিদ্যার (Mechanics) সবচেয়ে চেনা ভাষাটিকেই প্রশ্নের সামনে দাঁড় করান — “কোনও বস্তু সময়ের সঙ্গে স্থানে অবস্থান বদলায়।” বাক্যটি যত সাধারণ মনে হয়, এর ভেতরে লুকিয়ে আছে বেশ ক’টি অনুমান। এই অধ্যায়ে আইনস্টাইন সেই অনুমানগুলো একে একে খুলে দেখাচ্ছেন — যাকে তিনি নিজেই বলছেন “স্বচ্ছতার পবিত্র আত্মার বিরুদ্ধে ভয়ানক পাপ।”
       </p>
 
@@ -155,14 +149,13 @@
           <li id="fn1">আক্ষরিক অর্থে ‘path-curve’ — সেই বক্ররেখা যার বরাবর বস্তুটি চলে। <a href="#fnref1" aria-label="ফিরে যান">↩</a></li>
         </ol>
       </div>
-
     </article>
 
     <footer class="chapter-footer">
       <nav class="chapter-nav">
         <a class="nav-btn prev" href="ch02_coordinate-system.html">← অধ্যায় ২</a>
         <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
-        <span class="nav-btn next disabled">পরের অধ্যায় →</span>
+        <a class="nav-btn next" href="ch04_galileian-system.html">পরের অধ্যায় →</a>
       </nav>
       <div class="folio">— অধ্যায় ৩ —</div>
     </footer>

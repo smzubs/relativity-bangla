@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>গসীয় স্থানাঙ্ক — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ২৫ — Gaussian Co-ordinates · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a class="active" href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part II · §25</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">XXV</div>
+      <h1 class="chapter-title">গসীয় স্থানাঙ্ক</h1>
+      <p class="chapter-title-en">Gaussian Co-ordinates</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  আগের অধ্যায়ে মার্বেলের টেবিল আর তাপ-পরিবর্তনের কারণে যে অ-ইউক্লিডীয় তল তৈরি হয়েছিল, সেখানে আইনস্টাইন দেখিয়েছিলেন — সরলরেখা আর কার্তেসীয় বর্গ-জালি দিয়ে এমন একটি বক্র তলের জ্যামিতি বর্ণনা করা যায় না। প্রশ্ন তখন স্বাভাবিকভাবেই আসে — তবে এই জাতীয় তলের প্রতিটি বিন্দু চিহ্নিত করার গাণিতিক ভাষা কোথায়? এই অধ্যায়ে আইনস্টাইন সেই ভাষাটিরই হদিস দেন, যা উনিশ শতকের জার্মান গণিতবিদ <span class="term">কার্ল ফ্রিডরিখ গাউস <span class="en">(Carl Friedrich Gauss)</span></span> উদ্ভাবন করেছিলেন। এই পদ্ধতি, যা পরবর্তীতে সাধারণ আপেক্ষিকতার পুরো জ্যামিতিক কাঠামোর মেরুদণ্ড হবে, আশ্চর্যরকম সরল।
+</p>
+
+<p class="para-bangla">
+  গাউসের চিন্তাটি এই — যদি সরলরেখার জালি না বসে, তবে যে-কোনও ইচ্ছামতো বক্ররেখার একটি জালি বসিয়ে দাও। প্রতিটি রেখাকে একটা সংখ্যা দিয়ে নাম দাও। কয়েকটি u-বক্ররেখা বসাও — u = ১, u = ২, u = ৩ — আর দুই রেখার মধ্যবর্তী অসীম সংখ্যক অন্যান্য মান (যেমন u = ১·৪৭, u = ২·০৩) দিয়ে চিহ্নিত আরও রেখা কল্পনায় বসিয়ে নাও। শর্ত মাত্র দুটো: রেখাগুলো পরস্পরকে ছেদ করবে না, আর তলের প্রতিটি বিন্দু দিয়ে ঠিক একটি u-রেখাই যাবে। তলের প্রতিটি বিন্দু তখন একটিমাত্র u-মান পায়।
+</p>
+
+<div class="passage">
+  <p class="en">We imagine a system of arbitrary curves (see Fig. 4) drawn on the surface of the table. These we designate as u-curves, and we indicate each of them by means of a number. … These u-curves must not intersect each other, and through each point of the surface one and only one curve must pass. Thus a perfectly definite value of u belongs to every point on the surface of the marble slab.</p>
+  <p class="bn">টেবিলের পৃষ্ঠে কল্পনায় কতগুলো ইচ্ছামতো বক্ররেখার একটি জালি এঁকে নিই (চিত্র ৪)। এদের নাম দিই u-বক্ররেখা, এবং প্রতিটিকে একটি সংখ্যা দিয়ে চিহ্নিত করি। … এই u-বক্ররেখাগুলো পরস্পরকে ছেদ করবে না, এবং তলের প্রতিটি বিন্দু দিয়ে শুধু একটি বক্ররেখাই যাবে। ফলে মার্বেল-পৃষ্ঠের প্রতিটি বিন্দুর জন্য u-এর একটিমাত্র সুনির্দিষ্ট মান থাকে।</p>
+</div>
+
+<p class="para-bangla">
+  ঠিক একইভাবে আরেকটি বক্ররেখার জালি — v-বক্ররেখা — বসিয়ে দাও। শর্ত আগের মতোই, আর প্রতিটি রেখাকেও একটি সংখ্যা দিয়ে নাম দাও। এখন তলের প্রতিটি বিন্দু একসঙ্গে দুটো সংখ্যা পেল — একটি u, একটি v। ওই জোড়া সংখ্যাকেই বলা হবে ওই বিন্দুর <span class="term">গসীয় স্থানাঙ্ক <span class="en">(Gaussian co-ordinates)</span></span>। উদাহরণস্বরূপ, কোনও বিন্দু P-এর স্থানাঙ্ক হতে পারে u = ৩, v = ১। বিন্দুটি কোথায় আছে — সরলরেখার কার্তেসীয় গ্রিডে নয়, বরং দুটো বক্র রেখার ছেদ-বিন্দুতে — সেটি এখন নিঃসংশয়ে বলা যায়।
+</p>
+
+<div class="simple-words">
+  <p>কার্তেসীয় স্থানাঙ্ক যা পারে না, গসীয় স্থানাঙ্ক তা পারে — যে-কোনও <span class="term">বক্র তলের <span class="en">(curved surface)</span></span> উপর প্রতিটি বিন্দুকে নিখুঁতভাবে নামকরণ করা। সরলরেখার বদলে যেকোনো ইচ্ছামতো বক্ররেখার জালি — গোলকের পিঠেও চলবে, এবড়োখেবড়ো পাহাড়ের ঢালেও চলবে। শর্ত শুধু একটাই — কোনও দুই রেখা একই বিন্দুতে দুবার দেখা করবে না।</p>
+</div>
+
+<p class="para-bangla">
+  এবার আসুন দূরত্বের প্রশ্নে। তলের উপর দুটো <span class="term">পার্শ্ববর্তী বিন্দু <span class="en">(neighbouring points)</span></span> P আর P₁ ধরা যাক — এত কাছাকাছি যে তাদের মধ্যবর্তী দূরত্ব ds একটি ছোট্ট মাপ-দণ্ড দিয়েই মাপা যাবে। P-এর স্থানাঙ্ক যদি (u, v) হয়, তবে P₁-এর স্থানাঙ্ক হবে (u + du, v + dv), যেখানে du আর dv খুবই ছোট দুটো সংখ্যা। প্রশ্ন — এই ds-কে কীভাবে গসীয় স্থানাঙ্কের ভাষায় প্রকাশ করব?
+</p>
+
+<p class="para-bangla">
+  গাউসের উত্তরটিই গোটা অধ্যায়ের কেন্দ্রবিন্দু। তিনি দেখান, ds-এর বর্গকে এভাবে লেখা যায় —
+</p>
+
+<div class="equation">ds² = g₁₁ du² + 2g₁₂ du·dv + g₂₂ dv²</div>
+
+<div class="passage">
+  <p class="en">Then according to Gauss we have ds² = g₁₁ du² + 2g₁₂ du·dv + g₂₂ dv², where g₁₁, g₁₂, g₂₂ are magnitudes which depend in a perfectly definite way on u and v. The magnitudes g₁₁, g₁₂ and g₂₂ determine the behaviour of the rods relative to the u-curves and v-curves, and thus also relative to the surface of the table.</p>
+  <p class="bn">গাউসের অনুসারে — ds² = g₁₁ du² + 2g₁₂ du·dv + g₂₂ dv², যেখানে g₁₁, g₁₂, g₂₂ এমন কিছু রাশি যাদের মান u আর v-এর উপর একদম সুনির্দিষ্ট নিয়মে নির্ভর করে। এই g₁₁, g₁₂, g₂₂ রাশিগুলোই বলে দেয় u-বক্ররেখা আর v-বক্ররেখার সাপেক্ষে — অর্থাৎ পুরো তলের সাপেক্ষে — মাপ-দণ্ড কেমন আচরণ করবে।</p>
+</div>
+
+<div class="simple-words">
+  <p>g₁₁, g₁₂, g₂₂ — এই তিনটি সংখ্যাকে একসঙ্গে বলা হবে <span class="term">মেট্রিক <span class="en">(metric)</span> বা জ্যামিতিক স্কেল</span>। এদের কাজ একটাই — du আর dv যত ছোট মানই হোক, তা থেকে আসল ভৌত দূরত্ব ds-এ অনুবাদ করে দেওয়া। বক্র তলের কোনায় তলটি ফোলা না চাপা, লম্বাটে না গোল — সব তথ্য এই তিনটি সংখ্যা বহন করে, বিন্দু-থেকে-বিন্দুতে তাদের মান বদলে বদলে। তল সমতল হলে বিশেষ ক্ষেত্রে g₁₁ = ১, g₂₂ = ১, g₁₂ = ০ হয়ে যায় — তখন সূত্রটি ds² = du² + dv² রূপে নেমে আসে, যা চেনা পিথাগোরাসের সূত্র।</p>
+</div>
+
+<p class="para-bangla">
+  আইনস্টাইন স্পষ্ট করে দেন — তল যদি মাপ-দণ্ডের সাপেক্ষে <em>ইউক্লিডীয়</em> কন্টিনিউয়াম হয়, কেবল তখনই u-বক্ররেখা আর v-বক্ররেখাকে এমনভাবে বসানো সম্ভব যাতে সরলরেখার জালি হয়ে যায়, তারা পরস্পর লম্ব হয়ে দাঁড়ায়, আর সমীকরণটি হয়ে যায় ds² = du² + dv²। সেই বিশেষ অবস্থায় গসীয় স্থানাঙ্ক আর কার্তেসীয় স্থানাঙ্কের মধ্যে কোনও তফাৎ থাকে না। কিন্তু সাধারণ বক্র তলের জন্য কার্তেসীয় ব্যবস্থা ব্যর্থ — সেখানে গসীয় ব্যবস্থাই একমাত্র উপায়। সারকথায়, গসীয় স্থানাঙ্ক হল “বিন্দুর সঙ্গে দুটি সংখ্যা জুড়ে দেওয়া” — এমনভাবে যাতে কাছাকাছি বিন্দুর সংখ্যা-জোড়াও কাছাকাছি থাকে।
+</p>
+
+<p class="para-bangla">
+  এ-পর্যন্ত যা বললাম, তা দু-মাত্রিক তলের জন্য। কিন্তু গাউসের পদ্ধতি দু-মাত্রায় আটকে নেই — তিন, চার বা যত খুশি মাত্রার <span class="term">কন্টিনিউয়ামে <span class="en">(continuum)</span></span> তা সমান সাবলীলভাবে প্রযোজ্য। আইনস্টাইনের চোখে এই সম্প্রসারণটিই আসল লক্ষ্য — কারণ পরবর্তী অধ্যায়েই তিনি দেখাবেন, আমাদের জগৎ আদতে একটি চার-মাত্রিক <em>স্থান-কালের</em> কন্টিনিউয়াম, যেখানে কার্তেসীয় বর্গ-জালি আর চলে না।
+</p>
+
+<div class="passage">
+  <p class="en">If, for instance, a continuum of four dimensions be supposed available, we may represent it in the following way. With every point of the continuum, we associate arbitrarily four numbers, x₁, x₂, x₃, x₄, which are known as “co-ordinates.” Adjacent points correspond to adjacent values of the coordinates. If a distance ds is associated with the adjacent points P and P₁, this distance being measurable and well defined from a physical point of view, then the following formula holds: ds² = g₁₁ dx₁² + 2g₁₂ dx₁ dx₂ . . . . g₄₄ dx₄².</p>
+  <p class="bn">ধরা যাক একটি চার-মাত্রিক কন্টিনিউয়াম আছে। তখন এভাবে তাকে উপস্থাপন করা যায় — কন্টিনিউয়ামের প্রতিটি বিন্দুর সঙ্গে ইচ্ছামতো চারটি সংখ্যা x₁, x₂, x₃, x₄ জুড়ে দিই; এদের নাম “স্থানাঙ্ক।” পার্শ্ববর্তী বিন্দুর জন্য স্থানাঙ্কের মানও পার্শ্ববর্তী। দুটি পার্শ্ববর্তী বিন্দু P আর P₁-এর মধ্যবর্তী দূরত্ব ds যদি ভৌতদৃষ্টিতে সুনির্দিষ্ট ও পরিমাপযোগ্য হয়, তবে সূত্রটি দাঁড়ায় — ds² = g₁₁ dx₁² + 2g₁₂ dx₁ dx₂ … g₄₄ dx₄²।</p>
+</div>
+
+<p class="para-bangla">
+  এখানে g₁₁ থেকে g₄₄ পর্যন্ত মেট্রিক রাশিগুলো কন্টিনিউয়ামের ভেতরে অবস্থান-ভেদে পাল্টায়। কন্টিনিউয়ামটি যদি ইউক্লিডীয় হয়, কেবল তখনই এমন স্থানাঙ্ক বাছাই করা যাবে যাতে ds² = dx₁² + dx₂² + dx₃² + dx₄² হয় — সাধারণ ত্রি-মাত্রিক পরিমাপের চিরচেনা পিথাগোরাসী রূপ। কিন্তু আইনস্টাইন এক কঠিন সতর্কবাণীও যোগ করেন — উপরের গসীয় ds² সূত্রটি সবসময় প্রযোজ্য নয়। তা তখনই কাজ করে যখন কন্টিনিউয়ামের যথেষ্ট ছোট ছোট অঞ্চলকে ইউক্লিডীয় হিসেবে ধরা চলে। যেমন মার্বেল টেবিলে তাপের স্থানীয় পরিবর্তনের যে উদাহরণ আগের অধ্যায়ে এসেছিল — টেবিলের ছোট্ট একটা অংশে তাপমাত্রা প্রায় ধ্রুব, তাই সেখানে মাপ-দণ্ডের আচরণ ইউক্লিডীয় জ্যামিতির নিয়ম প্রায় হুবহু মেনে চলে। বড় অঞ্চল জুড়ে বর্গ আঁকতে গেলেই বিচ্যুতিগুলো ফুটে ওঠে।
+</p>
+
+<p class="para-bangla">
+  সারসংক্ষেপে — গাউস উদ্ভাবন করলেন একটি সাধারণ পদ্ধতি, যাতে যে-কোনও কন্টিনিউয়ামের পার্শ্ববর্তী বিন্দুদের মধ্যবর্তী “দূরত্ব” গণিতের ভাষায় সংজ্ঞায়িত করা যায়। কন্টিনিউয়ামের প্রতিটি বিন্দুকে দেওয়া হল ততগুলো সংখ্যা — গসীয় স্থানাঙ্ক — যত তার মাত্রা; কাছাকাছি বিন্দুর স্থানাঙ্কগুলোও কাছাকাছি থাকে। গসীয় স্থানাঙ্ক-ব্যবস্থা কার্তেসীয় স্থানাঙ্ক-ব্যবস্থার একটি যৌক্তিক সাধারণীকরণ। এটি অ-ইউক্লিডীয় কন্টিনিউয়ামেও খাটে — শর্ত শুধু এই যে, যত ছোট অঞ্চল ধরা হবে, ততই অঞ্চলটি ইউক্লিডীয় ব্যবস্থার মতো আচরণ করতে হবে।
+</p>
+
+<div class="takeaway">
+  <p>গসীয় স্থানাঙ্ক হল কার্তেসীয় স্থানাঙ্কের সাধারণীকরণ — যে-কোনও বক্র কন্টিনিউয়ামে, যে-কোনও মাত্রায় চলে। বিন্দুর সঙ্গে সংখ্যা জুড়ে দাও, পার্শ্ববর্তী বিন্দুদের মধ্যে দূরত্ব ds² = Σ gᵢⱼ dxᵢ dxⱼ — এই-ই গাউসের পদ্ধতি। মেট্রিক রাশি gᵢⱼ-গুলোর ভেতরেই লুকিয়ে থাকে কন্টিনিউয়ামের সব জ্যামিতিক রহস্য। এই ভাষাতেই আইনস্টাইন পরে চার-মাত্রিক স্থান-কালের বক্রতার কথা লিখবেন।</p>
+  <p class="en-restate">Gaussian co-ordinates generalise Cartesian co-ordinates to any curved continuum of any dimension. Assign numbers to points; the distance between neighbours is ds² = Σ gᵢⱼ dxᵢ dxⱼ. The metric coefficients gᵢⱼ encode all the geometry of the continuum — this is the language in which Einstein will write the curvature of four-dimensional space-time.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch24_non-euclidean.html">← অধ্যায় ২৪</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch26_special-as-euclidean.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ২৫ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch25_gaussian-coordinates'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

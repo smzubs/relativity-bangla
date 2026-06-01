@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ১৮ — Special and General Principle of Relativity · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a class="active" href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part II · §18</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">XVIII</div>
+      <h1 class="chapter-title">বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</h1>
+      <p class="chapter-title-en">Special and General Principle of Relativity</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  এতক্ষণ পর্যন্ত যে নীতিটি আমাদের সমস্ত আলোচনার মেরুদণ্ড হিসেবে কাজ করেছে, সেটি হলো <span class="term">বিশেষ আপেক্ষিকতার নীতি <span class="en">(special principle of relativity)</span></span> — অর্থাৎ সব সমান গতির ভৌত আপেক্ষিকতার নীতি। আইনস্টাইন এই দ্বিতীয় পর্বের শুরুতেই থামেন, এবং বলেন: ফের একবার এই নীতিটির অর্থ মন দিয়ে পরীক্ষা করে নেওয়া যাক। কারণ এই অধ্যায় থেকেই তিনি একটি বড়ো লাফ দিতে চলেছেন — “বিশেষ” থেকে “সাধারণ”-এর দিকে।
+</p>
+
+<p class="para-bangla">
+  ধারণাগতভাবে দেখলে, যেকোনো গতিকে সবসময়ই একটি আপেক্ষিক গতি হিসেবেই ভাবতে হবে — এ-কথাটি বরাবরই স্পষ্ট ছিল। আমাদের চিরচেনা সেই বাঁধ ও রেল-কামরার দৃষ্টান্তে ফিরে গেলে দেখা যাবে, ঘটে চলা গতিটিকে দুই রকমভাবে বলা যায়, এবং দু’টি বিবৃতিই সমান যুক্তিসঙ্গত: (ক) বাঁধের সাপেক্ষে রেল-কামরাটি চলছে; (খ) রেল-কামরার সাপেক্ষে বাঁধটি চলছে। (ক)-তে বাঁধ, (খ)-তে রেল-কামরা — এ-দু’টি বিবৃতিতে নির্দেশ-বস্তুর ভূমিকা পালন করছে। কেবল গতিটির অস্তিত্ব বা বর্ণনা যদি আমাদের লক্ষ্য হয়, তাহলে কোন বস্তুকে নির্দেশ-বস্তু বানালাম তা মূলত উদাসীন প্রশ্ন।
+</p>
+
+<div class="passage">
+  <p class="en">If it is simply a question of detecting or of describing the motion involved, it is in principle immaterial to what reference-body we refer the motion. As already mentioned, this is self-evident, but it must not be confused with the much more comprehensive statement called “the principle of relativity,” which we have taken as the basis of our investigations.</p>
+  <p class="bn">গতি কেবল শনাক্ত করা কিংবা বর্ণনা করাই যদি কাজ হয়, তবে কোন নির্দেশ-বস্তুর সাপেক্ষে বলছি — তা মূলত কোনও ব্যাপার নয়। আগেই বলেছি, এ-কথাটি স্বতঃসিদ্ধ; কিন্তু একে যেন আমরা সেই অনেক বেশি ব্যাপক বিবৃতিটির — যাকে “আপেক্ষিকতার নীতি” বলি, এবং যেটিকে আমরা আমাদের সমগ্র অনুসন্ধানের ভিত্তি বানিয়েছি — সঙ্গে গুলিয়ে না ফেলি।</p>
+</div>
+
+<p class="para-bangla">
+  তাহলে আপেক্ষিকতার নীতি কী বলে? কেবল এটুকু নয় যে, কোনও ঘটনার বর্ণনার জন্য আমরা বাঁধ অথবা রেল-কামরা — যে কোনোটিকেই নির্দেশ-বস্তু বানাতে পারি (এ-ই তো স্বতঃসিদ্ধ)। নীতিটি আরও কিছু বলে: <em>প্রকৃতির সাধারণ নিয়মগুলো</em> যদি আমরা অভিজ্ঞতা থেকে আদায় করে নিয়ে (ক) বাঁধকে নির্দেশ-বস্তু ধরে লিখি, এবং (খ) রেল-কামরাকে নির্দেশ-বস্তু ধরে লিখি — তবে এই নিয়মগুলোর (যেমন বলবিদ্যার নিয়ম, কিংবা শূন্যস্থানে আলোর সঞ্চারণের নিয়ম) চেহারা দুই ক্ষেত্রেই হবে হুবহু এক। অন্যভাবে বললে: প্রাকৃতিক ঘটনার ভৌত বর্ণনায় K আর K₁ — দুটি নির্দেশ-বস্তুর কোনোটিই অন্যটির তুলনায় বিশেষভাবে চিহ্নিত নয়। এই দ্বিতীয় বিবৃতি কিন্তু প্রথমটির মতো অপরিহার্যভাবে <em>a priori</em> সত্য নয় — এটি “গতি” ও “নির্দেশ-বস্তু” ধারণা থেকে যুক্তি দিয়ে বের করা যায় না; কেবল অভিজ্ঞতাই এর সত্য-মিথ্যা নির্ধারণ করতে পারে।
+</p>
+
+<p class="para-bangla">
+  তবু এতদূর পর্যন্ত আমরা <em>সব</em> নির্দেশ-বস্তু K-এর সমতুল্যতা মেনে নিইনি। আমাদের পথটি ছিল বরং এ-রকম: প্রথমে ধরে নিলাম, এমন একটি নির্দেশ-বস্তু K আছে যার গতির অবস্থা এমন যে তার সাপেক্ষে গ্যালিলীয় নিয়মটি খাটে — অর্থাৎ যে কণিকা অন্য সব কণিকা থেকে যথেষ্ট দূরে এবং নিজের মতোই ছেড়ে দেওয়া, সে সরলরেখায় সমান গতিতে চলে। এই K-কে বলা হলো <span class="term">গ্যালিলীয় নির্দেশ-বস্তু <span class="en">(Galileian reference-body)</span></span>। K ছাড়াও সব নির্দেশ-বস্তু K₁ — যারা K-এর সাপেক্ষে সমান, সরলরৈখিক ও ঘূর্ণনহীন গতিতে চলছে — তাদেরও সমান মর্যাদা দেওয়া হলো; প্রাকৃতিক নিয়ম রচনার ক্ষেত্রে এরা K-এর সঙ্গে সম্পূর্ণ সমতুল্য। এদেরও <span class="term">জড় ব্যবস্থা <span class="en">(inertial system)</span></span> বা গ্যালিলীয় নির্দেশ-বস্তু হিসেবেই ধরা হলো। আপেক্ষিকতার নীতির বৈধতা কেবল এই বিশেষ শ্রেণিটির জন্যই অনুমান করা হয়েছিল, অন্যদের (যেমন ভিন্ন ধরনের গতিসম্পন্ন বস্তুদের) জন্য নয়। এই অর্থেই আমরা বলি <span class="term">বিশেষ নীতি <span class="en">(special principle)</span></span>, বা বিশেষ আপেক্ষিকতার তত্ত্ব।
+</p>
+
+<div class="simple-words">
+  <p>সংক্ষেপে — এতদিন আপেক্ষিকতার নীতিটি শুধু সেইসব নির্দেশ-বস্তুর জন্যই প্রযোজ্য ছিল যারা পরস্পরের সাপেক্ষে সমানগতিতে সরলরেখায় চলছে। ঘূর্ণায়মান বা ত্বরণশীল কোনও বস্তুকে নির্দেশ-বস্তু বানানোর সাহস আমরা এখনো করিনি।</p>
+</div>
+
+<p class="para-bangla">
+  এর বিপরীতে দাঁড় করিয়ে আইনস্টাইন এখন <span class="term">সাধারণ আপেক্ষিকতার নীতি <span class="en">(general principle of relativity)</span></span>-কে এভাবে বুঝতে চান: সমস্ত নির্দেশ-বস্তু K, K₁ প্রভৃতি প্রাকৃতিক ঘটনার বর্ণনায় (অর্থাৎ প্রকৃতির সাধারণ নিয়ম রচনার ক্ষেত্রে) সমতুল্য — তাদের গতির অবস্থা যা-ই হোক না কেন। তবে এ-নীতির এই রূপটিকে পরবর্তীতে একটি আরও বিমূর্ত রূপ দিয়ে বদলাতে হবে — কেন, তা যথাসময়ে স্পষ্ট হবে।
+</p>
+
+<div class="passage">
+  <p class="en">All bodies of reference K, K₁, etc., are equivalent for the description of natural phenomena (formulation of the general laws of nature), whatever may be their state of motion.</p>
+  <p class="bn">সমস্ত নির্দেশ-বস্তু K, K₁ প্রভৃতি প্রাকৃতিক ঘটনার বর্ণনায় (অর্থাৎ প্রকৃতির সাধারণ নিয়ম রচনার ক্ষেত্রে) সমতুল্য — তাদের গতির অবস্থা যা-ই হোক না কেন।</p>
+</div>
+
+<p class="para-bangla">
+  বিশেষ আপেক্ষিকতার নীতিকে যেহেতু আমরা ইতিমধ্যেই গ্রহণ করেছি, সাধারণীকরণপ্রবণ যেকোনো বুদ্ধিই এবার সাধারণ আপেক্ষিকতার নীতির দিকে লাফিয়ে যেতে চাইবে — এ-লোভ সামলানো শক্ত। কিন্তু একটি সরল, এবং আপাতদৃষ্টিতে বেশ নির্ভরযোগ্য একটি যুক্তি আমাদের ঠেকিয়ে দিতে চায়; অন্তত আপাতত মনে হয়, এ-পথে সাফল্যের আশা সামান্যই। দেখা যাক যুক্তিটি কী।
+</p>
+
+<p class="para-bangla">
+  কল্পনা করুন আমরা আবার সেই পুরোনো বন্ধু রেল-কামরায় উঠেছি, যেটি সমান গতিতে ছুটছে। যতক্ষণ গতিটি সমান, যাত্রী নিজের গতি টের পান না; এ-কারণেই তিনি অনায়াসে ধরে নিতে পারেন যে কামরাটি আসলে স্থির, আর বাঁধটিই চলছে। বিশেষ আপেক্ষিকতার নীতি অনুসারে এই ব্যাখ্যা ভৌতভাবেও সম্পূর্ণ সিদ্ধ। কিন্তু এখন যদি কামরার গতিটিকে অসমান করে দেওয়া হয় — যেমন হঠাৎ জোরে ব্রেক কষলে — তখন কী হবে?
+</p>
+
+<div class="passage">
+  <p class="en">If the motion of the carriage is now changed into a non-uniform motion, as for instance by a powerful application of the brakes, then the occupant of the carriage experiences a correspondingly powerful jerk forwards. The retarded motion is manifested in the mechanical behaviour of bodies relative to the person in the railway carriage.</p>
+  <p class="bn">কামরার গতিটিকে এখন যদি অসমান করে দেওয়া হয় — যেমন প্রবলভাবে ব্রেক প্রয়োগ করলে — তবে কামরায় বসা যাত্রী সামনে দিকে সমান প্রবল একটি ধাক্কা অনুভব করেন। যে গতি বাধাপ্রাপ্ত হয়েছে, তার ছাপ পড়ে কামরার ভেতরের বস্তুগুলোর যান্ত্রিক আচরণে — এই যাত্রীর সাপেক্ষে।</p>
+</div>
+
+<p class="para-bangla">
+  এই যান্ত্রিক আচরণ আগেকার (সমান গতির) ক্ষেত্রের আচরণ থেকে আলাদা। সুতরাং মনে হয়, একই বলবিদ্যার নিয়ম কখনোই এই অসমান গতির কামরার সাপেক্ষে ঠিক সেইভাবে খাটতে পারে না, যেভাবে স্থির বা সমান গতির কামরার সাপেক্ষে খাটে। যা-ই হোক, এটুকু অন্তত স্পষ্ট: অসমান গতির কামরার সাপেক্ষে গ্যালিলীয় নিয়ম খাটে না। এ-কারণেই, সাধারণ আপেক্ষিকতার নীতির বিরোধিতা করে, আপাতত আমাদের অসমান গতির পক্ষে এক ধরনের <em>চূড়ান্ত ভৌত বাস্তবতা</em> মেনে নিতে বাধ্য হতে হচ্ছে। কিন্তু পরের অধ্যায়েই আমরা দেখব — এ-সিদ্ধান্ত টেকানো যাবে না।
+</p>
+
+<div class="simple-words">
+  <p>ব্রেক কষলে যাত্রী সামনে ঝাঁকুনি খান — এটি যেন বলছে, “এই গতিটি সত্যিই ‘চলছে’, বাঁধটি নয়।” অর্থাৎ অসমান গতি যেন বিশেষভাবে চিহ্নিত — শুধু আপেক্ষিক নয়। আইনস্টাইন আঙুল তুলে দেখাবেন: এই উপসংহারটিও একটি ফাঁদ। ব্যাখ্যাটি অন্যভাবেও দেওয়া সম্ভব — যাত্রী চাইলে বলতে পারেন, কামরা স্থিরই ছিল, কেবল মুহূর্তের জন্য একটি মাধ্যাকর্ষণ-সদৃশ ক্ষেত্র দেখা দিয়েছিল, যা তাঁকে সামনে ঠেলে দিল।</p>
+</div>
+
+<div class="takeaway">
+  <p>সাধারণ আপেক্ষিকতার নীতি দাবি করে — নির্দেশ-বস্তুর গতির অবস্থা যেমনই হোক (সমান, ত্বরিত, ঘূর্ণনশীল, কিংবা যেমন-খুশি গতি), প্রকৃতির নিয়মগুলো সবার সাপেক্ষে একই চেহারায় লেখা যাবে। কোনও নির্দেশ-বস্তু বিশেষভাবে চিহ্নিত নয়।</p>
+  <p class="en-restate">All bodies of reference K, K₁, etc., are equivalent for the description of natural phenomena, whatever may be their state of motion.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch17_minkowski-space.html">← অধ্যায় ১৭</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch19_gravitational-field.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ১৮ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch18_special-general-principle'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

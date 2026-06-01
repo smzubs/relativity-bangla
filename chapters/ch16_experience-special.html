@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ১৬ — Experience and the Special Theory of Relativity · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a class="active" href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part I · §16</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">XVI</div>
+      <h1 class="chapter-title">অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</h1>
+      <p class="chapter-title-en">Experience and the Special Theory of Relativity</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+      <p class="para-bangla">
+        এতগুলো অধ্যায় ধরে যুক্তি ও চিন্তা-পরীক্ষার সিঁড়ি বেয়ে আমরা যেখানে এসে দাঁড়িয়েছি, সেখানে স্বাভাবিকভাবেই একটি প্রশ্ন উঠে আসে — <em>অভিজ্ঞতা</em> কি এই তত্ত্বকে সমর্থন করে? আইনস্টাইন স্বীকার করে নেন, প্রশ্নটির সরল উত্তর সহজ নয়; ফিজোর মৌল-পরীক্ষা প্রসঙ্গে যে কারণটি আগেই বলা হয়েছে, সেই একই কারণে এখানেও জটিলতা আছে। <span class="term">বিশেষ আপেক্ষিকতা <span class="en">(special theory of relativity)</span></span> তো শূন্য থেকে গজানো কোনও তত্ত্ব নয় — তা স্ফটিকের মতো জমাট বেঁধেছে <span class="term">ম্যাক্সওয়েল-লরেন্‌ৎস তড়িচ্চুম্বকীয়তা <span class="en">(Maxwell-Lorentz electrodynamics)</span></span> থেকে। ফলে যা-কিছু তথ্য তড়িচ্চুম্বকীয় তত্ত্বকে সমর্থন করে, একই তথ্য আপেক্ষিকতাকেও সমর্থন করে।
+      </p>
+
+      <div class="passage">
+        <p class="en">The special theory of relativity has crystallised out from the Maxwell-Lorentz theory of electromagnetic phenomena. Thus all facts of experience which support the electromagnetic theory also support the theory of relativity.</p>
+        <p class="bn">বিশেষ আপেক্ষিকতা ম্যাক্সওয়েল-লরেন্‌ৎস তড়িচ্চুম্বকীয় তত্ত্ব থেকেই স্ফটিকীভূত হয়েছে। অর্থাৎ যে-সব অভিজ্ঞতা ওই তড়িচ্চুম্বকীয় তত্ত্বের সমর্থক, তারা একই সঙ্গে আপেক্ষিকতারও সমর্থক।</p>
+      </div>
+
+      <p class="para-bangla">
+        তবু আইনস্টাইন একটি বিশেষ শ্রেণির ঘটনা আলাদা করে দেখান — দূরবর্তী স্থির তারা থেকে আসা আলোর উপর পৃথিবীর গতির প্রভাব। আপেক্ষিকতা এ-প্রভাবগুলো যেভাবে অনায়াসে আগাম বলে দেয়, তেমনটি অন্য কোনও কাঠামোয় বলা কঠিন। দু’টি প্রভাবের কথা আলাদা করে বলা দরকার। প্রথম — সূর্যকে কেন্দ্র করে পৃথিবীর বার্ষিক প্রদক্ষিণের ফলে স্থির তারার আপাত-অবস্থানে যে ঋতু-ভিত্তিক সরে যাওয়া দেখা যায়, যাকে বলা হয় <span class="term">অপসারণ <span class="en">(aberration)</span></span>। দ্বিতীয় — তারা ও পৃথিবীর মধ্যকার আপেক্ষিক গতির অরীয় অংশটুকু তারার আলোর বর্ণের উপর প্রভাব ফেলে; ভূমির কোনও উৎসের একই বর্ণালী-রেখার তুলনায় তারার আলোর বর্ণালী-রেখা সামান্য সরে যায়। এই প্রভাবটিকেই বলা হয় <span class="term">ডপলার প্রতিক্রিয়া <span class="en">(Doppler effect)</span></span>।
+      </p>
+
+      <div class="simple-words">
+        <p>সহজ-কথায় — পৃথিবী যখন কোনও তারার দিকে এগোয়, তার আলোর রং একটু নীলের দিকে সরে যায়; দূরে সরে গেলে একটু লালের দিকে। আর সারা বছর ধরে পৃথিবীর কক্ষপথ-গতির কারণে তারার অবস্থান আকাশে একটুখানি ছোট্ট বৃত্ত বা উপবৃত্তে দুলতে দেখা যায় — এটাই অপসারণ। দু’টিই বহুদিনের পরিচিত পর্যবেক্ষণ, এবং আপেক্ষিকতা দু’টিকেই অতি সরল হিসেবে বলে দেয়।</p>
+      </div>
+
+      <p class="para-bangla">
+        ম্যাক্সওয়েল-লরেন্‌ৎস তত্ত্বের পক্ষে — এবং একই সঙ্গে আপেক্ষিকতার পক্ষে — পরীক্ষামূলক যুক্তিগুলোর তালিকা এত দীর্ঘ যে এখানে সব তুলে ধরা সম্ভব নয়। বাস্তবে এ-সব তথ্য তাত্ত্বিক সম্ভাবনাগুলোকে এতটাই সংকুচিত করে এনেছে যে, অভিজ্ঞতার কষ্টিপাথরে যাচাই করে দেখলে ম্যাক্সওয়েল-লরেন্‌ৎসের তত্ত্ব ছাড়া আর কোনও তত্ত্বই দাঁড়াতে পারেনি। তবু দু’টি পৃথক শ্রেণির পরীক্ষা ছিল, যেগুলোকে ম্যাক্সওয়েল-লরেন্‌ৎস তত্ত্ব একা ব্যাখ্যা করতে পারত না — সেখানে একটি বাড়তি অনুমান টেনে আনতে হতো, যে-অনুমানটি নিজেই — অর্থাৎ আপেক্ষিকতাকে বাদ দিয়ে দেখলে — বাহির থেকে চাপিয়ে দেওয়া বলে মনে হতো।
+      </p>
+
+      <p class="para-bangla">
+        প্রথম শ্রেণি — তেজস্ক্রিয় পদার্থ থেকে নির্গত ক্যাথোড-রশ্মি ও বিটা-রশ্মি, যা আসলে অত্যন্ত ছোট জড়তা ও বিপুল বেগের ঋণাত্মক-আধানযুক্ত কণা — অর্থাৎ ইলেকট্রনের ধারা। বৈদ্যুতিক ও চৌম্বক ক্ষেত্রের প্রভাবে এদের বিচ্যুতি পরিমাপ করে কণাগুলোর গতি-নিয়ম খুব সূক্ষ্মভাবে পড়া যায়। কিন্তু তাত্ত্বিকভাবে তড়িচ্চুম্বকীয়তা একা এই ইলেকট্রনের প্রকৃতির কোনও হিসাব দিতে পারে না — একই চিহ্নের আধান তো পরস্পরকে বিকর্ষণ করার কথা, তাহলে ঋণাত্মক আধানের সমষ্টি দিয়ে গড়া ইলেকট্রন তো নিজেই ছিটকে ছড়িয়ে যাওয়ার কথা; অন্য কোনও বল না থাকলে ইলেকট্রনটি টিকেই থাকতে পারে না। লরেন্‌ৎস এ-সমস্যা থেকে বেরোনোর জন্য একটি বিশেষ অনুমান করেন — গতির অভিমুখে ইলেকট্রনের আকার সঙ্কুচিত হয়, এবং সঙ্কোচনের পরিমাণ একটি নির্দিষ্ট সূত্র মেনে চলে। শুধুমাত্র এই বাড়তি অনুমান সংযোজন করেই তিনি ইলেকট্রনের সেই গতি-নিয়ম পান, যা পরবর্তী পরীক্ষাগুলোয় অতি-নির্ভুলভাবে যাচাই হয়ে গেছে।
+      </p>
+
+      <p class="para-bangla">
+        আপেক্ষিকতা ঠিক একই গতি-নিয়মে পৌঁছায় — কিন্তু ইলেকট্রনের গঠন ও আচরণ সম্পর্কে কোনও বিশেষ অনুমান না করেই। সেকশন ১৩-তে ফিজোর পরীক্ষার বেলায়ও আমরা ঠিক এই ধরনের জিনিস দেখেছিলাম: তরলটির ভৌত প্রকৃতি সম্পর্কে কোনও আলাদা অনুমান টেনে না এনেই আপেক্ষিকতা ফিজোর ফলাফল আগাম বলে দেয়। অর্থাৎ যেখানে পুরোনো কাঠামোয় একটি বাড়তি, বাহির-থেকে-আনা অনুমান লাগে, সেখানে আপেক্ষিকতার দু’টি মৌল-নীতি থেকেই ফলাফল আপনাআপনি বেরিয়ে আসে।
+      </p>
+
+      <p class="para-bangla">
+        দ্বিতীয় শ্রেণির ঘটনার প্রশ্ন আরও মৌলিক — পৃথিবী যে স্থানে এগোচ্ছে, এই গতিকে কি ভূমিতে বসানো কোনও পরীক্ষায় ধরা যায়? সেকশন ৫-এ ইতিমধ্যেই বলা হয়েছে, এ-জাতীয় সব চেষ্টার ফল ‘নেগেটিভ’ — অর্থাৎ এই গতি ধরা পড়েনি। আপেক্ষিকতার আগমনের আগে এই শূন্য-ফল মেনে নেওয়া কঠিন ছিল। সময় ও স্থান সম্পর্কে উত্তরাধিকার-সূত্রে পাওয়া পুরোনো ধারণা অনুযায়ী, এক নির্দেশ-বস্তু থেকে অন্য নির্দেশ-বস্তুতে যেতে গ্যালিলীয় রূপান্তরই সঠিক — এ নিয়ে সন্দেহের অবকাশ ছিল না। অথচ ধরা যাক, ম্যাক্সওয়েল-লরেন্‌ৎস সমীকরণ কোনও নির্দেশ-বস্তু K-এর সাপেক্ষে সত্য; এবার K-এর সাপেক্ষে সমান-বেগে চলমান আরেকটি নির্দেশ-বস্তু K′-এর স্থানাঙ্কগুলো যদি গ্যালিলীয় রূপান্তর দিয়ে K-এর সঙ্গে যুক্ত করি, তাহলে দেখা যায় ওই সমীকরণগুলো K′-এর সাপেক্ষে আর সত্য থাকে না। অর্থাৎ সব গ্যালিলীয় স্থানাঙ্ক-ব্যবস্থার মধ্যে কেবল একটিকেই — K-কেই — ভৌতিকভাবে বিশেষ মর্যাদা দিতে হচ্ছে।
+      </p>
+
+      <p class="para-bangla">
+        এই অস্বস্তিকর সিদ্ধান্তটিকেই পদার্থবিদরা তখন একটি ছবি দিয়ে বুঝিয়ে নিতেন — K ব্যবস্থাটি যেন এক কাল্পনিক <span class="term">ইথার <span class="en">(ether)</span></span> -এর সাপেক্ষে স্থির; বাকি সব K′ ইথারের সাপেক্ষে চলমান। এই ‘ইথার-প্রবাহ’ই K′-এর সাপেক্ষে জটিলতর নিয়মগুলো বহন করে নিয়ে আসছে — এমনটাই ভাবা হতো। কঠোরভাবে বললে, পৃথিবীর সাপেক্ষেও এমন একটি ইথার-প্রবাহ থাকার কথা; এবং বহুদিন ধরে পদার্থবিদদের অনেক চেষ্টাই উৎসর্গীকৃত ছিল পৃথিবী-পৃষ্ঠে এই ইথার-প্রবাহের অস্তিত্ব ধরার পেছনে।
+      </p>
+
+      <div class="passage">
+        <p class="en">In one of the most notable of these attempts Michelson devised a method which appears as though it must be decisive. … A ray of light requires a perfectly definite time T to pass from one mirror to the other and back again, if the whole system be at rest with respect to the æther. It is found by calculation, however, that a slightly different time T1 is required for this process, if the body, together with the mirrors, be moving relatively to the æther.</p>
+        <p class="bn">এ-সব চেষ্টার মধ্যে সবচেয়ে স্মরণীয় একটি ছিল মাইকেলসনের কল্পিত কৌশল, যা দেখলে মনে হয় চূড়ান্ত মীমাংসা এনে দিতেই বাধ্য। একটি দৃঢ় বস্তুতে দু’টি দর্পণ এমনভাবে বসানো হোক যাতে তাদের প্রতিফলক-পৃষ্ঠ পরস্পরের মুখোমুখি থাকে। গোটা ব্যবস্থা যদি ইথারের সাপেক্ষে স্থির থাকে, তবে এক দর্পণ থেকে অন্য দর্পণে গিয়ে আবার ফিরে আসতে আলোর সম্পূর্ণ-নির্দিষ্ট একটি সময় T লাগবে। হিসাব করে অবশ্য দেখা যায় — ওই বস্তু-সহ দর্পণগুলো যদি ইথারের সাপেক্ষে গতিশীল থাকে, তবে এই প্রক্রিয়ার জন্য সামান্য আলাদা একটি সময় T₁ লাগবে।</p>
+      </div>
+
+      <p class="para-bangla">
+        শুধু তা-ই নয় — হিসাবেই দেখা যায়, ইথারের সাপেক্ষে কোনও নির্দিষ্ট বেগ v ধরে নিলে এই T₁-এর মান আবার ভিন্ন হয় যদি বস্তুটি দর্পণদ্বয়ের তলের লম্বে চলে, আর ভিন্ন হয় যদি সমান্তরালে চলে। দু’টি সময়ের পার্থক্য অত্যন্ত ক্ষীণ হলেও <span class="term">মাইকেলসন-মর্লি পরীক্ষা <span class="en">(Michelson-Morley experiment)</span></span> এক <em>ইন্টারফেরেন্স</em>-নির্ভর কৌশল ব্যবহার করে — যেখানে এই সূক্ষ্ম পার্থক্যটিও স্পষ্টভাবে ধরা পড়ার কথা ছিল। অথচ পরীক্ষাটি দিল ‘নেগেটিভ’ ফল — পদার্থবিদদের কাছে যা ছিল চরম বিভ্রান্তিকর। লরেন্‌ৎস ও ফিৎজেরাল্ড এই বিপদ থেকে তত্ত্বটিকে উদ্ধার করেন একটি অনুমান এনে: ইথারের সাপেক্ষে গতি বস্তুটিকে ঠিক ততটুকু সঙ্কুচিত করে, যতটুকু সঙ্কোচন উপরোক্ত সময়-পার্থক্যকে ঠিকঠাক ভেস্তে দিতে পারে।
+      </p>
+
+      <div class="simple-words">
+        <p>সহজ-কথায় — মাইকেলসন ভেবেছিলেন, পৃথিবী যেহেতু ইথারের ভেতর দিয়ে ছুটছে, তাঁর যন্ত্রের আলোর দু’টি লম্ব পথে ভ্রমণ-সময় একটু হলেও আলাদা হবেই, আর ইন্টারফেরেন্স-ফ্রিঞ্জ সেটি ধরিয়ে দেবে। ফলাফল এল — কিচ্ছু আলাদা নয়। ত্রাতা হিসেবে লরেন্‌ৎস বললেন: পৃথিবীটাই গতি-অভিমুখে এমনভাবে সঙ্কুচিত হয়ে যাচ্ছে যে দু’টি সময় ঠিক সমান হয়ে দাঁড়াচ্ছে। বাঁচানোর জন্য বাঁচানো এক অনুমান — কোথাও থেকে আসেনি।</p>
+      </div>
+
+      <p class="para-bangla">
+        সেকশন ১১-এর আলোচনার সঙ্গে মিলিয়ে দেখলে বোঝা যায়, আপেক্ষিকতার দিক থেকেও এই সমাধানটিই ছিল সঠিক সমাধান। কিন্তু আপেক্ষিকতার ভিত্তিতে ব্যাখ্যার ধরনটি অতুলনীয়ভাবে বেশি সন্তোষজনক। এই তত্ত্ব অনুসারে কোনও ‘বিশেষভাবে প্রিয়’ বা একক স্থানাঙ্ক-ব্যবস্থা বলে কিছু নেই, যাকে কেন্দ্র করে ইথারের ধারণাটি আনতে হয়; ফলে ইথার-প্রবাহ বলেও কিছু নেই, এবং তা দেখানোর জন্য কোনও পরীক্ষাও সম্ভব নয়। চলমান বস্তুর সঙ্কোচন এখানে দু’টি মৌল-নীতি থেকেই অনায়াসে বেরিয়ে আসে — কোনও বিশেষ অনুমান ছাড়াই; আর এই সঙ্কোচনের আসল কারণ ‘গতি নিজেই’ নয় — গতির ভেতরের কোনও স্বাধীন অর্থ আমরা দিতে পারি না — বরং কারণটি হলো <em>কোন নির্দেশ-বস্তুর সাপেক্ষে</em> গতি। অর্থাৎ পৃথিবীর সঙ্গে আঁটা স্থানাঙ্ক-ব্যবস্থার সাপেক্ষে মাইকেলসন-মর্লির দর্পণ-ব্যবস্থা মোটেই খাটো হয় না; কিন্তু সূর্যের সাপেক্ষে স্থির একটি স্থানাঙ্ক-ব্যবস্থার সাপেক্ষে সেটি খাটো হয়।
+      </p>
+
+      <div class="passage">
+        <p class="en">According to this theory there is no such thing as a “specially favoured” (unique) co-ordinate system to occasion the introduction of the æther-idea, and hence there can be no æther-drift, nor any experiment with which to demonstrate it.</p>
+        <p class="bn">এই তত্ত্ব অনুসারে কোনও “বিশেষভাবে প্রিয়” (একক) স্থানাঙ্ক-ব্যবস্থা বলে কিছু নেই যার সূত্রে ইথারের ধারণা টেনে আনতে হবে; অতএব কোনও ইথার-প্রবাহও নেই, এবং তা দেখানোর জন্য কোনও পরীক্ষাও নেই।</p>
+      </div>
+
+      <div class="takeaway">
+        <p>বিশেষ আপেক্ষিকতা অভিজ্ঞতার প্রতিটি প্রাসঙ্গিক পরীক্ষায় উত্তীর্ণ — অপসারণ, ডপলার প্রতিক্রিয়া, ইলেকট্রনের গতি-নিয়ম, মাইকেলসন-মর্লির শূন্য-ফল, সব ম্যাক্সওয়েল-লরেন্‌ৎস তথ্যভাণ্ডার — সব। ফলে এর পরবর্তী যে-কোনও বৃহত্তর তত্ত্বকে অবশ্যই এমন হতে হবে যেন বিশেষ আপেক্ষিকতা তার ভেতরে একটি <em>সীমান্ত-ক্ষেত্র</em> হিসেবে গাঁথা থাকে।</p>
+        <p class="en-restate">Any future, more general theory must contain the special theory of relativity as a limiting case.</p>
+      </div>
+
+      <div class="chapter-end-mark">⁂</div>
+
+      <div class="footnotes">
+        <h3>টীকা</h3>
+        <ol>
+          <li id="fn1">সাধারণ আপেক্ষিকতা থেকে এ-সম্ভাবনা জোরালো হয়ে ওঠে যে ইলেকট্রনের বৈদ্যুতিক ভরগুলোকে আসলে মাধ্যাকর্ষণ-বল একত্রে ধরে রেখেছে। <a href="#fnref1" aria-label="ফিরে যান">↩</a></li>
+        </ol>
+      </div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch15_general-results.html">← অধ্যায় ১৫</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch17_minkowski-space.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ১৬ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch16_experience-special'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

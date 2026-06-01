@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ৩২ — The Structure of Space According to the General Theory of Relativity · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a class="active" href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part III · §32</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</div>
+      <div class="chapter-number-glyph">XXXII</div>
+      <h1 class="chapter-title">আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</h1>
+      <p class="chapter-title-en">The Structure of Space According to the General Theory of Relativity</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+      <p class="para-bangla">
+        বইয়ের একেবারে শেষ অধ্যায়ে এসে আইনস্টাইন একটি বড় প্রশ্নের সামনে দাঁড়ান — সাধারণ আপেক্ষিকতার আলোকে গোটা মহাবিশ্বের জ্যামিতিক গঠন আসলে কেমন? পথটা কিন্তু আর সরল ইউক্লিডীয় (Euclidean) পথ নয়। আগের অধ্যায়গুলোতে যেভাবে দেখানো হয়েছে, <span class="term">মাধ্যাকর্ষণ ক্ষেত্র <span class="en">(gravitational field)</span></span> মাপ-দণ্ড আর ঘড়ির আচরণ বদলে দেয়; তাই <span class="term">পদার্থ <span class="en">(matter)</span></span> যেখানে আছে, সেখানকার স্থানের জ্যামিতিও বদলে যায়। প্রশ্নটি তাই এক জায়গায় এসে দাঁড়াচ্ছে — মহাবিশ্বের পদার্থ-বণ্টন কেমন, তা জানলেই কেবল স্থানের সামগ্রিক গঠন নিয়ে কিছু বলা যাবে।
+      </p>
+
+      <div class="passage">
+        <p class="en">According to the general theory of relativity, the geometrical properties of space are not independent, but they are determined by matter. Thus we can draw conclusions about the geometrical structure of the universe only if we base our considerations on the state of the matter as being something that is known.</p>
+        <p class="bn">সাধারণ আপেক্ষিকতা অনুসারে, স্থানের জ্যামিতিক ধর্মগুলো স্বাধীন নয় — সেগুলো পদার্থ দ্বারা নির্ধারিত হয়। অর্থাৎ মহাবিশ্বের জ্যামিতিক গঠন সম্পর্কে কোনও সিদ্ধান্তে আসতে হলে আমাদের ধরে নিতেই হবে যে পদার্থের অবস্থা সম্পর্কে আমরা ইতিমধ্যেই কিছু জানি।</p>
+      </div>
+
+      <p class="para-bangla">
+        আইনস্টাইন এবার একটি বাস্তব পর্যবেক্ষণের কথা টানেন — অভিজ্ঞতা থেকে আমরা জানি, ঠিকভাবে বাছা একটি স্থানাঙ্ক-ব্যবস্থায় তারা-নক্ষত্রের গতিবেগ আলোর বেগের তুলনায় খুবই ছোট। তাই খুব মোটা দাগে হিসেব করার জন্য মহাবিশ্বের পদার্থকে আমরা স্থির ধরেই নিতে পারি; এই সরলীকরণে গোটা মহাবিশ্বের সামগ্রিক চরিত্র সম্পর্কে একটি প্রাথমিক সিদ্ধান্তে পৌঁছানো সম্ভব।
+      </p>
+
+      <div class="simple-words">
+        <p>সহজ কথায় — পদার্থ যেখানে আছে, সেখানে স্থান বেঁকে যায়। তাই মহাবিশ্বের আকার কেমন হবে, সেটা আগে থেকে বসিয়ে দেওয়া যায় না; পদার্থ কতটুকু আছে আর কীভাবে ছড়ানো, তার উপরই গোটা জ্যামিতিটা নির্ভর করছে।</p>
+      </div>
+
+      <p class="para-bangla">
+        আগের আলোচনায় আমরা ইতিমধ্যে দেখেছি — মাপ-দণ্ড আর ঘড়ির আচরণ মাধ্যাকর্ষণ ক্ষেত্রের উপর, অর্থাৎ পদার্থ-বণ্টনের উপর নির্ভরশীল। এই কথাটাই যথেষ্ট, যাতে আমাদের মহাবিশ্বে ইউক্লিডীয় জ্যামিতির <em>হুবহু</em> প্রযোজ্য হওয়ার সম্ভাবনাকে বাতিল করা যায়। তবু মনে হতে পারে, আমাদের মহাবিশ্ব হয়তো ইউক্লিডীয় থেকে কেবল সামান্যই আলাদা। হিসেব-নিকেশও সেটাই সমর্থন করে — দেখা যাচ্ছে, সূর্যের মতো বিশাল ভরও আশেপাশের স্থানের <span class="term">মেট্রিক <span class="en">(metric)</span></span>-কে অত্যন্ত সামান্যই প্রভাবিত করে।
+      </p>
+
+      <p class="para-bangla">
+        তাহলে কল্পনা করা যেতে পারে — জ্যামিতির দিক থেকে আমাদের মহাবিশ্ব এমন একটি পৃষ্ঠের মতো আচরণ করে, যা স্থানে-স্থানে অনিয়মিতভাবে বাঁকানো, কিন্তু কোথাওই সমতল থেকে চোখে পড়ার মতো সরে যায়নি — অনেকটা হ্রদের ঢেউ-খেলানো পৃষ্ঠের মতো। এমন একটি মহাবিশ্বকেই আমরা যথার্থ অর্থে <span class="term">প্রায়-ইউক্লিডীয় মহাবিশ্ব <span class="en">(quasi-Euclidean universe)</span></span> বলতে পারি; স্থানের দিক থেকে এই মহাবিশ্ব অসীম। কিন্তু হিসেবের ফলাফল বলে — এমন প্রায়-ইউক্লিডীয় মহাবিশ্বে পদার্থের <span class="term">গড় ঘনত্ব <span class="en">(average density)</span></span> অনিবার্যভাবে শূন্য হতে বাধ্য। তার মানে এমন মহাবিশ্বে সর্বত্র পদার্থ থাকতেই পারে না; ফলে যে অসন্তোষজনক ছবিটি ৩০ নম্বর অধ্যায়ে আঁকা হয়েছিল, সেটাই আবার সামনে চলে আসে।
+      </p>
+
+      <p class="para-bangla">
+        কিন্তু বাস্তবে আমরা জানি, মহাবিশ্বে পদার্থের গড় ঘনত্ব শূন্য নয় — যত ছোটই হোক, তা শূন্যের চেয়ে বড়। তাহলে অনিবার্য সিদ্ধান্ত — মহাবিশ্ব প্রায়-ইউক্লিডীয় হতে পারে না। উল্টোদিকে, হিসেব বলছে — পদার্থ যদি সর্বত্র একইভাবে ছড়ানো থাকে, তবে মহাবিশ্বকে অনিবার্যভাবে গোলকীয় (অথবা উপগোলকীয়/উপবৃত্তীয়) হতে হবে। আসলে পদার্থের বিস্তারিত বণ্টন ঠিক একইরকম নয়, তাই বাস্তব মহাবিশ্ব জায়গায় জায়গায় গোলক থেকে সরে যাবে — অর্থাৎ মহাবিশ্ব হবে <span class="term">প্রায়-গোলকীয় <span class="en">(quasi-spherical)</span></span>। কিন্তু তা অনিবার্যভাবে সসীম — আজ পর্যন্ত আমরা যে অর্থে মহাবিশ্বকে অসীম ভেবেছিলাম, সেই অর্থে নয়।
+      </p>
+
+      <div class="passage">
+        <p class="en">If we are to have in the universe an average density of matter which differs from zero, however small may be that difference, then the universe cannot be quasi-Euclidean. On the contrary, the results of calculation indicate that if matter be distributed uniformly, the universe would necessarily be spherical (or elliptical). … the real universe will deviate in individual parts from the spherical, i.e. the universe will be quasi-spherical. But it will be necessarily finite.</p>
+        <p class="bn">যদি মহাবিশ্বে পদার্থের একটি গড় ঘনত্ব থাকে যা শূন্য থেকে আলাদা — সে ব্যবধান যত ছোটই হোক — তবে মহাবিশ্ব প্রায়-ইউক্লিডীয় হতে পারে না। বরং হিসেবের ফলাফল ইঙ্গিত দিচ্ছে যে পদার্থ যদি সর্বত্র সমভাবে ছড়ানো থাকে, তবে মহাবিশ্বকে অনিবার্যভাবে গোলকীয় (বা উপবৃত্তীয়) হতে হবে। … বাস্তব মহাবিশ্ব জায়গায় জায়গায় গোলক থেকে সরে যাবে — অর্থাৎ মহাবিশ্ব হবে প্রায়-গোলকীয়। কিন্তু তা অনিবার্যভাবে সসীম।</p>
+      </div>
+
+      <p class="para-bangla">
+        তত্ত্বের সবচেয়ে চমৎকার উপহারটি এখানেই — সাধারণ আপেক্ষিকতা আমাদের হাতে তুলে দেয় একটি সরল সম্পর্ক, যা মহাবিশ্বের স্থান-বিস্তারের সঙ্গে তার ভেতরে থাকা পদার্থের গড় ঘনত্বকে যুক্ত করে দেয়।<sup><a href="#fn1" id="fnref1">১</a></sup> অর্থাৎ মহাবিশ্ব কতটা বড়, সেই প্রশ্নের উত্তর আর কোনও দূরবীক্ষণের একার দায় নয় — পদার্থের ঘনত্ব মাপতে পারলে নীতিগতভাবে তত্ত্ব নিজেই বলে দেবে মহাবিশ্বের ব্যাসার্ধ R কত। এই হলো একটি <span class="term">বন্ধ মহাবিশ্ব <span class="en">(closed universe)</span></span>-এর প্রথম গাণিতিক চেহারা।
+      </p>
+
+      <div class="simple-words">
+        <p>আরও সহজ করে — মহাবিশ্বকে যদি গোটা একটি বিরাট গোলকের পৃষ্ঠের মতো ভাবি, তবে সেই গোলকের আকার সীমিত, কিন্তু কোথাও কোনও ‘সীমানা’ নেই। ভেতরে কতটুকু পদার্থ আছে, তার উপরই গোলকটির পরিধি নির্ভর করছে। বেশি পদার্থ — ছোট মহাবিশ্ব; কম পদার্থ — বড় মহাবিশ্ব।</p>
+      </div>
+
+      <div class="passage">
+        <p class="en">In fact, the theory supplies us with a simple connection between the space-expanse of the universe and the average density of matter in it.</p>
+        <p class="bn">বস্তুত, এই তত্ত্ব আমাদের হাতে তুলে দেয় মহাবিশ্বের স্থান-বিস্তার আর তার ভেতরে থাকা পদার্থের গড় ঘনত্বের মধ্যকার একটি সরল সম্পর্ক।</p>
+      </div>
+
+      <p class="para-bangla">
+        তবু এই বইয়ের শেষ কথাটি কোনও জয়ধ্বনি নয় — আইনস্টাইনের কণ্ঠস্বরে এখানেও সেই স্বচ্ছ বিনয়, যা গোটা গ্রন্থ জুড়ে শোনা গেছে। তত্ত্ব আমাদের একটি কাঠামো দিয়েছে, পদার্থ ও স্থানের মধ্যকার এক গভীর বন্ধনকে সমীকরণের ভাষায় বাঁধতে শিখিয়েছে; কিন্তু পদার্থ বাস্তবে ঠিক কীভাবে ছড়ানো, মহাবিশ্বের গড় ঘনত্ব কত — এসব প্রশ্নের উত্তর তত্ত্ব নিজে দিতে পারে না, পর্যবেক্ষণকেই বলতে হবে। তাই বইয়ের শেষে আইনস্টাইন একটি দরজা বন্ধ করছেন না, খুলে রাখছেন — পরবর্তী প্রজন্মের পর্যবেক্ষক ও গণিতবিদদের জন্য।
+      </p>
+
+      <div class="takeaway">
+        <p>সাধারণ আপেক্ষিকতার চূড়ান্ত উপহার — স্থান আর পদার্থ আলাদা দুটি জিনিস নয়। যেখানে পদার্থ আছে, সেখানকার জ্যামিতিও পদার্থই ঠিক করে দেয়। গড় ঘনত্ব শূন্য না হলে মহাবিশ্ব <em>সসীম, প্রায়-গোলকীয়, এবং সীমানাহীন</em>।</p>
+        <p class="en-restate">According to general relativity, geometry is determined by matter; with non-zero average density the universe is finite, quasi-spherical, and without boundary.</p>
+      </div>
+
+      <div class="chapter-end-mark">⁂</div>
+
+      <div class="footnotes">
+        <h3>টীকা</h3>
+        <ol>
+          <li id="fn1">আইনস্টাইনের মূল পাদটীকা — মহাবিশ্বের ব্যাসার্ধ R-এর জন্য তত্ত্ব একটি সমীকরণ দেয়। C.G.S. একক ব্যবহার করলে সেই সমীকরণে 2/k = 1.08 × 10<sup>27</sup>; এখানে p হলো পদার্থের গড় ঘনত্ব এবং k হলো নিউটনের মাধ্যাকর্ষণ ধ্রুবকের সঙ্গে যুক্ত একটি ধ্রুবক। <a href="#fnref1" aria-label="ফিরে যান">↩</a></li>
+        </ol>
+      </div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch31_finite-unbounded.html">← অধ্যায় ৩১</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="app1_lorentz-derivation.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ৩২ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch32_structure-of-space'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

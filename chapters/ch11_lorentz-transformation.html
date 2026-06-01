@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>লরেন্‌ৎস রূপান্তর — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ১১ — The Lorentz Transformation · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a class="active" href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part I · §11</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">XI</div>
+      <h1 class="chapter-title">লরেন্‌ৎস রূপান্তর</h1>
+      <p class="chapter-title-en">The Lorentz Transformation</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  আগের তিনটি অধ্যায়ে আইনস্টাইন আমাদের ধীরে ধীরে এমন এক জায়গায় এনে দাঁড় করিয়েছেন, যেখানে আলোর সঞ্চারণ-নিয়ম আর <span class="term">আপেক্ষিকতার নীতি <span class="en">(principle of relativity)</span></span> দু’টিকে একসঙ্গে ধরে রাখা প্রায় অসম্ভব মনে হচ্ছিল। অসম্ভাব্যতার সেই ছবিটি কিন্তু এতক্ষণ বানিয়ে এসেছিলাম দু’টি নীরব ধার-করা ধারণার উপর ভর দিয়ে — যা ক্লাসিক্যাল বলবিদ্যার গা থেকে আমরা প্রায় না-জেনে তুলে এনেছিলাম। এই অধ্যায়ে আইনস্টাইন প্রথমেই ওই দু’টি ধারণাকে আলাদা করে চোখের সামনে এনে রাখেন।
+</p>
+
+<div class="passage">
+  <p class="en">The results of the last three sections show that the apparent incompatibility of the law of propagation of light with the principle of relativity has been derived by means of a consideration which borrowed two unjustifiable hypotheses from classical mechanics; these are as follows: (1) The time-interval (time) between two events is independent of the condition of motion of the body of reference. (2) The space-interval (distance) between two points of a rigid body is independent of the condition of motion of the body of reference.</p>
+  <p class="bn">আগের তিনটি অংশে আমরা যা দেখেছি, তা থেকে স্পষ্ট — আলোর সঞ্চারণ-নিয়মের সঙ্গে আপেক্ষিকতার নীতির আপাত-অসামঞ্জস্যটি আদতে দাঁড়িয়েছিল ক্লাসিক্যাল বলবিদ্যা থেকে অযৌক্তিকভাবে ধার-করা দু’টি অনুমানের উপর। সেগুলো হলো: (১) দু’টি ঘটনার মধ্যবর্তী সময়-ব্যবধান (সময়) নির্দেশ-বস্তুর গতির অবস্থার উপর নির্ভর করে না; এবং (২) কোনও দৃঢ় বস্তুর দু’টি বিন্দুর মধ্যবর্তী স্থান-ব্যবধান (দূরত্ব) নির্দেশ-বস্তুর গতির অবস্থার উপর নির্ভর করে না।</p>
+</div>
+
+<p class="para-bangla">
+  ধারণা দু’টি কতটা স্বাভাবিকভাবে আমাদের মাথায় বসে আছে, সেটি লক্ষ করুন — “এক ঘণ্টা” বললে আমরা ধরেই নিই সেটি ট্রেনের যাত্রী আর বাঁধে দাঁড়ানো লোক — দু’জনের কাছেই একই এক ঘণ্টা; একটি কাঠির “এক মিটার” বললে আমরা ধরেই নিই সেটি ট্রেন চললেও এক মিটারই থাকে। আইনস্টাইন বলছেন — এই দু’টি ধরে-নেওয়া যদি ছেড়ে দিই, তবে আগের অধ্যায়ের দ্বিধাটি এক ঝটকায় উবে যায়, কারণ ৬ নম্বর অধ্যায়ে যে <span class="term">বেগের যোগের উপপাদ্য <span class="en">(theorem of the addition of velocities)</span></span> আমরা পেয়েছিলাম, সেটি আর খাটে না। সেই মুহূর্তে এক নতুন সম্ভাবনার দরজা খুলে যায়: হয়তো আলোর সঞ্চারণ-নিয়ম এবং আপেক্ষিকতার নীতি — দু’টি একসঙ্গেই সত্য হতে পারে।
+</p>
+
+<p class="para-bangla">
+  কিন্তু সম্ভাবনার দরজা খুলে দেওয়াই যথেষ্ট নয়; প্রশ্ন হলো — দু’টি নিয়মকে একসঙ্গে বাঁচাতে হলে দু’টি <span class="term">জড় কাঠামোর <span class="en">(inertial frame)</span></span> মধ্যে স্থান ও সময়ের সম্পর্কটি ঠিক কেমন হতে হবে? অর্থাৎ, বাঁধের সাপেক্ষে কোনও ঘটনার স্থান-সময়-স্থানাঙ্ক জানা থাকলে ট্রেনের সাপেক্ষে সেই একই ঘটনার স্থান-সময়-স্থানাঙ্ক কীভাবে বের করব? আইনস্টাইন প্রশ্নটিকে এভাবেই খুব নির্দিষ্ট আকারে সাজান।
+</p>
+
+<div class="passage">
+  <p class="en">Can we conceive of a relation between place and time of the individual events relative to both reference-bodies, such that every ray of light possesses the velocity of transmission c relative to the embankment and relative to the train? This question leads to a quite definite positive answer, and to a perfectly definite transformation law for the space-time magnitudes of an event when changing over from one body of reference to another.</p>
+  <p class="bn">দু’টি নির্দেশ-বস্তু সাপেক্ষে স্বতন্ত্র ঘটনাগুলোর স্থান ও সময়ের মাঝে এমন কোনও সম্পর্ক কি কল্পনা করা যায়, যাতে প্রতিটি আলোক-রশ্মির সঞ্চারণ-বেগ বাঁধের সাপেক্ষেও <em>c</em>, আবার ট্রেনের সাপেক্ষেও <em>c</em> থাকে? এই প্রশ্নের একটি সুনির্দিষ্ট ইতিবাচক উত্তর আছে, এবং সেই উত্তরের সঙ্গে জড়িত আছে স্থান-কালের মাত্রাগুলোর একটি একদম সুনির্দিষ্ট রূপান্তর-নিয়ম — এক নির্দেশ-বস্তু থেকে আরেকটিতে যাওয়ার সময় যা মেনে চলতে হবে।</p>
+</div>
+
+<p class="para-bangla">
+  সমীকরণে নামার আগে আইনস্টাইন একটি ছোট্ট মঞ্চসজ্জা সেরে নেন। এতক্ষণ আমরা বাঁধের গায়ে গায়ে — একটি সরলরেখা বরাবর — ঘটনাগুলো ধরছিলাম; এবার সেই বাঁধটিকে কল্পনায় আনুভূমিক ও উল্লম্ব দিকে রড দিয়ে বাড়িয়ে এমন একটি ত্রিমাত্রিক কাঠামো গড়ি, যাতে যে-কোনও বিন্দুর ঘটনা এর সাপেক্ষে স্থান-নির্দিষ্ট করা যায়। একইভাবে বেগ <em>v</em>-তে চলমান ট্রেনটিকেও কল্পনায় গোটা স্থানজুড়ে বিস্তৃত করি — যাতে দূরবর্তী ঘটনাগুলোও তার সাপেক্ষে স্থান-নির্দিষ্ট করা যায়। বাস্তবে এই দুই কাঠামো পরস্পরকে ভেদ করতে পারবে না — কঠিন বস্তু পরস্পরের ভেতর দিয়ে যেতে পারে না; কিন্তু সেটি আমাদের যুক্তির গায়ে আঁচড়ও কাটে না, তাই আপাতত উপেক্ষা করা যাক। প্রতিটি কাঠামোয় তিনটি পরস্পর-লম্ব তল কল্পনা করি — এদেরই বলি স্থানাঙ্ক-তল, আর গোটাটাকে বলি <span class="term">স্থানাঙ্ক ব্যবস্থা <span class="en">(coordinate system)</span></span>। বাঁধের কাঠামোটিকে চিহ্নিত করি <em>K</em> দিয়ে, ট্রেনের কাঠামোটিকে <em>K'</em> দিয়ে। তাহলে কোনও একটি ঘটনার স্থান-অবস্থান <em>K</em>-এর সাপেক্ষে নির্দিষ্ট হবে তিনটি লম্ব-দূরত্ব <em>x, y, z</em> দিয়ে, আর সময় হবে <em>t</em>। ঠিক সেই একই ঘটনার স্থান-সময়-স্থানাঙ্ক <em>K'</em>-এর সাপেক্ষে হবে <em>x', y', z', t'</em> — যেগুলো অবশ্যই <em>x, y, z, t</em>-এর সমান নয়।
+</p>
+
+<p class="para-bangla">
+  সমস্যাটি তাহলে এবার একদম পরিষ্কারভাবে লেখা যায় — <em>K</em>-এর সাপেক্ষে কোনও ঘটনার <em>x, y, z, t</em> জানা থাকলে, একই ঘটনার <em>K'</em>-সাপেক্ষ মান <em>x', y', z', t'</em> কী হবে? সম্পর্কগুলো এমনভাবেই বাছতে হবে যেন একই আলোক-রশ্মির (এবং প্রতিটি আলোক-রশ্মির) ক্ষেত্রে <em>K</em>- ও <em>K'</em>-সাপেক্ষ উভয় বিচারেই শূন্যস্থানে আলোর সঞ্চারণ-নিয়ম একই — বেগ <em>c</em> — মেনে চলে।
+</p>
+
+<div class="passage">
+  <p class="en">If in place of the law of transmission of light we had taken as our basis the tacit assumptions of the older mechanics as to the absolute character of times and lengths, then instead of the above we should have obtained the following equations: x' = x − vt, y' = y, z' = z, t' = t. This system of equations is often termed the “Galilei transformation.”</p>
+  <p class="bn">আলোর সঞ্চারণ-নিয়মের জায়গায় যদি আমরা ভিত্তি ধরতাম সময় ও দৈর্ঘ্যের পরম-চরিত্র সম্পর্কিত পুরোনো বলবিদ্যার নীরব অনুমানগুলোকে, তাহলে রূপান্তরের সমীকরণ হতো এই চারটি — <em>x' = x − vt</em>, <em>y' = y</em>, <em>z' = z</em>, <em>t' = t</em>। সমীকরণের এই সারিকেই বলা হয় <span class="term">গ্যালিলীয় রূপান্তর <span class="en">(Galilei transformation)</span></span>। কিন্তু আলোর বেগ ধ্রুব রাখতে হলে এই সরল ছবিটি টিকে না — এটিই আমাদের গত কয়েক অধ্যায়ের মূল ধাক্কা।</p>
+</div>
+
+<p class="para-bangla">
+  গ্যালিলীয় চারটি সমীকরণের গায়ে কোথায় সমস্যা — সেটি একটু ভেবে দেখা যাক। বাঁধে দাঁড়ানো লোকের সাপেক্ষে একটি আলোক-সংকেত যদি ধনাত্মক <em>x</em>-অক্ষ বরাবর ছুটে যায়, তবে <em>x = ct</em>। এখন গ্যালিলীয় <em>x' = x − vt</em> ও <em>t' = t</em> বসিয়ে পাই <em>x' = ct − vt = (c − v)t' </em>; অর্থাৎ ট্রেনের সাপেক্ষে আলোর বেগ আর <em>c</em> থাকছে না, হয়ে যাচ্ছে <em>c − v</em>। এই কারণেই গ্যালিলীয় রূপান্তর আলোর বেগের ধ্রুবতার সঙ্গে খাপ খায় না — এবং সেই কারণেই একে বদলাতে হবে।
+</p>
+
+<div class="passage">
+  <p class="en">For the relative orientation in space of the co-ordinate systems indicated in the diagram, this problem is solved by means of the equations… This system of equations is known as the “Lorentz transformation.”</p>
+  <p class="bn">স্থানাঙ্ক ব্যবস্থা দু’টির পারস্পরিক স্থানিক অভিমুখ চিত্রে যেমন দেখানো হয়েছে — সেই বিন্যাসে আমাদের সমস্যার সমাধান বেরিয়ে আসে নিম্নলিখিত চারটি সমীকরণে; এই সমীকরণ-গোষ্ঠীকেই বলা হয় <span class="term">লরেন্‌ৎস রূপান্তর <span class="en">(Lorentz transformation)</span></span>।<sup><a href="#fn1" id="fnref1">১</a></sup></p>
+</div>
+
+<div class="equation">x' = (x − vt) / √(1 − v²/c²)</div>
+<div class="equation">y' = y</div>
+<div class="equation">z' = z</div>
+<div class="equation">t' = (t − vx/c²) / √(1 − v²/c²)</div>
+
+<p class="para-bangla">
+  চারটি সমীকরণে পরপর চোখ বুলালে দু’টি লক্ষণীয় বৈশিষ্ট্য চোখে পড়ে। প্রথমত, গতির দিক বরাবর — অর্থাৎ <em>x</em>-অক্ষ বরাবর — দূরত্ব আর সময় দু’টিকেই একটি সাধারণ হরে — <em>√(1 − v²/c²)</em> — ভাগ দিয়ে দাঁড় করানো হয়েছে। এই হরটিরই নাম <span class="term">গামা-উৎপাদক <span class="en">(γ-factor)</span></span> — <em>γ = 1 / √(1 − v²/c²)</em>। দ্বিতীয়ত, গতির লম্ব দিকের দূরত্ব — <em>y</em> ও <em>z</em> — অপরিবর্তিত থাকে; অর্থাৎ গতির আড়াআড়ি মাপ-দণ্ডে কোনও পরিবর্তন আসে না।
+</p>
+
+<div class="simple-words">
+  <p>সহজভাবে দেখুন — <em>γ</em> হলো এমন একটি “স্কেল-উপাদান” যা দু’টি গতিশীল কাঠামোর মধ্যে স্থান ও সময়ের মাপ মিলিয়ে দিতে কাজ করে। যদি <em>v</em> খুব ছোট হয় (দৈনন্দিন গতি), তবে <em>v²/c²</em> প্রায় শূন্য, ফলে <em>γ ≈ 1</em>; তখন লরেন্‌ৎস রূপান্তর কার্যত গ্যালিলীয় রূপান্তরে পরিণত হয় — দু’জন পর্যবেক্ষকের সময় ও দূরত্বের মাপ প্রায় হুবহু মিলে যায়। কিন্তু <em>v</em> যত আলোর বেগ <em>c</em>-এর কাছাকাছি যায়, <em>v²/c²</em> ততই ১-এর কাছে পৌঁছায়, হর <em>√(1 − v²/c²)</em> ততই ছোট হয়, আর <em>γ</em> দ্রুতবেগে বড় হয়ে ওঠে। এ-কারণেই দৈনন্দিন জগতে আমরা আপেক্ষিকতার কোনও ছাপ চোখে দেখি না — কিন্তু আলোর কাছাকাছি বেগে গেলে স্থান-কালের গা থেকে এই উৎপাদকটি ঝাঁপিয়ে বেরিয়ে আসে।</p>
+</div>
+
+<p class="para-bangla">
+  আইনস্টাইন আরও মন্তব্য করেন — এই নতুন সমীকরণ-গোষ্ঠীর ভেতরে গ্যালিলীয় রূপান্তরটিও লুকিয়ে আছে। যদি কল্পনায় আলোর বেগ <em>c</em>-কে অসীম বড় ধরে নিই, তাহলে <em>v²/c²</em> শূন্য হয়ে যায়, <em>vx/c²</em> শূন্য হয়ে যায়, হর <em>√(1 − v²/c²)</em> এক হয়ে যায় — এবং লরেন্‌ৎস রূপান্তর হুবহু গ্যালিলীয় রূপান্তরে নেমে আসে। অর্থাৎ ক্লাসিক্যাল বলবিদ্যা ভুল নয়, সে আসলে এই বৃহত্তর সত্যেরই একটি বিশেষ — সীমান্তিক — অবস্থা, যেখানে আলোর বেগ অসীম বলে ধরে নেওয়া হয়েছিল।
+</p>
+
+<p class="para-bangla">
+  এবার একটি ছোট্ট পরীক্ষায় দেখা যাক, এই রূপান্তর আদৌ আলোর বেগের ধ্রুবতা রক্ষা করে কি না। ধনাত্মক <em>x</em>-অক্ষ বরাবর একটি আলোক-সংকেত পাঠাই, যা বাঁধের সাপেক্ষে <em>x = ct</em> সমীকরণ মেনে এগোচ্ছে। লরেন্‌ৎস রূপান্তরের প্রথম সমীকরণে <em>x</em>-এর জায়গায় <em>ct</em> বসালে পাই — <em>x' = (c − v)t / √(1 − v²/c²)</em>; চতুর্থ সমীকরণে একই প্রতিস্থাপন করলে পাই <em>t' = (1 − v/c)t / √(1 − v²/c²)</em>। দু’টিকে ভাগ করলে <em>v</em>-নির্ভর কারকগুলো গুছিয়ে কেটে যায়, আর সঙ্গে সঙ্গে দাঁড়িয়ে যায় সেই সরল সম্পর্কটি — <em>x' = ct'</em>। অর্থাৎ ট্রেনের সাপেক্ষেও আলো সেই একই বেগ <em>c</em>-তেই ছুটছে। অন্য যে-কোনও দিকের আলোক-রশ্মির জন্যও একই ফল আসে — যা মোটেই আশ্চর্যের নয়, কারণ লরেন্‌ৎস রূপান্তর গড়ে তোলাই হয়েছিল এই দাবিটিকে চরিতার্থ করার জন্য।
+</p>
+
+<div class="simple-words">
+  <p>সহজভাবে: গ্যালিলীয় রূপান্তর ধরে নিয়েছিল সময় সবার কাছে একই, দৈর্ঘ্য সবার কাছে একই। লরেন্‌ৎস রূপান্তর সেই দুটো অনুমানই ছেড়ে দেয় — সে বলে, সময় ও দৈর্ঘ্য দু’টিই কাঠামো-সাপেক্ষ; বদলে যা সবার কাছে এক থাকে, সেটি আলোর বেগ <em>c</em>। এই একটিমাত্র বদল গোটা ছবিটাই নতুন করে বুনে দেয়।</p>
+</div>
+
+<p class="para-bangla">
+  রূপান্তরের আরও একটি স্বাভাবিক প্রশ্ন আছে — উল্টোমুখী রূপান্তর কেমন দেখায়? অর্থাৎ <em>K'</em>-সাপেক্ষ <em>x', y', z', t'</em> জানা থাকলে <em>K</em>-সাপেক্ষ <em>x, y, z, t</em> কীভাবে পাই? আপেক্ষিকতার নীতি বলে — <em>K</em> ও <em>K'</em>-এর মধ্যে কোনও মৌলিক বৈষম্য নেই; <em>K'</em>-এর সাপেক্ষে <em>K</em> ঠিক <em>−v</em> বেগে চলে। তাই উল্টো রূপান্তরটি বের করতে হলে কেবল <em>v</em>-এর জায়গায় <em>−v</em> বসালেই হয়।
+</p>
+
+<div class="passage">
+  <p class="en">In accordance with the principle of relativity, the inverse transformation from K' to K must be obtained from the direct transformation simply by replacing the velocity v with −v, since K moves with velocity −v relative to K'.</p>
+  <p class="bn">আপেক্ষিকতার নীতি অনুসারে — <em>K'</em> থেকে <em>K</em>-তে যাওয়ার বিপরীত রূপান্তরটি পেতে হলে সরাসরি রূপান্তরের <em>v</em>-কে <em>−v</em> দ্বারা প্রতিস্থাপন করলেই চলবে; কারণ <em>K'</em>-এর সাপেক্ষে <em>K</em> বেগ <em>−v</em>-তে চলছে। এই প্রতিসাম্যই দু’টি জড় কাঠামোর মৌলিক সমমর্যাদাকে গাণিতিক ভাষায় বহন করে।</p>
+</div>
+
+<p class="para-bangla">
+  সুতরাং উল্টো রূপান্তরের চেহারা দাঁড়ায় — <em>x = (x' + vt') / √(1 − v²/c²)</em>, <em>y = y'</em>, <em>z = z'</em>, <em>t = (t' + vx'/c²) / √(1 − v²/c²)</em>। সরাসরি ও বিপরীত — দুই রূপান্তরই গঠনে অভিন্ন, কেবল <em>v</em>-এর চিহ্ন বদলায়। এটাই বলে দেয় — কোনও কাঠামোকেই “পরম-বিশ্রামে আছে” বলে আলাদা করে বাছা যায় না; দু’টিই সমমর্যাদার জড় কাঠামো।
+</p>
+
+<div class="takeaway">
+  <p><span class="term">লরেন্‌ৎস রূপান্তর <span class="en">(Lorentz transformation)</span></span> হলো দু’টি জড় কাঠামোর মধ্যে স্থান-কাল-স্থানাঙ্কের সেই সেতু, যা একসঙ্গে বহন করে দু’টি স্তম্ভ — আপেক্ষিকতার নীতি ও শূন্যস্থানে আলোর বেগের ধ্রুবতা। গামা-উৎপাদক <em>γ = 1/√(1 − v²/c²)</em> পরিমাপ করে — চলমান কাঠামোর সাপেক্ষে দূরত্ব আর সময়ের মাপ ঠিক কতটা “বাঁকা” হয়ে যায়। ছোট <em>v</em>-তে <em>γ ≈ 1</em>, এবং রূপান্তরটি পরিচিত গ্যালিলীয় রূপান্তরে গলে যায়; কিন্তু <em>v</em> আলোর বেগের কাছাকাছি গেলে <em>γ</em> বিস্ফোরকভাবে বেড়ে যায়, আর স্থান-কালের পরম-চরিত্রের ভ্রমটি ভেঙে পড়ে।</p>
+  <p class="en-restate">The Lorentz transformation is the bridge between two inertial frames that simultaneously preserves the principle of relativity and the constancy of the speed of light in vacuo — with the γ-factor measuring how strongly space and time stretch when moving between them.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+<div class="footnotes">
+  <h3>টীকা</h3>
+  <ol>
+    <li id="fn1">লরেন্‌ৎস রূপান্তরের একটি সরল উপপাদন পরিশিষ্ট ১-এ দেওয়া আছে। <a href="#fnref1" aria-label="ফিরে যান">↩</a></li>
+  </ol>
+</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch10_relativity-of-distance.html">← অধ্যায় ১০</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch12_measuring-rods-clocks.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ১১ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch11_lorentz-transformation'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

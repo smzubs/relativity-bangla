@@ -3,6 +3,10 @@ extracted_pages.json
 structure.json
 toc.json
 progress.json
+chapter_texts.json
+chapter_manifest.json
+TRANSLATOR_BRIEF.md
+bodies/
 *.py
 __pycache__/
 

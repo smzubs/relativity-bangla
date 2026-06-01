@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ২৪ — Euclidean and Non-Euclidean Continuum · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a class="active" href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part II · §24</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">XXIV</div>
+      <h1 class="chapter-title">ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</h1>
+      <p class="chapter-title-en">Euclidean and Non-Euclidean Continuum</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  সাধারণ আপেক্ষিকতার দিকে এগোতে গিয়ে আইনস্টাইন এই অধ্যায়ে গণিতের একটি জরুরি ধারণা পাঠকের সামনে আনছেন — <span class="term">কন্টিনিউয়াম <span class="en">(continuum)</span></span>। কথাটা গাণিতিকভাবে শুনতে যতই দুরূহ লাগুক, আইনস্টাইন তা ব্যাখ্যা করেন একটি অত্যন্ত পরিচিত, প্রায় ঘরোয়া দৃশ্যপট থেকে — তাঁর সামনে বিছিয়ে আছে এক টুকরো মার্বেল-পাথরের টেবিল। এই অধ্যায়ের পুরো যুক্তি গড়ে উঠেছে সেই টেবিলকে ঘিরে; এবং শেষে এসে দেখা যাবে, মার্বেল টেবিল আসলে মহাকর্ষ-ক্ষেত্রের একটি গূঢ় উপমা।
+</p>
+
+<div class="passage">
+  <p class="en">The surface of a marble table is spread out in front of me. I can get from any one point on this table to any other point by passing continuously from one point to a “neighbouring” one, and repeating this process a (large) number of times, or, in other words, by going from point to point without executing “jumps.” … We express this property of the surface by describing the latter as a continuum.</p>
+  <p class="bn">আমার সামনে বিছিয়ে আছে একটি মার্বেল-টেবিলের উপরিতল। এই টেবিলের যে-কোনো একটি বিন্দু থেকে আরেকটি বিন্দুতে আমি পৌঁছাতে পারি — কেবল ‘প্রতিবেশী’ বিন্দু ছুঁয়ে ছুঁয়ে, কোথাও কোনো ‘লাফ’ না দিয়ে — এই পদ্ধতি বহুবার পুনরাবৃত্তি করে। উপরিতলের এই বৈশিষ্ট্যটিকেই আমরা বলি — এটি একটি <em>কন্টিনিউয়াম</em>।</p>
+</div>
+
+<p class="para-bangla">
+  এবার আইনস্টাইন কল্পনা করতে বলছেন একগুচ্ছ ছোট ছোট <span class="term">সমদৈর্ঘ্য দণ্ড <span class="en">(congruent rods)</span></span> — টেবিলের তুলনায় ছোট, কিন্তু পরস্পরের সঙ্গে একদম মেলানো-জোড়া। ‘সমদৈর্ঘ্য’ বলতে তিনি বোঝেন: যে-কোনো একটি দণ্ডের উপর আরেকটি বসালে দু’প্রান্ত মিলে যায়, কোনো অংশ বাইরে বেরিয়ে থাকে না। চারটি এমন দণ্ড দিয়ে টেবিলের উপর একটি চতুর্ভুজ তৈরি করা হয়, এবং সেটির <em>দু’টি কর্ণ সমান দৈর্ঘ্যের</em> হলে পাওয়া যায় একটি সত্যিকারের বর্গক্ষেত্র। কর্ণ মিলিয়ে দেখার জন্য আরেকটি ছোট পরীক্ষা-দণ্ড ব্যবহার করা হয়। এরপর এই বর্গের পাশে আরও বর্গ — প্রতিটির সঙ্গে আগেরটির একটি বাহু অভিন্ন — এভাবে গড়ে ওঠে এক বিশাল বর্গজাল, যেখানে প্রতিটি বাহু দু’টি বর্গের, এবং প্রতিটি কোণ চারটি বর্গের।
+</p>
+
+<div class="passage">
+  <p class="en">It is a veritable wonder that we can carry out this business without getting into the greatest difficulties. … If they are equal of their own accord, then this is an especial favour of the marble slab and of the little rods, about which I can only be thankfully surprised.</p>
+  <p class="bn">এই পুরো ব্যাপারটি বিনা ঝামেলায় ঘটে যাওয়া আসলে এক বিস্ময়কর ব্যাপার। কোনো একটি কোণায় যখন তিনটি বর্গ এসে মিলেছে, তখন চতুর্থ বর্গটির দুটি বাহু এমনিতেই বসানো আছে — বাকি দু’টি বাহুর অবস্থানও তাতেই নির্ধারিত হয়ে যাচ্ছে। কিন্তু সেই চতুর্থ বর্গটির কর্ণ দু’টি আমি ইচ্ছেমতো সমান করে নিতে পারব না। যদি তারা <em>আপনাআপনি</em> সমান হয়ে যায়, সেটা মার্বেল-পাথর এবং দণ্ডগুলোর তরফে এক বিশেষ অনুকম্পা — এর জন্য আমি কেবল কৃতজ্ঞ বিস্ময়ে স্তব্ধ হতে পারি।</p>
+</div>
+
+<p class="para-bangla">
+  ধরা যাক সবকিছু সুষ্ঠুভাবে ঘটল — সব বর্গ ঠিকঠাক বসে গেল, প্রতিটির কর্ণ আপনাআপনি সমান হলো। তখন আইনস্টাইন বলেন, ওই দণ্ডগুলোকে দূরত্বের একক হিসেবে নিলে মার্বেল-টেবিলটি একটি <span class="term">ইউক্লিডীয় কন্টিনিউয়াম <span class="en">(Euclidean continuum)</span></span>। যে-কোনো একটি কোণাকে ‘মূলবিন্দু’ ধরে অন্য যে-কোনো কোণার অবস্থান বর্ণনা করা যায় কেবল দু’টি সংখ্যা দিয়ে — মূলবিন্দু থেকে ‘ডানে’ কত দণ্ড, তারপর ‘উপরে’ কত দণ্ড। এই দু’টি সংখ্যাই হলো ওই কোণার <span class="term">কার্তেসিয়ান স্থানাঙ্ক <span class="en">(Cartesian co-ordinates)</span></span>; আর গোটা বর্গজাল মিলে যা গড়ে তোলে, সেটাই কার্তেসিয়ান স্থানাঙ্ক ব্যবস্থা।
+</p>
+
+<div class="simple-words">
+  <p>সহজ-কথায়: মার্বেল টেবিলটি যদি সর্বত্র এক রকম, এবং দণ্ডগুলো যদি কোথাও বসিয়ে কোথাও সরিয়ে নিলেও দৈর্ঘ্য বদলায় না — তাহলে চারপাশ মেপে মেপে নিখুঁত বর্গজাল বানানো যায়। এই ‘সব ঠিক বসে যাওয়া’টাই ইউক্লিডীয় জ্যামিতির বাস্তব রূপ। ‘ডানে কত, উপরে কত’ — এই দুই সংখ্যা দিয়েই সবকিছুর অবস্থান বলা যায়।</p>
+</div>
+
+<p class="para-bangla">
+  এবার আইনস্টাইন এই কাল্পনিক পরীক্ষাটির একটি সূক্ষ্ম পরিবর্তন আনেন — এবং তাতেই গোটা ছবি বদলে যায়। ধরা যাক, দণ্ডগুলো <span class="term">তাপীয় প্রসারণ <span class="en">(thermal expansion)</span></span>-এর নিয়ম মেনে চলে: তাপমাত্রা যত বাড়ে, দণ্ডের দৈর্ঘ্যও সেই অনুপাতে বাড়ে। এখন টেবিলের <em>মাঝখানটা</em> উত্তপ্ত করা হলো, প্রান্তগুলো নয়। যে-কোনো একটি অবস্থানে দু’টি দণ্ড পাশাপাশি রাখলে এখনও তারা মিলে যাবে — সেদিক থেকে দণ্ড-সমতা অটুট। কিন্তু গোটা টেবিল জুড়ে বর্গজাল বানানোর কাজটি আর আগের মতো নিখুঁত হবে না — কারণ মাঝখানের দণ্ডগুলো ফুলে উঠেছে, প্রান্তের দণ্ডগুলো ফোলেনি।
+</p>
+
+<div class="passage">
+  <p class="en">With reference to our little rods — defined as unit lengths — the marble slab is no longer a Euclidean continuum, and we are also no longer in the position of defining Cartesian co-ordinates directly with their aid, since the above construction can no longer be carried out.</p>
+  <p class="bn">দণ্ডগুলোকে দৈর্ঘ্যের একক হিসেবে নিলে — মার্বেল-টেবিলটি এখন আর ইউক্লিডীয় কন্টিনিউয়াম নয়। আর সেই দণ্ড দিয়েই সরাসরি কার্তেসিয়ান স্থানাঙ্ক তৈরি করা — সেটাও আর সম্ভব নয়; কারণ আগের সেই বর্গজাল-গাঁথুনির পদ্ধতিটিই এখন আর কাজ করছে না।</p>
+</div>
+
+<p class="para-bangla">
+  আইনস্টাইন এখানে একটি কৌশলী পথ দেখান। যদি অন্য কোনো বস্তু পাওয়া যায় যা ওই তাপমাত্রার প্রভাবে দণ্ডগুলোর মতো প্রসারিত হয় না (কিংবা একেবারেই হয় না), তবে তা দিয়ে দণ্ডের প্রসারণ ‘সংশোধন’ করে মার্বেল-টেবিলকে আবার ইউক্লিডীয় কন্টিনিউয়াম বলে চালানো যেতে পারে — কেবল দৈর্ঘ্য-মাপের নিয়মটাকে আরেকটু সূক্ষ্ম করে নিতে হবে। কিন্তু এখন তিনি চরম পরিস্থিতিটি কল্পনা করেন — ধরা যাক, পদার্থ যা-ই হোক, <em>সব রকমের</em> দণ্ড তাপমাত্রার প্রভাবে একইভাবে প্রসারিত হয়; আর এই তাপ-প্রভাব ধরার জন্য জ্যামিতিক দণ্ড-আচরণ ছাড়া আমাদের হাতে আর কোনো উপায় নেই।
+</p>
+
+<div class="passage">
+  <p class="en">… then our best plan would be to assign the distance one to two points on the slab, provided that the ends of one of our rods could be made to coincide with these two points; for how else should we define the distance without our proceeding being in the highest measure grossly arbitrary? The method of Cartesian coordinates must then be discarded, and replaced by another which does not assume the validity of Euclidean geometry for rigid bodies. The reader will notice that the situation depicted here corresponds to the one brought about by the general postulate of relativity (Section 23).</p>
+  <p class="bn">তাহলে আমাদের সেরা পথ হবে — টেবিলের যে-দু’টি বিন্দুতে কোনো একটি দণ্ডের দু’প্রান্ত মেলানো যায়, তাদের মধ্যবর্তী দূরত্বকে ‘এক একক’ বলে ঠিক করে নেওয়া; নইলে দূরত্বের সংজ্ঞা চরম খামখেয়ালি হয়ে দাঁড়াবে। তখন কার্তেসিয়ান স্থানাঙ্কের পদ্ধতিকে বাদ দিতে হবে, এবং তার জায়গায় আনতে হবে এমন আরেকটি পদ্ধতি — যা দৃঢ় বস্তুর জন্য ইউক্লিডীয় জ্যামিতিকে আগে থেকে সত্য বলে ধরে নেয় না।<sup><a href="#fn1" id="fnref1">১</a></sup> পাঠক লক্ষ করবেন — এখানে যে পরিস্থিতি আঁকা হলো, সাধারণ আপেক্ষিকতার নীতি (অধ্যায় ২৩) ঠিক একই ধরনের অবস্থার জন্ম দেয়।</p>
+</div>
+
+<div class="simple-words">
+  <p>সহজ-কথায়: মার্বেল-টেবিলে অসমান তাপ ছড়িয়ে দিলে দণ্ডগুলো জায়গা-ভেদে আলাদা আলাদা মাপের হয়ে যাচ্ছে — তবু সেগুলো দিয়েই মাপতে হচ্ছে। আমাদের পরিচিত ‘ডানে এক, উপরে এক’ পদ্ধতি আর খাটছে না। মহাকর্ষ-ক্ষেত্রের ভেতরে স্থান-কালেও ঠিক এই ব্যাপারটাই ঘটে — সেখানে দূরত্বের নিয়ম জায়গা-ভেদে বদলায়, ইউক্লিডীয় জ্যামিতি আর পুরো গল্প বলতে পারে না। তাই দরকার একটি অ-ইউক্লিডীয় ভাষা।</p>
+</div>
+
+<p class="para-bangla">
+  মার্বেল-টেবিলের এই উত্তপ্ত-কেন্দ্রের চিত্রটি অতএব কেবল একটি কৌতূহলোদ্দীপক গাণিতিক খেলা নয় — এটি সাধারণ আপেক্ষিকতার পথে রাখা একটি সাবধান-সংকেত। মাধ্যাকর্ষণ-ক্ষেত্রে দাঁড়িয়ে যখন আমরা মাপ-দণ্ড আর ঘড়ি দিয়ে স্থান-কালকে মাপতে যাই, তখন সেই দণ্ড আর ঘড়ির আচরণ — ক্ষেত্রের গঠনের সাপেক্ষে — জায়গা-ভেদে পরিবর্তিত হয়। ফলে কার্তেসিয়ান স্থানাঙ্কের চেনা ভাষা আর সরাসরি কাজ করে না; দরকার পড়ে এমন একটি জ্যামিতির, যা দৃঢ় বস্তুর ক্ষেত্রে ইউক্লিডীয় নিয়মকে স্বতঃসিদ্ধ ধরে নেয় না। এই অ-ইউক্লিডীয় জ্যামিতির গাণিতিক ভিত গাউস ও পরে রিমান অনেক আগেই গড়ে রেখেছিলেন — এবং তা-ই আগামী অধ্যায়ের বিষয়।
+</p>
+
+<div class="takeaway">
+  <p>একটি উপরিতল বা স্থান <em>অ-ইউক্লিডীয় কন্টিনিউয়াম</em> তখনই বলা হয়, যখন তার উপর সমদৈর্ঘ্য দণ্ড দিয়ে বানানো বর্গজাল ইউক্লিডীয় জ্যামিতির নিয়ম মেনে চলে না — অর্থাৎ দণ্ডগুলোকে দৈর্ঘ্যের একক ধরলে সরাসরি কার্তেসিয়ান স্থানাঙ্ক বসানো আর সম্ভব হয় না। উত্তপ্ত মার্বেল-টেবিল এই অবস্থার একটি প্রতীকী মডেল; মাধ্যাকর্ষণ-ক্ষেত্র তার বাস্তব রূপ।</p>
+  <p class="en-restate">A surface is a non-Euclidean continuum when congruent rods, taken as units of length, no longer yield a Euclidean square-grid, so that Cartesian co-ordinates can no longer be defined directly on it. The heated marble slab is the model; the gravitational field is the reality.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+<div class="footnotes">
+  <h3>টীকা</h3>
+  <ol>
+    <li id="fn1">গণিতবিদেরা এই সমস্যাটির সঙ্গে অনেক আগেই অন্য একটি রূপে পরিচিত হয়েছেন। ইউক্লিডীয় ত্রিমাত্রিক স্থানে যদি একটি উপরিতল (যেমন উপবৃত্তাকার গোলক) দেওয়া থাকে, তবে সেই উপরিতলের নিজস্ব একটি দ্বিমাত্রিক জ্যামিতি আছে — ঠিক যেমন আছে কোনো সমতলেরও। গাউস এই দ্বিমাত্রিক জ্যামিতিকে গোড়া থেকে — অর্থাৎ ‘উপরিতলটি কোনো ত্রিমাত্রিক ইউক্লিডীয় কন্টিনিউয়ামের অংশ’ — এই সত্যকে ধার না নিয়েই — গড়ে তোলার কাজে হাত দিয়েছিলেন। উপরিতলের মধ্যেই যদি দৃঢ় দণ্ড দিয়ে আমাদের মার্বেল-টেবিলের অনুরূপ নির্মাণ করা হয়, দেখা যাবে — সমতলের ইউক্লিডীয় জ্যামিতির নিয়মের চেয়ে এখানে ভিন্ন নিয়ম খাটে। সেই দণ্ডগুলোর সাপেক্ষে উপরিতলটি ইউক্লিডীয় কন্টিনিউয়াম নয়, এবং তার উপর কার্তেসিয়ান স্থানাঙ্ক বসানোও যায় না। গাউস দেখিয়ে দেন কোন নীতি মেনে উপরিতলের জ্যামিতিক সম্পর্কগুলোকে সাজানো যায়; এবং সেই পথ ধরেই রিমান বহুমাত্রিক, অ-ইউক্লিডীয় কন্টিনিউয়ামের সাধারণ পদ্ধতি গড়ে তোলেন। অর্থাৎ সাধারণ আপেক্ষিকতার নীতি আমাদেরকে যে আনুষ্ঠানিক সমস্যার সামনে দাঁড় করায়, গণিতবিদেরা তার সমাধান অনেক আগেই দিয়ে রেখেছেন। <a href="#fnref1" aria-label="ফিরে যান">↩</a></li>
+  </ol>
+</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch23_rotating-body.html">← অধ্যায় ২৩</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch25_gaussian-coordinates.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ২৪ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch24_non-euclidean'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>মাধ্যাকর্ষণ ক্ষেত্র — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ১৯ — The Gravitational Field · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a class="active" href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part II · §19</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">XIX</div>
+      <h1 class="chapter-title">মাধ্যাকর্ষণ ক্ষেত্র</h1>
+      <p class="chapter-title-en">The Gravitational Field</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  বিশেষ আপেক্ষিকতার দীর্ঘ পরিভ্রমণ শেষ করে আইনস্টাইন এবার পা রাখছেন সাধারণ আপেক্ষিকতার দ্বারপ্রান্তে — আর সেই যাত্রার একেবারে প্রথম প্রশ্নটি অদ্ভুতরকম ছেলেমানুষি: হাত থেকে পড়ে যাওয়া পাথর। এত পরিচিত একটি ঘটনাকে আইনস্টাইন কেন আবার ফিরে দেখছেন? কারণ এই পাথরটিই, তাঁর ভাষায়, পুরো মাধ্যাকর্ষণ-তত্ত্বটির গোড়ার গিঁট। নিউটনের জবাব আমরা সকলেই জানি — পাথর পড়ছে কারণ পৃথিবী তাকে টানছে। কিন্তু “টান” বলতে আসলে কী? আইনস্টাইন এই প্রশ্নটিকেই কোমলভাবে অথচ অনড়ভাবে আমাদের সামনে রাখেন।
+</p>
+
+<div class="passage">
+  <p class="en">“If we pick up a stone and then let it go, why does it fall to the ground?” The usual answer to this question is: “Because it is attracted by the earth.”</p>
+  <p class="bn">“যদি আমরা একটি পাথর তুলে নিয়ে ছেড়ে দিই, তবে সেটি মাটিতে পড়ে কেন?” এই প্রশ্নের চেনা উত্তর হলো — “কারণ পৃথিবী তাকে আকর্ষণ করে।”</p>
+</div>
+
+<p class="para-bangla">
+  আধুনিক পদার্থবিদ্যা এই উত্তরটিকে অবিকল মেনে নেয় না; একটু ভিন্নভাবে সাজিয়ে বলে। এর পিছনের কারণটি এসেছে তড়িৎ-চুম্বকীয় ঘটনাগুলোর গভীর পর্যবেক্ষণ থেকে। সেখানে আমরা দেখেছি — কোনও মধ্যবর্তী মাধ্যম ছাড়া <span class="term">দূরবর্তী ক্রিয়া <span class="en">(action at a distance)</span></span>-কে এখন আর সম্ভব বলে মনে হয় না। উদাহরণস্বরূপ, একটি চুম্বক যখন এক টুকরো লোহাকে টানে, আমরা আর সন্তুষ্ট হই না এই বলে যে চুম্বকটি মাঝখানের ফাঁকা পরিসরের ভেতর দিয়েই সরাসরি লোহার উপর ক্রিয়া করছে। ফ্যারাডের ধাঁচে আমাদের কল্পনা করতে হয় — চুম্বকটি তার চারপাশে কোনও-একটা ভৌতভাবে বাস্তব ‘কিছু’ জাগিয়ে তোলে; সেই ‘কিছু’টিকেই আমরা বলি <span class="term">চুম্বকীয় ক্ষেত্র <span class="en">(magnetic field)</span></span>। এই ক্ষেত্রটিই তখন লোহার টুকরোটির ওপর ক্রিয়া করে, এবং লোহাটি চুম্বকের দিকে এগোতে চায়।
+</p>
+
+<div class="simple-words">
+  <p>‘দূরবর্তী ক্রিয়া’ মানে — দুটি বস্তু ছুঁয়ে না থেকেও, মাঝের শূন্য ফাঁকটাকে পেরিয়ে একে অপরকে সঙ্গে সঙ্গে টানছে বা ঠেলছে — যেন মাঝের জায়গাটার কোনও ভূমিকাই নেই। নিউটনের মাধ্যাকর্ষণ ঠিক এমন কথাই বলত: সূর্য এখানে আছে, পৃথিবী লক্ষ লক্ষ মাইল দূরে — তবু সূর্য সরাসরি পৃথিবীকে টানছে, কোনও মধ্যস্থ ছাড়াই। আধুনিক পদার্থবিদ্যার কাছে এই ছবি অস্বস্তিকর — মাঝের পরিসরটি যদি একেবারে নিষ্ক্রিয় হয়, তবে ‘টান’ পৌঁছচ্ছে কীভাবে?</p>
+</div>
+
+<p class="para-bangla">
+  এই আপাতদৃষ্টিতে আনুষঙ্গিক ধারণাটি কতটা যৌক্তিক, সেই তর্কে আইনস্টাইন এই মুহূর্তে যাচ্ছেন না — তিনি স্বীকার করে নিচ্ছেন, ক্ষেত্রের ধারণা খানিকটা স্বেচ্ছাকৃতই। তবে এটুকু তিনি জানিয়ে রাখেন — এই ধারণার সাহায্যে তড়িৎ-চুম্বকীয় ঘটনাগুলো, বিশেষ করে তরঙ্গের সঞ্চারণ, তত্ত্বের ভাষায় অনেক বেশি পরিচ্ছন্নভাবে বলা যায়। ঠিক একই ছাঁদে আইনস্টাইন এবার মাধ্যাকর্ষণকেও সাজান। পৃথিবী পাথরের ওপর ক্রিয়া করে — কিন্তু সরাসরি নয়, পরোক্ষভাবে। পৃথিবী তার চারপাশে একটি <span class="term">মাধ্যাকর্ষণ ক্ষেত্র <span class="en">(gravitational field)</span></span> তৈরি করে; সেই ক্ষেত্রটিই পাথরের ওপর ক্রিয়া করে, এবং তার <span class="term">মুক্ত পতন <span class="en">(free fall)</span></span> ঘটায়।
+</p>
+
+<div class="passage">
+  <p class="en">The earth produces in its surrounding a gravitational field, which acts on the stone and produces its motion of fall.</p>
+  <p class="bn">পৃথিবী তার চারপাশে একটি মাধ্যাকর্ষণ ক্ষেত্র জন্ম দেয়, যা পাথরের ওপর ক্রিয়া করে তার পতন-গতি ঘটায়।</p>
+</div>
+
+<div class="simple-words">
+  <p>‘ক্ষেত্র’ মানে এমন একটি অদৃশ্য, কিন্তু প্রকৃত বাস্তবতা — যা পরিসরের প্রতিটি বিন্দুতে ছড়িয়ে আছে, এবং যা কোনও বস্তুকে সেই বিন্দুতে বসালে তার ওপর একটি নির্দিষ্ট বল প্রয়োগ করবে। সূর্য পৃথিবীকে সরাসরি টানে না; সূর্য তার চারপাশে একটি মাধ্যাকর্ষণ ক্ষেত্র ছড়িয়ে রাখে, আর পৃথিবী ঠিক যে-জায়গায় আছে, সেই জায়গার ক্ষেত্রটিই তাকে টানে। ক্রিয়া এবার আর “ফাঁক টপকে” আসছে না — আসছে ‘সেখান-থেকে-এখানে’ ছড়ানো একটি ভৌত পদার্থ-জাতীয় কিছুর মাধ্যমে।</p>
+</div>
+
+<p class="para-bangla">
+  অভিজ্ঞতা থেকেই আমরা জানি — পৃথিবী থেকে যত দূরে যাওয়া যায়, কোনও বস্তুর ওপর মাধ্যাকর্ষণ-ক্রিয়ার তীব্রতা একটি সুনির্দিষ্ট নিয়ম মেনে কমতে থাকে। আইনস্টাইনের দৃষ্টিকোণ থেকে এর মানে দাঁড়ায় — পরিসরে মাধ্যাকর্ষণ ক্ষেত্রের ধর্ম-গুণ নিয়ন্ত্রণকারী একটি নিখাদ-নির্দিষ্ট নিয়ম থাকতেই হবে, যাতে দূরত্বের সঙ্গে এই হ্রাসটি ঠিকঠাকভাবে ফুটে ওঠে। নিয়মটি অনেকটা এরকম: কোনও বস্তু (যেমন পৃথিবী) তার একদম-নিকটে ক্ষেত্রটি সরাসরি জন্ম দেয়; বস্তু থেকে দূরের বিন্দুগুলোতে ক্ষেত্রের তীব্রতা ও দিক নির্ধারিত হয় সেই নিয়ম দিয়ে, যা মাধ্যাকর্ষণ ক্ষেত্রগুলোর পরিসরে আচরণটিকে শাসন করে।
+</p>
+
+<p class="para-bangla">
+  কিন্তু এখানেই মাধ্যাকর্ষণ ক্ষেত্রের একটি অসাধারণ চরিত্র সামনে এসে দাঁড়ায় — এমন একটি চরিত্র, যা তড়িৎ বা চুম্বকীয় ক্ষেত্রের নেই, এবং যা সাধারণ আপেক্ষিকতার পুরো ভিত্তিটিকে ধরে রেখেছে। কোনও বস্তু যদি কেবলমাত্র মাধ্যাকর্ষণ ক্ষেত্রের অধীনে গতিশীল হয়, তবে তার যে ত্বরণ ঘটে, সেটি সেই বস্তুর উপাদান বা ভৌত অবস্থার উপর বিন্দুমাত্র নির্ভর করে না। শূন্যস্থানে এক টুকরো সিসা আর এক টুকরো কাঠ — উভয়েই যদি স্থির অবস্থা থেকে, কিংবা একই প্রারম্ভিক বেগ থেকে ছাড়া হয় — তবে মাধ্যাকর্ষণ ক্ষেত্রে তারা ঠিক একইভাবে পড়বে।
+</p>
+
+<div class="passage">
+  <p class="en">Bodies which are moving under the sole influence of a gravitational field receive an acceleration, which does not in the least depend either on the material or on the physical state of the body.</p>
+  <p class="bn">কেবলমাত্র মাধ্যাকর্ষণ ক্ষেত্রের প্রভাবে গতিশীল যেকোনও বস্তু এমন একটি ত্বরণ লাভ করে, যা ওই বস্তুর উপাদান বা ভৌত অবস্থার উপর বিন্দুমাত্রও নির্ভর করে না।</p>
+</div>
+
+<p class="para-bangla">
+  নিউটনের গতির নিয়ম অনুসারে, বল = <span class="term">জড় ভর <span class="en">(inertial mass)</span></span> × ত্বরণ — যেখানে জড় ভর হলো ত্বরিত বস্তুটির একটি চারিত্রিক ধ্রুবক। অন্যদিকে, ত্বরণের উৎস যদি মাধ্যাকর্ষণ হয়, তবে আমরা পাই বল = <span class="term">মাধ্যাকর্ষীয় ভর <span class="en">(gravitational mass)</span></span> × মাধ্যাকর্ষণ ক্ষেত্রের তীব্রতা — এখানে মাধ্যাকর্ষীয় ভরটিও বস্তুটির একটি স্বতন্ত্র চারিত্রিক ধ্রুবক। এই দুটি সম্পর্ক মেলালে যা দাঁড়ায় তা চমকপ্রদ: যদি অভিজ্ঞতা থেকে আমরা পাই — ত্বরণটি বস্তুর প্রকৃতি ও অবস্থা-নিরপেক্ষ এবং একটি প্রদত্ত মাধ্যাকর্ষণ ক্ষেত্রে সব বস্তুর জন্য একই, তবে প্রতিটি বস্তুর জন্য মাধ্যাকর্ষীয় ভর ও জড় ভরের অনুপাতটিও সমান হতে বাধ্য। একক বেছে নেওয়ার একটু সুবিধামতো সমন্বয়ে আমরা এই অনুপাতটিকে এক করে দিতে পারি। তখন একটি অপূর্ব নিয়ম দাঁড়িয়ে যায় — কোনও বস্তুর মাধ্যাকর্ষীয় ভর তার জড় ভরের সমান।
+</p>
+
+<div class="passage">
+  <p class="en">The gravitational mass of a body is equal to its inertial mass.</p>
+  <p class="bn">কোনও বস্তুর মাধ্যাকর্ষীয় ভর তার জড় ভরের সমান।</p>
+</div>
+
+<p class="para-bangla">
+  এই নিয়মটি ক্লাসিক্যাল বলবিদ্যায় বহু আগে থেকেই লিপিবদ্ধ ছিল — কিন্তু লিপিবদ্ধ থাকা আর ব্যাখ্যা পাওয়া এক জিনিস নয়। আইনস্টাইনের অভিযোগ ঠিক এখানেই: একে কেউ ব্যাখ্যা করেনি, কেউ জিজ্ঞাসাও করেনি — কেন দুটি আলাদা ‘চারিত্রিক ধ্রুবক’ — একটি জড়তা মাপে, অন্যটি ওজন মাপে — হঠাৎ এক ও অভিন্ন হয়ে দাঁড়াল? এর সন্তোষজনক ব্যাখ্যা পেতে হলে আমাদের একটি গভীরতর সত্য মেনে নিতে হবে: বস্তুর একই একটি ধর্ম, পরিস্থিতি-ভেদে কখনও ‘জড়তা’ রূপে, কখনও ‘ওজন’ (আক্ষরিক অর্থে ‘ভারীত্ব’) রূপে নিজেকে প্রকাশ করে। পরবর্তী অধ্যায়ে আইনস্টাইন দেখাবেন — এই উপলব্ধি কতটা গভীরে যায়, এবং কীভাবে এটিই আপেক্ষিকতার সাধারণ স্বীকৃতির সঙ্গে গাঁটছড়া বাঁধে।
+</p>
+
+<div class="takeaway">
+  <p>মাধ্যাকর্ষণকে আর ‘দূরবর্তী ক্রিয়া’ হিসেবে নয় — পৃথিবীর চারপাশে ছড়িয়ে থাকা একটি বাস্তব <span class="term">মাধ্যাকর্ষণ ক্ষেত্র <span class="en">(gravitational field)</span></span> হিসেবে বুঝতে হবে। এবং এই ক্ষেত্রের একটি বিস্ময়কর ধর্ম: এতে চলমান যেকোনও বস্তুর ত্বরণ বস্তুর উপাদান-নিরপেক্ষ — যার অনিবার্য পরিণতি, কোনও বস্তুর মাধ্যাকর্ষীয় ভর তার জড় ভরের সমান।</p>
+  <p class="en-restate">Gravitation is to be conceived not as action at a distance but as a real field around the earth; and a remarkable property of this field — that the acceleration it imparts is independent of the falling body — forces the equality of gravitational and inertial mass.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch18_special-general-principle.html">← অধ্যায় ১৮</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch20_equivalence-of-mass.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ১৯ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch19_gravitational-field'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

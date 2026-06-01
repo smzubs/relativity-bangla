@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>একসঙ্গে ঘটার আপেক্ষিকতা — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ৯ — The Relativity of Simultaneity · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a class="active" href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part I · §9</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">IX</div>
+      <h1 class="chapter-title">একসঙ্গে ঘটার আপেক্ষিকতা</h1>
+      <p class="chapter-title-en">The Relativity of Simultaneity</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  এতক্ষণ আমাদের সব আলোচনা একটিই <span class="term">নির্দেশ-বস্তু <span class="en">(body of reference)</span></span>-কে কেন্দ্র করে চলেছে — সেটিকে আমরা “রেললাইনের বাঁধ” নামে ডেকে এসেছি। কিন্তু এবার ছবিটিতে একটি দ্বিতীয় চরিত্র ঢোকানো যাক। কল্পনা করুন, এই বাঁধের পাশ দিয়ে একটি অতি-দীর্ঘ রেলগাড়ি স্থির বেগ <em>v</em>-তে ছুটে চলেছে — যেদিক ও যে চিত্রটি আগের অধ্যায়ে দেখা গেছে, সেদিকেই। এই ট্রেনে যেসব যাত্রী চলছেন, তাঁদের জন্য ট্রেনটি নিজেই হয়ে ওঠে একটি দৃঢ় নির্দেশ-বস্তু — একটি স্বয়ংসম্পূর্ণ <span class="term">স্থানাঙ্ক ব্যবস্থা <span class="en">(co-ordinate system)</span></span>। তাঁরা প্রতিটি ঘটনাকে ট্রেনের সাপেক্ষে দেখেন, ট্রেনের সাপেক্ষে বিচার করেন।
+</p>
+
+<div class="passage">
+  <p class="en">We suppose a very long train travelling along the rails with the constant velocity v… People travelling in this train will with a vantage view the train as a rigid reference-body (co-ordinate system); they regard all events in reference to the train. Then every event which takes place along the line also takes place at a particular point of the train.</p>
+  <p class="bn">কল্পনা করি, রেললাইন বরাবর একটি অতি-দীর্ঘ ট্রেন স্থির বেগ <em>v</em>-তে চলছে। ট্রেনের যাত্রীরা ট্রেনটিকেই একটি দৃঢ় নির্দেশ-বস্তু (স্থানাঙ্ক ব্যবস্থা) হিসেবে ধরে নিতে পারেন — সব ঘটনার বিচার তাঁরা ট্রেনের সাপেক্ষেই করেন। ফলে লাইন বরাবর যে ঘটনাই ঘটুক, সেটি ট্রেনের কোনও-না-কোনও বিন্দুতেও ঘটে।</p>
+</div>
+
+<p class="para-bangla">
+  আর তাই বাঁধের সাপেক্ষে <span class="term">একসঙ্গে ঘটা <span class="en">(simultaneity)</span></span>-র সংজ্ঞা যেভাবে দেওয়া গেছে, ট্রেনের সাপেক্ষেও ঠিক একইভাবে দেওয়া যাবে। এতেই কিন্তু একটি স্বাভাবিক প্রশ্ন এসে পড়ে — যে দুটি ঘটনা বাঁধের সাপেক্ষে একসঙ্গে ঘটছে, সেগুলো কি ট্রেনের সাপেক্ষেও একসঙ্গে ঘটছে? উদাহরণস্বরূপ, ধরা যাক A আর B — দুই জায়গায় একই-সঙ্গে দুটি বজ্রপাত। বাঁধের পর্যবেক্ষকের কাছে যেহেতু এরা যৌগপদিক, ট্রেনের পর্যবেক্ষকের কাছেও কি তা-ই থাকবে? আইনস্টাইন সরাসরি বলেন — এই প্রশ্নের উত্তর হবে <em>না</em>, এবং সেই ‘না’-টিকে এক্ষুনি প্রমাণ করে দেখানো হবে।
+</p>
+
+<p class="para-bangla">
+  মনে রাখুন, বাঁধের সাপেক্ষে A আর B-কে একসঙ্গে ঘটছে বলার মানে এ-ই — A আর B জায়গায় যে দুটি বজ্রপাত হলো, তাদের ছাড়া আলোক-রশ্মি AB দূরত্বের মাঝ-বিন্দু M-এ এসে ঠিক একই মুহূর্তে মিলিত হয়। এই মিলনই তো বাঁধ-সাপেক্ষে যৌগপদ্যের সংজ্ঞা। এবার ট্রেনের দিকে চোখ ফেরান। বাঁধের যে A আর B বিন্দু, ট্রেনের গায়েও তার অনুরূপ A আর B বিন্দু আছে — কারণ ঘটনার মুহূর্তে সেগুলো একই জায়গায় বসা। ধরা যাক ট্রেনের গায়ের A আর B-র মাঝ-বিন্দু M′। যে মুহূর্তে (বাঁধ থেকে দেখলে) দুটি বজ্রপাত ঘটছে, ঠিক সেই মুহূর্তে M′-ও M-এর সঙ্গে এক জায়গায় বসে আছে। কিন্তু M′ স্থির নয় — সে ট্রেনের সঙ্গে ডানদিকে <em>v</em> বেগে এগিয়ে চলেছে।
+</p>
+
+<div class="simple-words">
+  <p>এক চোখের পলকের ছবি: বজ্রপাতের মুহূর্তে বাঁধের M আর ট্রেনের M′ পাশাপাশি দাঁড়িয়ে। কিন্তু পরের মুহূর্তে M থেমে থাকে, M′ ছুটে চলে। এই “থেমে থাকা”-আর-“ছুটে চলা”-ই গোটা গল্পটিকে বদলে দেবে।</p>
+</div>
+
+<p class="para-bangla">
+  ধরুন এক মুহূর্তের জন্য M′-এর বেগ ছিল না — অর্থাৎ সে যদি স্থায়ীভাবে M-এ বসে থাকত। তা হলে A আর B-র আলোক-রশ্মি তার কাছে একই মুহূর্তে পৌঁছাত — ঠিক যেখানে সে বসে আছে সেখানেই মিলিত হতো। কিন্তু বাস্তবে (বাঁধের সাপেক্ষে বিচার করলে) সে B-র দিকের আলোক-রশ্মির দিকে দ্রুত এগিয়ে যাচ্ছে, আর A-র দিকের আলোক-রশ্মির থেকে দূরে সরে যাচ্ছে। স্বভাবতই, B থেকে আসা আলোক-রশ্মি তাকে আগে ধরে ফেলবে, আর A থেকে আসা আলোক-রশ্মি তার কাছে পৌঁছাতে আরও বেশি সময় নেবে। ট্রেনে-বসা পর্যবেক্ষক তাই দেখবেন — B-র ঝলক আগে, A-র ঝলক পরে।
+</p>
+
+<div class="simple-words">
+  <p>সহজ-কথায়: M′ B-র আলোর দিকে দৌড়াচ্ছে, A-র আলোর সামনে থেকে পালাচ্ছে। তাই B-র আলো তাকে আগে ধরে ফেলে। যিনি ট্রেনকে নিজের নির্দেশ-বস্তু ধরেছেন, তাঁর কাছে B-র বজ্রপাত A-র বজ্রপাতের আগে ঘটেছে — যদিও বাঁধের পর্যবেক্ষকের কাছে দুটি ঘটনা একই মুহূর্তের।</p>
+</div>
+
+<p class="para-bangla">
+  এ থেকে যে সিদ্ধান্ত উঠে আসছে, তা সামান্য কোনও মন্তব্য নয় — গোটা বিশেষ আপেক্ষিকতার চূড়া। আইনস্টাইন তাঁর সংক্ষিপ্ততম ভাষায় তা সাজিয়ে দিচ্ছেন:
+</p>
+
+<div class="passage">
+  <p class="en">Events which are simultaneous with reference to the embankment are not simultaneous with respect to the train, and vice versa (relativity of simultaneity). Every reference-body (co-ordinate system) has its own particular time; unless we are told the reference-body to which the statement of time refers, there is no meaning in a statement of the time of an event.</p>
+  <p class="bn">যে ঘটনাগুলো বাঁধের সাপেক্ষে একসঙ্গে ঘটছে, সেগুলো ট্রেনের সাপেক্ষে একসঙ্গে ঘটছে না — উল্টোটাও সত্য (একসঙ্গে ঘটার আপেক্ষিকতা)। প্রতিটি নির্দেশ-বস্তুর (স্থানাঙ্ক ব্যবস্থার) নিজস্ব একটি সময় আছে; কোন নির্দেশ-বস্তুর সাপেক্ষে সময় বলা হচ্ছে — তা না জানালে, কোনও ঘটনার ‘সময়’ বলার আদৌ কোনও অর্থ থাকে না।</p>
+</div>
+
+<p class="para-bangla">
+  আপেক্ষিকতার তত্ত্ব আসার আগে পদার্থবিদ্যা চিরকালই নিঃশব্দে ধরে নিয়েছে — সময়ের বিবরণ পরম, অর্থাৎ নির্দেশ-বস্তু কীভাবে চলছে তার সঙ্গে সময়ের কোনও সম্পর্ক নেই। কিন্তু এইমাত্র দেখলাম, এই অনুমান <em>একসঙ্গে ঘটা</em>-র সবচেয়ে স্বাভাবিক সংজ্ঞার সঙ্গেই খাপ খায় না। অনুমানটি যদি ছেড়ে দিই, তাহলে শূন্যস্থানে <span class="term">আলোর সঞ্চারণের নিয়ম <span class="en">(law of the propagation of light in vacuo)</span></span> আর <span class="term">আপেক্ষিকতার নীতি <span class="en">(principle of relativity)</span></span> — সপ্তম অধ্যায়ে যে দুইয়ের মুখোমুখি সংঘাতে আমরা আটকে গিয়েছিলাম — সেই সংঘাতটিই উবে যায়।
+</p>
+
+<p class="para-bangla">
+  ষষ্ঠ অধ্যায়ের যুক্তি দিয়ে আমরা যে সংঘাতে পৌঁছেছিলাম, সেই যুক্তিটিই এখন আর টিকছে না। সেখানে আমরা বলেছিলাম — ট্রেনের ভেতরের যে যাত্রী রেল-কামরার সাপেক্ষে প্রতি সেকেন্ডে <em>w</em> দূরত্ব অতিক্রম করছেন, তিনি বাঁধের সাপেক্ষেও প্রতি সেকেন্ডে ঠিক ওই-ই দূরত্ব অতিক্রম করছেন। কিন্তু এইমাত্র যা দেখা গেল তাতে স্পষ্ট, একই ঘটনার জন্য রেল-কামরার সাপেক্ষে যে সময় লাগে, বাঁধ-নির্দেশ-বস্তুর সাপেক্ষে তার সময় একই হবে — এ-কথা আর অনুমান করা চলে না। তাই বলা যাবে না যে, কামরার ভেতর হাঁটতে থাকা যাত্রী রেললাইনের সাপেক্ষে <em>w</em> দূরত্ব পেরোচ্ছেন বাঁধের এক-সেকেন্ডে।
+</p>
+
+<p class="para-bangla">
+  শুধু তা-ই নয়, ষষ্ঠ অধ্যায়ের যুক্তি আরও একটি অনুমানের উপর দাঁড়িয়েছিল — যা কড়া বিচারে স্বেচ্ছাচারী মনে হলেও আপেক্ষিকতার তত্ত্ব আসার অনেক আগে থেকেই নিঃশব্দে মেনে নেওয়া হয়েছে। সে অনুমান আর সেটির পরিণাম পরবর্তী অধ্যায়গুলিতে দেখা যাবে। আপাতত আমাদের হাতে রইল একটিই বড় ফল — সময় আপেক্ষিক, এবং প্রতিটি নির্দেশ-বস্তু নিজস্ব সময় বহন করে।
+</p>
+
+<div class="passage">
+  <p class="en">Every reference-body (co-ordinate system) has its own particular time; unless we are told the reference-body to which the statement of time refers, there is no meaning in a statement of the time of an event.</p>
+  <p class="bn">প্রতিটি নির্দেশ-বস্তুর (স্থানাঙ্ক ব্যবস্থার) নিজস্ব একটি স্বতন্ত্র সময় আছে। কোন নির্দেশ-বস্তুর সাপেক্ষে সময়ের কথা বলা হচ্ছে — তা না জানিয়ে কোনও ঘটনার ‘সময়’ বললে সে-বাক্যের আর কোনও অর্থ থাকে না।</p>
+</div>
+
+<div class="takeaway">
+  <p>‘সর্বজনীন এখন’ বলে কিছু নেই। দুটি ঘটনার মধ্যে “একই মুহূর্তে ঘটল” বলাটা একটি স্বয়ংসম্পূর্ণ সত্য নয় — এটি সর্বদাই কোনও নির্দিষ্ট নির্দেশ-বস্তুর সাপেক্ষে সত্য। বাঁধের কাছে যা একসঙ্গে, ট্রেনের কাছে তা একসঙ্গে নয়। সময় নিজেই আপেক্ষিক।</p>
+  <p class="en-restate">Events which are simultaneous with reference to one body of reference are not simultaneous with respect to another in relative motion. Every reference-body carries its own time.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+<div class="footnotes">
+  <h3>টীকা</h3>
+  <ol>
+    <li id="fn1">আইনস্টাইনের চিত্র-১ অনুযায়ী ট্রেনটি ডানদিকে অগ্রসর হচ্ছে, এবং A বাঁধের বাঁদিকে, B ডানদিকে — তাই M′ B-র দিকে এগিয়ে যাচ্ছে এবং A থেকে দূরে সরে যাচ্ছে। <a href="#fnref1" aria-label="ফিরে যান">↩</a></li>
+  </ol>
+</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch08_time-in-physics.html">← অধ্যায় ৮</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch10_relativity-of-distance.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ৯ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch09_relativity-of-simultaneity'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

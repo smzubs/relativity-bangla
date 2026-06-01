@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>আপেক্ষিকতা অনুসারে স্থানের গঠন — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="পরিশিষ্ট IV — The Structure of Space According to the General Theory of Relativity · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a class="active" href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Appendix IV</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">পরিশিষ্ট</div>
+      <div class="chapter-number-glyph">IV</div>
+      <h1 class="chapter-title">আপেক্ষিকতা অনুসারে স্থানের গঠন</h1>
+      <p class="chapter-title-en">The Structure of Space According to the General Theory of Relativity</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  এই ছোট্ট বইটির প্রথম সংস্করণ প্রকাশের পর থেকে বৃহৎ-পরিসরে স্থানের গঠন সম্পর্কে আমাদের জ্ঞান — যাকে বলা হয় <span class="term">মহাজাগতিক সমস্যা <span class="en">(cosmological problem)</span></span> — একটি গুরুত্বপূর্ণ মোড় নিয়েছে; এমনকি জনপ্রিয় উপস্থাপনাতেও এই অগ্রগতির উল্লেখ না করে উপায় নেই। বিষয়টিতে আমার প্রথম দিকের চিন্তা দাঁড়িয়ে ছিল দুটি অনুমানের উপর: এক — সমগ্র স্থান জুড়ে পদার্থের একটি গড়-ঘনত্ব আছে, যা সর্বত্র একই এবং শূন্য নয়; দুই — স্থানের পরিমাণ (এর “ব্যাসার্ধ”) সময়-নিরপেক্ষ। সাধারণ আপেক্ষিকতার আলোয় অনুমান দু’টি সংগতিপূর্ণ প্রমাণিত হয়েছিল — তবে কেবল তখনই, যখন ক্ষেত্র-সমীকরণে একটি অতিরিক্ত পদ যোগ করা হয়; তত্ত্বের অভ্যন্তরীণ যুক্তিতে এই পদটির কোনও দাবি ছিল না, তাত্ত্বিক দৃষ্টিতে স্বাভাবিকও মনে হয় না — একেই বলা হয় <span class="term">ক্ষেত্র-সমীকরণের মহাজাগতিক পদ <span class="en">(cosmological term)</span></span>, পরিচিত প্রতীকে Λ।
+</p>
+
+<div class="passage">
+  <p class="en">My original considerations on the subject were based on two hypotheses: (1) There exists an average density of matter in the whole of space which is everywhere the same and different from zero. (2) The magnitude (“radius”) of space is independent of time.</p>
+  <p class="bn">এই বিষয়ে আমার প্রাথমিক বিচার-বিবেচনা যে দুটি অনুমানের উপর দাঁড়িয়ে ছিল: (১) সমগ্র স্থান জুড়ে পদার্থের একটি গড়-ঘনত্ব আছে, যা সর্বত্র একই এবং শূন্য থেকে ভিন্ন। (২) স্থানের পরিমাণ (এর “ব্যাসার্ধ”) সময়ের উপর নির্ভর করে না।</p>
+</div>
+
+<p class="para-bangla">
+  সেই সময় দ্বিতীয় অনুমানটিকে আমার কাছে অনিবার্য মনে হয়েছিল — মনে হয়েছিল, এই ভিতটি ছাড়লে আর কোনও জমিন থাকবে না, আমরা তলহীন জল্পনার সাগরে তলিয়ে যাব। স্থানকে যদি স্থিরভাবে না-ধরি, তবে গাণিতিকভাবে কোথা থেকে শুরু করব? এই দুশ্চিন্তার তাড়নাতেই ক্ষেত্র-সমীকরণে সেই বহিরাগত পদটি যোগ করতে রাজি হয়েছিলাম — যাতে একটি স্থায়ী, নিরবচ্ছিন্ন মহাবিশ্বের ছবি বাঁচে।
+</p>
+
+<div class="simple-words">
+  <p>আইনস্টাইন প্রথমে ভেবেছিলেন মহাবিশ্ব স্থির — না বাড়ে, না কমে। কিন্তু সাধারণ আপেক্ষিকতার মূল সমীকরণে স্থির মহাবিশ্ব আঁকা যাচ্ছিল না। তাই তিনি হাতে-গড়া একটি পদ <em>Λ</em> জুড়ে দেন, যাতে গণিত স্থিরতার দিকে ঝোঁকে। এই Λ-ই “মহাজাগতিক ধ্রুবক।”</p>
+</div>
+
+<p class="para-bangla">
+  কিন্তু ইতিমধ্যেই বিশ-দশকের শুরুতে রুশ গণিতজ্ঞ <span class="term">ফ্রিডম্যান <span class="en">(Friedman)</span></span> দেখালেন, নিছক তাত্ত্বিক দিক থেকেই অন্য একটি অনুমান অনেক বেশি স্বাভাবিক। তিনি বুঝলেন, প্রথম অনুমানটি (পদার্থের গড়-ঘনত্ব সর্বত্র এক) বাঁচিয়ে রাখা যায় — অথচ মাধ্যাকর্ষণের ক্ষেত্র-সমীকরণে সেই অস্বাভাবিক মহাজাগতিক পদ Λ ঢোকাতে হয় না — যদি কেবল দ্বিতীয় অনুমানটি ছেড়ে দিতে রাজি হই। কারণ মূল ক্ষেত্র-সমীকরণে এমন একটি সমাধান লুকিয়ে আছে, যেখানে “বিশ্ব-ব্যাসার্ধ” সময়ের সঙ্গে বদলায় — অর্থাৎ স্থান নিজেই সম্প্রসারিত হয়ে চলে।
+</p>
+
+<div class="passage">
+  <p class="en">The original field equations admit a solution in which the “world radius” depends on time (expanding space). In that sense one can say, according to Friedman, that the theory demands an expansion of space.</p>
+  <p class="bn">মূল ক্ষেত্র-সমীকরণে একটি সমাধান আছে যেখানে “বিশ্ব-ব্যাসার্ধ” সময়ের উপর নির্ভর করে — স্থান সম্প্রসারমাণ। সেই অর্থে ফ্রিডম্যানের ভাষ্য অনুযায়ী বলা যায়, তত্ত্ব নিজেই স্থানের সম্প্রসারণ দাবি করে।</p>
+</div>
+
+<p class="para-bangla">
+  এর কয়েক বছর পর <span class="term">হাব্‌ল্‌ <span class="en">(Hubble)</span></span> ছায়াপথ-বহির্ভূত নীহারিকা — তাঁর ভাষায় অন্যান্য “মিল্কি ওয়ে” — নিয়ে একটি বিশেষ অনুসন্ধান চালিয়ে দেখালেন যে, এদের নির্গত আলোর বর্ণালি-রেখাগুলো ক্রমাগত <em>লাল-সরণ</em> দেখাচ্ছে; এবং সেই লাল-সরণ বাড়ছে নীহারিকার দূরত্বের সঙ্গে নিয়মিত হারে। আজকের জ্ঞানে এই ঘটনাটিকে একমাত্র ডপলার-নীতির আলোকেই ব্যাখ্যা করা যায় — অর্থাৎ বৃহৎ-পরিসরে নক্ষত্র-জগৎ একটি প্রসারণশীল গতি লাভ করেছে; ঠিক যেমনটি ফ্রিডম্যান অনুসারে মাধ্যাকর্ষণের ক্ষেত্র-সমীকরণ দাবি করেছিল। তাই হাব্‌ল্‌-এর আবিষ্কারকে কিছুটা হলেও তত্ত্বের প্রত্যক্ষ সমর্থন বলে গণ্য করা যায়।
+</p>
+
+<div class="passage">
+  <p class="en">Hubble showed, by a special investigation of the extra-galactic nebulae (“milky ways”), that the spectral lines emitted showed a red shift which increased regularly with the distance of the nebulae. … Hubble's discovery can, therefore, be considered to some extent as a confirmation of the theory.</p>
+  <p class="bn">হাব্‌ল্‌ ছায়াপথ-বহির্ভূত নীহারিকার (“মিল্কি ওয়ে”) উপর বিশেষ পর্যবেক্ষণ চালিয়ে দেখান, এদের নির্গত বর্ণালি-রেখায় এক ধরনের লাল-সরণ আছে যা নীহারিকার দূরত্বের সঙ্গে নিয়মিত হারে বাড়ে। … তাই হাব্‌ল্‌-এর আবিষ্কারকে কিছু পরিমাণে তত্ত্বের একটি সমর্থন বলে ধরা যেতে পারে।</p>
+</div>
+
+<div class="simple-words">
+  <p>হাব্‌ল্‌ দূর-নীহারিকাদের আলো বিশ্লেষণ করে দেখলেন — দূরের নীহারিকা যত দূরে, তার আলো তত বেশি লাল-সরা; অর্থাৎ সে তত দ্রুত আমাদের কাছ থেকে সরে যাচ্ছে। এর সরল মানে — মহাবিশ্ব ফুলে উঠছে। ঠিক যেমনটি ফ্রিডম্যান কাগজ-কলমে আগেই বলেছিলেন।</p>
+</div>
+
+<p class="para-bangla">
+  তবে একটি অদ্ভুত সমস্যাও দেখা দিয়েছে। হাব্‌ল্‌ আবিষ্কৃত ছায়াপথ-রেখার এই সরণকে যদি প্রসারণ বলে ব্যাখ্যা করি — যা তাত্ত্বিকভাবে অস্বীকার করার উপায় প্রায় নেই — তবে এই প্রসারণের “সূত্রপাত” আজ থেকে মাত্র প্রায় ১০<sup>৯</sup> বছর আগে এসে দাঁড়ায়; অথচ পদার্থ-জ্যোতির্বিজ্ঞান আমাদের জানায় যে, পৃথক নক্ষত্র ও নক্ষত্র-পুঞ্জের পরিণতির জন্য এর চেয়ে অনেক দীর্ঘ সময় দরকার। এই অসঙ্গতি কীভাবে সরবে — তা এখনও কোনওভাবেই জানা নেই।
+</p>
+
+<p class="para-bangla">
+  আরও একটি বিষয় এখানে স্পষ্ট করে বলতে চাই। সম্প্রসারণশীল স্থানের তত্ত্ব এবং জ্যোতির্বিদ্যার অভিজ্ঞতা-সম্পন্ন তথ্য — এই দুইয়ে মিলে (ত্রি-মাত্রিক) স্থান <em>সসীম</em> না <em>অসীম</em> সে প্রশ্নের কোনও নিষ্পত্তি দেওয়া যাচ্ছে না; অথচ পুরোনো “স্থির” অনুমানে স্থানের একটি বদ্ধতা — তথা সসীমতা — অনিবার্যভাবে বেরিয়ে আসত। অর্থাৎ গতিশীলতার স্বীকৃতি একটিকে দিচ্ছে, আরেকটিকে কেড়ে নিচ্ছে।
+</p>
+
+<p class="para-bangla">
+  এই সমস্ত মিলিয়ে আজ আমার পরিণত মত এই — সাধারণ আপেক্ষিকতা শেখায় যে, স্থান কোনও স্বাধীন, পদার্থ-নিরপেক্ষ পটভূমি নয়। স্থান হলো মাধ্যাকর্ষণ ক্ষেত্রেরই একটি <span class="term">ক্ষেত্র-ধর্ম <span class="en">(field-property)</span></span>। ক্ষেত্র না থাকলে স্থানও নেই; ক্ষেত্রের গঠনই স্থানের জ্যামিতি ঠিক করে দেয়। এই দৃষ্টিতে Λ-পদটি আর দরকারি মনে হয় না — তাকে যুক্ত করার পেছনে যে স্থিরতার প্রয়োজনবোধ আমাকে চালিত করেছিল, সেই প্রয়োজনই আজ অর্থহীন। তাই আমার পূর্বের সেই পছন্দ — মহাজাগতিক ধ্রুবকটিকে ধরে রাখার পক্ষপাত — আমি এখন প্রত্যাহার করি।
+</p>
+
+<div class="passage">
+  <p class="en">The theory of expanding space, together with the empirical data of astronomy, permit no decision to be reached about the finite or infinite character of (three-dimensional) space, while the original “static” hypothesis of space yielded the closure (finiteness) of space.</p>
+  <p class="bn">সম্প্রসারণশীল স্থানের তত্ত্ব আর জ্যোতির্বিদ্যার অভিজ্ঞতালব্ধ তথ্য — এই দুইয়ে মিলে (ত্রি-মাত্রিক) স্থান সসীম না অসীম সেই প্রশ্নের নিষ্পত্তি হয় না; অথচ স্থানের পুরোনো “স্থির” অনুমানে স্থানের বদ্ধতা — তার সসীমতা — অনিবার্যভাবে নির্ণীত হত।</p>
+</div>
+
+<div class="takeaway">
+  <p>স্থান কোনও স্বাধীন ক্যানভাস নয় — সে মাধ্যাকর্ষণ ক্ষেত্রের <span class="term">ক্ষেত্র-ধর্ম <span class="en">(field-property)</span></span>; ক্ষেত্র যেখানে নেই, স্থানও সেখানে নেই। আর সেই স্থান নিজেই সময়ের সঙ্গে সম্প্রসারিত হয় — মহাবিশ্ব <em>স্থির</em> নয়, <em>চলমান</em>।</p>
+  <p class="en-restate">Space is not an independent stage but a field-property of the gravitational field; and that very space expands with time — the universe is not static but dynamic.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="app3_experimental-confirmation.html">← অধ্যায় III</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <span class="nav-btn next disabled">পরের অধ্যায় →</span>
+      </nav>
+      <div class="folio">— পরিশিষ্ট IV —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['app4_structure-of-space'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

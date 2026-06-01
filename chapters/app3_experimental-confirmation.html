@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="পরিশিষ্ট III — The Experimental Confirmation of the General Theory of Relativity · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a class="active" href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Appendix III</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">পরিশিষ্ট</div>
+      <div class="chapter-number-glyph">III</div>
+      <h1 class="chapter-title">সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</h1>
+      <p class="chapter-title-en">The Experimental Confirmation of the General Theory of Relativity</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+<p class="para-bangla">
+  একটি অভিজ্ঞতা-নির্ভর বিজ্ঞান কীভাবে গড়ে ওঠে — পদ্ধতিগতভাবে ভাবলে — অনেকটা এক টানা আরোহণ-প্রক্রিয়ার মতো মনে হয়। অসংখ্য একক পর্যবেক্ষণ থেকে সংক্ষিপ্ত আকারে অভিজ্ঞতা-নিয়ম গড়ে ওঠে, আর সেই নিয়মগুলো পরস্পরের সঙ্গে মিলিয়ে আরও সাধারণ নিয়মে পৌঁছানো যায়। এইভাবে দেখলে বিজ্ঞান যেন এক শ্রেণিবদ্ধ তালিকার সংকলন — খাঁটি অভিজ্ঞতা-নির্ভর কাজ। কিন্তু আইনস্টাইন বলছেন, এই দৃষ্টিভঙ্গি প্রকৃত প্রক্রিয়ার পুরোটা ধরে না — সে এক সঠিক বিজ্ঞানের বিকাশে <span class="term">অন্তঃস্ফূরণ <span class="en">(intuition)</span></span> আর <span class="term">নিগামী চিন্তার <span class="en">(deductive thought)</span></span> ভূমিকা চাপা দিয়ে দেয়। কোনও বিজ্ঞান নিজের প্রাথমিক স্তর পেরিয়ে গেলে তত্ত্বের অগ্রগতি আর কেবল ‘সাজানো-গোছানো’ দিয়ে আসে না; অভিজ্ঞতা-দত্তের পথ ধরে গবেষক বরং অল্প কিছু মৌলিক অনুমান — <span class="term">স্বতঃসিদ্ধ <span class="en">(axioms)</span></span> — থেকে যৌক্তিকভাবে এক চিন্তাকাঠামো গড়েন। এই কাঠামোকেই আমরা <em>তত্ত্ব</em> বলি। তত্ত্বের অস্তিত্বের ন্যায্যতা — এটি অসংখ্য একক পর্যবেক্ষণকে একটিমাত্র সূত্রে বেঁধে দেয়; এখানেই তার ‘সত্যতা’ লুকিয়ে।
+</p>
+
+<div class="passage">
+  <p class="en">The theory finds the justification for its existence in the fact that it correlates a large number of single observations, and it is just here that the “truth” of the theory lies.</p>
+  <p class="bn">তত্ত্বের অস্তিত্বের ন্যায্যতা এই — সে বিপুল সংখ্যক একক পর্যবেক্ষণকে এক সুতোয় বেঁধে দেয়; ঠিক এখানেই নিহিত তত্ত্বের “সত্যতা।”</p>
+</div>
+
+<p class="para-bangla">
+  একই অভিজ্ঞতা-সমষ্টিকে ব্যাখ্যা করার মতো একাধিক তত্ত্ব থাকতে পারে — যারা পরস্পর থেকে অনেকটাই আলাদা। কিন্তু সেই তত্ত্বগুলো থেকে যেসব পরীক্ষাযোগ্য সিদ্ধান্ত আসে, সেখানে এতটাই মিল থাকতে পারে যে দুটিকে আলাদা করা কঠিন হয়ে দাঁড়ায়। জীববিজ্ঞানে ডারউইনের জীবন-সংগ্রামে-নির্বাচনের তত্ত্ব আর অর্জিত-বৈশিষ্ট্যের-উত্তরাধিকার-ভিত্তিক বিকাশতত্ত্ব — দুটোর মধ্যেও এই দূর-বিস্তারী মিল দেখা যায়। নিউটনীয় বলবিদ্যা আর সাধারণ আপেক্ষিকতা-তত্ত্বের সম্পর্কটিও তেমনই — মৌলিক অনুমানে গভীর পার্থক্য সত্ত্বেও সাধারণ আপেক্ষিকতা থেকে এমন গুটিকয় পরীক্ষাযোগ্য সিদ্ধান্ত পাই, যেগুলোতে নিউটনের বলবিদ্যাও প্রায় একই উত্তর দেয়। নিচে আমরা সেই গুরুত্বপূর্ণ সিদ্ধান্তগুলোই আরেকবার দেখব, আর তাদের সঙ্গে যে অভিজ্ঞতা-প্রমাণ এতদিনে জমেছে, তা-ও।
+</p>
+
+<h3 class="section-head">(ক) বুধ গ্রহের অনুসূর-গতি (Motion of the Perihelion of Mercury)</h3>
+
+<p class="para-bangla">
+  নিউটনীয় বলবিদ্যা আর নিউটনের <span class="term">মাধ্যাকর্ষণ-নিয়ম <span class="en">(law of gravitation)</span></span> অনুসারে সূর্যকে প্রদক্ষিণরত কোনও গ্রহ সূর্যকে কেন্দ্র করে — আরও সঠিকভাবে বললে, সূর্য আর গ্রহের যৌথ ভর-কেন্দ্রকে কেন্দ্র করে — একটি উপবৃত্ত আঁকবে। এই ব্যবস্থায় সূর্য (বা যৌথ ভর-কেন্দ্র) থাকে সেই উপবৃত্তের একটি <span class="term">নাভি-বিন্দুতে <span class="en">(focus)</span></span>, এবং এক গ্রহ-বছরে সূর্য-গ্রহ দূরত্ব একটি সর্বনিম্ন থেকে সর্বোচ্চে পৌঁছায়, তারপর আবার সর্বনিম্নে নেমে আসে। নিউটনের নিয়মের জায়গায় যদি একটু ভিন্ন কোনও আকর্ষণ-নিয়ম বসাই, তবে দেখব — দূরত্বের পর্যায়বৃত্ত ওঠানামা একই থাকছে, কিন্তু এক <span class="term">অনুসূর <span class="en">(perihelion — সূর্যের সবচেয়ে কাছের বিন্দু)</span></span> থেকে পরের অনুসূরে পৌঁছাতে সূর্য-গ্রহ-রেখা যে কোণ এঁকে যায়, তা পুরো ৩৬০° থেকে একটু সরে যাবে। কক্ষপথ আর বন্ধ থাকবে না; কালক্রমে সে সূর্য থেকে নিম্নতম ও সর্বোচ্চ দূরত্বের দু’টি বৃত্তের মধ্যবর্তী একটি বলয়াকার এলাকা ভরে ফেলবে।
+</p>
+
+<p class="para-bangla">
+  সাধারণ আপেক্ষিকতা-তত্ত্বও — যা মৌলিকভাবে নিউটনের তত্ত্ব থেকে আলাদা — নিউটন-কেপলার গতির এক সূক্ষ্ম বিচ্যুতি দাবি করে। এক অনুসূর থেকে পরের অনুসূর পর্যন্ত সূর্য-গ্রহ-রেখা যে কোণ আঁকবে, তা এক পূর্ণ আবর্তনের কোণকে ছাপিয়ে যাবে — এবং সেই ছাপিয়ে যাওয়ার পরিমাণ নিচের সূত্রে দেওয়া আছে:
+</p>
+
+<div class="equation">ε = 24π³ a² / [T² c² (1 − e²)]</div>
+
+<p class="para-bangla">
+  (এখানে স্মরণে রাখা ভালো — পদার্থবিজ্ঞানের চিরাচরিত কোণ-পরিমাপে এক পূর্ণ আবর্তনের কোণ ২π; উপরের রাশিটি বোঝাচ্ছে এই ২π-কে সূর্য-গ্রহ-রেখা দু’টি অনুসূরের মধ্যবর্তী সময়ে কত পরিমাণে অতিক্রম করছে।) এই সূত্রে <em>a</em> হলো উপবৃত্তের অর্ধ-দীর্ঘাক্ষ, <em>e</em> তার <span class="term">উৎকেন্দ্রতা <span class="en">(eccentricity)</span></span>, <em>c</em> আলোর বেগ, আর <em>T</em> গ্রহের আবর্তনকাল। ফলাফলটিকে আরেকভাবে বলা যায় — সাধারণ আপেক্ষিকতা অনুসারে উপবৃত্তের <em>দীর্ঘাক্ষটিই</em> সূর্যের চারদিকে ঘুরছে, গ্রহের কক্ষপথের ঘূর্ণনের একই অভিমুখে। তত্ত্ব দাবি করে — বুধ গ্রহের ক্ষেত্রে এই ঘূর্ণনের পরিমাণ হবে প্রতি শতাব্দীতে ৪৩ <span class="term">আর্ক-সেকেন্ড <span class="en">(seconds of arc)</span></span>; কিন্তু আমাদের সৌরজগতের অন্যান্য গ্রহের ক্ষেত্রে এই পরিমাণ এতই ক্ষুদ্র হবে যে তা পর্যবেক্ষণে ধরা পড়ার কথা নয়।<sup><a href="#fn1" id="fnref1">১</a></sup>
+</p>
+
+<div class="passage">
+  <p class="en">Theory requires that this rotation should amount to 43 seconds of arc per century for the planet Mercury… astronomers have found that the theory of Newton does not suffice to calculate the observed motion of Mercury with an exactness corresponding to that of the delicacy of observation attainable at the present time.</p>
+  <p class="bn">তত্ত্ব দাবি করে — বুধ গ্রহের ক্ষেত্রে এই ঘূর্ণন হবে প্রতি শতাব্দীতে ৪৩ আর্ক-সেকেন্ড… জ্যোতির্বিদরা দেখেছেন, বর্তমান-যুগের পর্যবেক্ষণের সূক্ষ্মতায় বুধের গতি ব্যাখ্যা করার জন্য নিউটনের তত্ত্ব আর যথেষ্ট নয়।</p>
+</div>
+
+<p class="para-bangla">
+  বাস্তবে জ্যোতির্বিদরা দীর্ঘদিন ধরে জানতেন — অন্য সব গ্রহ বুধের উপর যে নাড়া দিচ্ছে, সেগুলোকে হিসেবে ধরে নেওয়ার পরও বুধের কক্ষপথের অনুসূর-গতির একটি অংশ ব্যাখ্যাহীন থেকে যাচ্ছে (Leverrier: ১৮৫৯; Newcomb: ১৮৯৫)। সেই অব্যাখ্যাত অতিরিক্ত গতির পরিমাণ — উপরে বলা +৪৩ আর্ক-সেকেন্ড প্রতি শতাব্দীর সঙ্গে কার্যত মিলে যায়; পর্যবেক্ষণ-ত্রুটি মাত্র কয়েক সেকেন্ডের ব্যবধান। সাধারণ আপেক্ষিকতা যে রাশিটি ঠিক উপর থেকে আকাশে ভাসিয়ে দিয়েছিল, পর্যবেক্ষণ সেটিই হাতে তুলে আনল।
+</p>
+
+<div class="simple-words">
+  <p>সহজ-কথায়: নিউটনের অঙ্কে বুধের কক্ষপথ একটা স্থির উপবৃত্ত হওয়ার কথা। বাস্তবে সেই উপবৃত্ত নিজেই ঘড়ির কাঁটার মতো অতি-ধীরে ঘুরছে — প্রতি শতাব্দীতে ৪৩ আর্ক-সেকেন্ড। নিউটন বুঝিয়ে উঠতে পারেননি; আপেক্ষিকতা ঠিক ৪৩ সেকেন্ডই দেয়। মিলে যাচ্ছে।</p>
+</div>
+
+<h3 class="section-head">(খ) মাধ্যাকর্ষণ-ক্ষেত্রে আলোর বিচ্যুতি (Deflection of Light by a Gravitational Field)</h3>
+
+<p class="para-bangla">
+  ২২-নম্বর অনুচ্ছেদেই বলা হয়েছে — সাধারণ আপেক্ষিকতা অনুসারে কোনও মাধ্যাকর্ষণ-ক্ষেত্রের ভেতর দিয়ে যাওয়ার সময় আলোক-রশ্মির পথ বেঁকে যাবে, ঠিক যেমনটা একই ক্ষেত্রের ভেতর দিয়ে নিক্ষিপ্ত কোনও বস্তুর পথ বেঁকে যায়। এই তত্ত্বের ফল — কোনও বিশাল জ্যোতিষ্কের গা ঘেঁষে যাওয়া আলোক-রশ্মি তার দিকে ঈষৎ বেঁকে যাবে বলে আশা করা যায়। সূর্যের কেন্দ্র থেকে Δ সূর্য-ব্যাসার্ধের দূরত্বে সূর্যের পাশ দিয়ে যাওয়া আলোক-রশ্মির ক্ষেত্রে এই <span class="term">বিচ্যুতি-কোণ <span class="en">(angle of deflection)</span></span> <em>a</em>-র মান হবে:
+</p>
+
+<div class="equation">a = 1.7″ / Δ &nbsp;&nbsp;(সূর্যের প্রান্তের জন্য, Δ = 1 ⇒ a ≈ 1.7 আর্ক-সেকেন্ড; তাত্ত্বিক মান 1.75″)</div>
+
+<p class="para-bangla">
+  উল্লেখ্য — তত্ত্ব অনুসারে এই বিচ্যুতির অর্ধেক আসে সূর্যের নিউটনীয় আকর্ষণ-ক্ষেত্র থেকে, আর বাকি অর্ধেক আসে সূর্যের কারণে স্থানের জ্যামিতিক রূপান্তর — অর্থাৎ স্থানের “<span class="term">বক্রতা <span class="en">(curvature)</span></span>” থেকে। এই ফলাফল পরীক্ষাযোগ্য — সূর্যের পূর্ণ-গ্রহণের সময় সূর্য-সংলগ্ন তারাদের ছবি তুলে। পূর্ণ-গ্রহণের জন্যই কেন অপেক্ষা করতে হয়, তার কারণ সরল: অন্য যে-কোনও সময়ে সূর্যের আলোয় বায়ুমণ্ডল এতটাই উজ্জ্বল থাকে যে সূর্যের চাকতির ঠিক পাশের তারাগুলো অদৃশ্য হয়ে যায়। প্রত্যাশিত প্রভাবটি সঙ্গে-দেওয়া চিত্র থেকেই স্পষ্ট: সূর্য (S) না থাকলে কার্যত অসীম-দূরের কোনও তারা পৃথিবী থেকে D₁ অভিমুখে দেখা যেত। কিন্তু সূর্যের কারণে আলোর বিচ্যুতির ফলে সেই একই তারা এখন D₂ অভিমুখে দেখা যাবে — অর্থাৎ সূর্যের কেন্দ্র থেকে কিছুটা বেশি দূরত্বে, তার আসল অবস্থানের তুলনায়।
+</p>
+
+<p class="para-bangla">
+  বাস্তবে এই প্রশ্নটিকে কীভাবে পরীক্ষা করা হয়, দেখি। সূর্য-গ্রহণের সময় সূর্যের আশেপাশের তারাগুলোর ছবি তোলা হয়। তারপর সেই একই তারাগুলোর আরেকটি ছবি তোলা হয় — কয়েক মাস আগে বা পরে — যখন সূর্য আকাশের অন্য কোনও অবস্থানে। তুলনামূলক ছবির সাপেক্ষে গ্রহণ-কালীন ছবিতে তারাদের অবস্থান ঈষৎ <em>ব্যাসার্ধবরাবর বাইরের দিকে</em> (সূর্য-কেন্দ্র থেকে দূরে) সরে থাকার কথা — এবং সেই সরণের পরিমাণ ঠিক <em>a</em>-র সমান।
+</p>
+
+<div class="passage">
+  <p class="en">Undaunted by the [first world] war and by difficulties of both a material and a psychological nature aroused by the war, these societies equipped two expeditions — to Sobral (Brazil), and to the island of Principe (West Africa) — and sent several of Britain's most celebrated astronomers (Eddington, Cottingham, Crommelin, Davidson), in order to obtain photographs of the solar eclipse of 29th May, 1919.</p>
+  <p class="bn">প্রথম বিশ্বযুদ্ধ এবং সেই যুদ্ধের জাগানো বস্তুগত ও মনস্তাত্ত্বিক — দু’রকম প্রতিকূলতাকে উপেক্ষা করে [ব্রিটিশ] রয়্যাল সোসাইটি ও রয়্যাল অ্যাস্ট্রনমিক্যাল সোসাইটি দু’টি অভিযান সাজিয়ে তুললেন — একটি ব্রাজিলের সোব্রাল-এ, অন্যটি পশ্চিম আফ্রিকার প্রিন্সিপে দ্বীপে — এবং ব্রিটেনের কয়েকজন খ্যাতনামা জ্যোতির্বিদকে (এডিংটন, কটিংহাম, ক্রমেলিন, ডেভিডসন) পাঠালেন, ১৯১৯ সালের ২৯ মে-র সূর্য-গ্রহণের ছবি তুলে আনার জন্য।</p>
+</div>
+
+<p class="para-bangla">
+  গ্রহণ-কালীন এবং তুলনামূলক ছবির মধ্যে যে আপেক্ষিক বিচ্যুতি প্রত্যাশিত ছিল, তা মিলিমিটারের শতাংশের কয়েক ভাগ মাত্র। কাজেই ছবিগুলো তোলা ও পরে মাপজোক করার প্রতিটি ধাপে অসামান্য নিখুঁততা দরকার ছিল। মাপের ফলাফল তত্ত্বকে সম্পূর্ণ সন্তোষজনকভাবে নিশ্চিত করল। পর্যবেক্ষিত ও হিসাব-করা বিচ্যুতির আয়তাকার উপাংশগুলো (আর্ক-সেকেন্ডে) নিচের ফলাফল-তালিকায় তুলে ধরা হয়েছে।
+</p>
+
+<div class="simple-words">
+  <p>সহজ-কথায়: সাধারণ সময়ে সূর্যের কাছের তারা দেখা যায় না — সূর্যের আলো বড্ড উজ্জ্বল। কেবল পূর্ণ-গ্রহণে সেই তারাগুলো ক্ষণিকের জন্য চোখে পড়ে। এডিংটনের দল ১৯১৯-এ সেই সুযোগেই ছবি তুলেছিল, এবং ছবিতে তারাগুলো সূর্য-কেন্দ্র থেকে ঠিক ১.৭ আর্ক-সেকেন্ড দূরে সরে গিয়েছিল — আইনস্টাইন যা আগেই কাগজে লিখে দিয়েছিলেন।</p>
+</div>
+
+<h3 class="section-head">(গ) বর্ণালি-রেখার লাল-প্রান্তে সরণ (Displacement of Spectral Lines Towards the Red)</h3>
+
+<p class="para-bangla">
+  ২৩-নম্বর অনুচ্ছেদে দেখানো হয়েছে — কোনও গ্যালিলীয় ব্যবস্থা K-র সাপেক্ষে ঘূর্ণনরত আরেক ব্যবস্থা K₁-এ, একই গঠনের ঘড়িগুলো যদি K₁-এর সাপেক্ষে স্থির ধরা হয়, তবে সেই ঘড়িগুলোর গতি তাদের অবস্থানের ওপর নির্ভর করে। এবার আমরা এই নির্ভরতাকে পরিমাণে দেখব। চাকতির কেন্দ্র থেকে <em>r</em> দূরত্বে অবস্থিত একটি ঘড়ির K-সাপেক্ষ বেগ হবে V = ωr — যেখানে ω হলো K-র সাপেক্ষে চাকতি K₁-এর কৌণিক বেগ। ঘড়িটি স্থির অবস্থায় K-র সাপেক্ষে একক-সময়ে ν₀ বার টিক করলে, যখন সেটি V বেগে চলছে কিন্তু চাকতির সাপেক্ষে স্থির — তখন ১২-নম্বর অনুচ্ছেদ অনুসারে তার ‘গতি’ ν এমন হবে যে আনুমানিক সম্পর্কে দাঁড়ায় ν ≈ ν₀ (1 − V²/2c²)। এই রাশিটিকে আরেকভাবেও লেখা যায়। চাকতির কেন্দ্র ও ঘড়ির অবস্থানের মধ্যে <span class="term">কেন্দ্রাতিগ-বলের <span class="en">(centrifugal force)</span></span> বিভব-পার্থক্যকে যদি Φ ধরি — অর্থাৎ ঘড়ির অবস্থান থেকে কেন্দ্রে কোনও একক-ভরকে কেন্দ্রাতিগ-বলের বিরুদ্ধে নিয়ে যেতে যে কাজটি ঋণাত্মকভাবে লাগে — তবে V²/2 = −Φ, এবং সেই থেকে:
+</p>
+
+<div class="equation">ν = ν₀ (1 + Φ/c²) &nbsp;⇒&nbsp; Δν / ν = Φ / c²</div>
+
+<p class="para-bangla">
+  এই রাশি বলছে — একই গঠনের দু’টি ঘড়ি যদি চাকতির কেন্দ্র থেকে দুই ভিন্ন দূরত্বে রাখা থাকে, তবে তারা দুই ভিন্ন গতিতে চলবে। চাকতির সঙ্গে ঘুরন্ত কোনও পর্যবেক্ষকের দিক থেকেও এই ফল সমান-সত্য। কিন্তু সেই ঘুরন্ত পর্যবেক্ষকের কাছে চাকতিটি Φ-বিভবের একটি মাধ্যাকর্ষণ-ক্ষেত্রের ভেতর — অর্থাৎ আমরা যা পেলাম, তা মাধ্যাকর্ষণ-ক্ষেত্রের জন্যই সাধারণভাবে সত্য। আরও এক ধাপ এগিয়ে — বর্ণালি-রেখা নির্গত করছে যে পরমাণু, তাকেও আমরা ঘড়ি হিসেবে দেখতে পারি; তাই দাবিটি দাঁড়ায় এরকম:
+</p>
+
+<div class="passage">
+  <p class="en">An atom absorbs or emits light of a frequency which is dependent on the potential of the gravitational field in which it is situated.</p>
+  <p class="bn">কোনও পরমাণু যে কম্পাঙ্কের আলো শোষণ বা নির্গমন করে, তা সেই পরমাণু যে মাধ্যাকর্ষণ-ক্ষেত্রের বিভবে রয়েছে — তার ওপর নির্ভরশীল।</p>
+</div>
+
+<p class="para-bangla">
+  ফলে কোনও জ্যোতিষ্কের পৃষ্ঠে অবস্থিত পরমাণুর কম্পাঙ্ক একই মৌলের কিন্তু মুক্ত-অবকাশে (বা ছোট কোনও জ্যোতিষ্কের পৃষ্ঠে) থাকা পরমাণুর কম্পাঙ্ক থেকে কিছুটা কম হবে। নিউটনীয় হিসাবে Φ = −K(M/r), যেখানে K নিউটনের মাধ্যাকর্ষণ-ধ্রুবক ও M জ্যোতিষ্কের ভর। অতএব তারার পৃষ্ঠে উৎপন্ন বর্ণালি-রেখাগুলো — পৃথিবীর পৃষ্ঠে উৎপন্ন একই মৌলের বর্ণালি-রেখার তুলনায় — লাল-প্রান্তে সরে যাওয়ার কথা; এই সরণের পরিমাণ ঠিক Δν/ν = Φ/c² সূত্র থেকে আসে। সূর্যের ক্ষেত্রে তত্ত্ব যে লাল-প্রান্তের সরণ ভবিষ্যদ্বাণী করে, তা তরঙ্গদৈর্ঘ্যের প্রায় <em>দুই ভাগের এক-দশ-লক্ষাংশ</em> (≈ 2 × 10⁻⁶)। তারাদের ক্ষেত্রে নির্ভরযোগ্য হিসাব করা সম্ভব নয়, কারণ সাধারণত ভর M বা ব্যাসার্ধ r — কোনোটিই জানা থাকে না।
+</p>
+
+<p class="para-bangla">
+  এই প্রভাবটি আদৌ আছে কি না, তা এখনো এক খোলা প্রশ্ন; বর্তমান সময়ে (১৯২০) জ্যোতির্বিদরা পূর্ণ উদ্যমে এর সমাধানের পথে কাজ করছেন। সূর্যের ক্ষেত্রে প্রভাবটি এতই ক্ষুদ্র যে এর অস্তিত্ব সম্পর্কে কোনও দৃঢ় মত গড়া কঠিন। গ্রেবে ও বাখেম (বন) নিজেদের পরিমাপ এবং সায়ানোজেন-ব্যান্ডের ওপর এভারশেড ও শোয়ার্ৎসশিল্ডের পরিমাপ মিলিয়ে এই প্রভাবের অস্তিত্বকে প্রায়-সংশয়াতীত করে তুলেছেন; অন্যদিকে সেন্ট জন প্রমুখ গবেষক তাঁদের পরিমাপের ভিত্তিতে বিপরীত মতের দিকে ঝুঁকেছেন। স্থির-তারাদের ওপর পরিসংখ্যানিক বিশ্লেষণে বর্ণালি-রেখার গড় সরণ স্পষ্টতই কম-প্রতিসারী প্রান্তের দিকে দেখা গেছে; কিন্তু এই সরণ সত্যিই মাধ্যাকর্ষণজনিত কিনা — তা চূড়ান্তভাবে স্থির করার মতো উপাত্ত এখনো হাতে নেই। এ-বিষয়ে যাবতীয় পর্যবেক্ষণের ফলাফল ই. ফ্রয়ন্ডলিশ-এর একটি প্রবন্ধে — “Zur Prüfung der allgemeinen Relativitäts-Theorie” (Die Naturwissenschaften, 1919, No. 35, p. 520, Julius Springer, Berlin) — গুছিয়ে আলোচিত হয়েছে।
+</p>
+
+<div class="passage">
+  <p class="en">If the displacement of spectral lines towards the red by the gravitational potential does not exist, then the general theory of relativity will be untenable. On the other hand, if the cause of the displacement of spectral lines be definitely traced to the gravitational potential, then the study of this displacement will furnish us with important information as to the mass of the heavenly bodies.</p>
+  <p class="bn">মাধ্যাকর্ষীয় বিভবের কারণে বর্ণালি-রেখার লাল-প্রান্তে সরণ যদি না থাকে, তবে সাধারণ আপেক্ষিকতা-তত্ত্ব আর টিকবে না। অন্যদিকে এই সরণের কারণ যদি নিশ্চিতভাবে মাধ্যাকর্ষীয় বিভবেই পাওয়া যায়, তবে এই সরণের অধ্যয়নই আমাদের জ্যোতিষ্কদের ভর সম্পর্কে গুরুত্বপূর্ণ তথ্য জুগিয়ে দেবে।<sup><a href="#fnA" id="fnrefA">২</a></sup></p>
+</div>
+
+<div class="simple-words">
+  <p>সহজ-কথায়: ভারী তারার পৃষ্ঠ থেকে আসা আলোয় ঘড়ির টিক ধীরে চলে — তাই সেই আলোর কম্পাঙ্ক কমে যায়, আর তরঙ্গদৈর্ঘ্য বেড়ে যায়। বর্ণালিতে রেখাগুলো লাল-প্রান্তের দিকে সরে। সূর্যের বেলায় সরণ এতই ক্ষুদ্র যে ১৯২০-তে আইনস্টাইন এ নিয়ে দ্বিধায় ছিলেন; কিন্তু পরে অ্যাডামস (১৯২৪) সিরিয়াস B-র ঘন সহচরে এই প্রভাব হাতেনাতে দেখালেন — সূর্যের প্রায় ত্রিশ গুণ বড়।</p>
+</div>
+
+<div class="takeaway">
+  <p>সাধারণ আপেক্ষিকতা তিনটি কঠিন পরীক্ষায় উত্তীর্ণ হয়েছে — <em>(১)</em> বুধের অনুসূর-গতির প্রতি শতাব্দীতে ৪৩ আর্ক-সেকেন্ডের অব্যাখ্যাত অগ্রগতি; <em>(২)</em> সূর্যের পাশ দিয়ে যাওয়া আলোর ১.৭ আর্ক-সেকেন্ড বিচ্যুতি (এডিংটনের ১৯১৯-এর গ্রহণ-অভিযানে যাচাই); <em>(৩)</em> ভারী জ্যোতিষ্কের পৃষ্ঠ থেকে আসা বর্ণালি-রেখার <span class="term">মাধ্যাকর্ষীয় লাল-সরণ <span class="en">(gravitational redshift)</span></span> (অ্যাডামস ১৯২৪, সিরিয়াস B)।</p>
+  <p class="en-restate">Three classical tests confirm general relativity — Mercury's perihelion advance of 43″/century, the 1.7″ deflection of starlight grazing the sun verified by Eddington (1919), and the gravitational redshift of spectral lines from massive bodies confirmed by Adams (1924) on Sirius B.</p>
+</div>
+
+<div class="chapter-end-mark">⁂</div>
+
+<div class="footnotes">
+  <h3>টীকা</h3>
+  <ol>
+    <li id="fn1">বিশেষ করে কারণ পরবর্তী গ্রহ শুক্রের কক্ষপথ প্রায়-নিখুঁত বৃত্ত, যা অনুসূর-বিন্দুটিকে নির্ভুলভাবে চিহ্নিত করা আরও কঠিন করে তোলে। <a href="#fnref1" aria-label="ফিরে যান">↩</a></li>
+    <li id="fnA">[অনুবাদকের সংযোজন] মাধ্যাকর্ষীয় বিভবের কারণে বর্ণালি-রেখার লাল-প্রান্তে সরণ ১৯২৪ সালে অ্যাডামস নিশ্চিতভাবে প্রতিষ্ঠা করেন — সিরিয়াস-এর ঘন সহচর (সিরিয়াস B)-এর উপর পর্যবেক্ষণ চালিয়ে; এই তারার ক্ষেত্রে প্রভাবটি সূর্যের তুলনায় প্রায় ত্রিশ গুণ বড়। — R.W.L., অনুবাদক। <a href="#fnrefA" aria-label="ফিরে যান">↩</a></li>
+  </ol>
+</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="app2_minkowski-four-dim.html">← অধ্যায় II</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="app4_structure-of-space.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— পরিশিষ্ট III —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['app3_experimental-confirmation'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>

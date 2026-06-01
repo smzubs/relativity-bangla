@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>জড় ও মাধ্যাকর্ষীয় ভরের সমতা — আইনস্টাইনের আপেক্ষিকতা</title>
+  <meta name="description" content="অধ্যায় ২০ — The Equality of Inertial and Gravitational Mass as an Argument for the General Postulate of Relativity · বাংলা পাঠ-সঙ্গী।">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<button class="menu-toggle" aria-label="মেনু" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+<div class="progress-bar" id="readingProgress"></div>
+
+<nav class="sidebar" id="sidebar">
+<div class="book-info">
+  <div class="book-icon">⚛️</div>
+  <h2>আপেক্ষিকতা</h2>
+  <p class="book-author">Albert Einstein · 1916</p>
+</div>
+<div class="sidebar-label">সূচিপত্র</div>
+<ul class="chapter-list">
+  <li><a href="ch00_preface.html"><span class="chnum">—</span><span>ভূমিকা</span></a></li>
+  <li class="part-heading">প্রথম ভাগ · বিশেষ আপেক্ষিকতা</li>
+  <li><a href="ch01_geometrical-propositions.html"><span class="chnum">১</span><span>জ্যামিতিক প্রস্তাবনার ভৌত অর্থ</span></a></li>
+  <li><a href="ch02_coordinate-system.html"><span class="chnum">২</span><span>স্থানাঙ্ক পদ্ধতি</span></a></li>
+  <li><a href="ch03_space-time-classical.html"><span class="chnum">৩</span><span>ক্লাসিক্যাল বলবিদ্যায় স্থান-কাল</span></a></li>
+  <li><a href="ch04_galileian-system.html"><span class="chnum">৪</span><span>গ্যালিলীয় স্থানাঙ্ক ব্যবস্থা</span></a></li>
+  <li><a href="ch05_principle-of-relativity.html"><span class="chnum">৫</span><span>আপেক্ষিকতার নীতি — সংকীর্ণ অর্থে</span></a></li>
+  <li><a href="ch06_addition-of-velocities-classical.html"><span class="chnum">৬</span><span>ক্লাসিক্যাল বলবিদ্যায় বেগের যোগ</span></a></li>
+  <li><a href="ch07_light-incompatibility.html"><span class="chnum">৭</span><span>আলোর সঞ্চারণের নিয়মের আপাত-অসঙ্গতি</span></a></li>
+  <li><a href="ch08_time-in-physics.html"><span class="chnum">৮</span><span>পদার্থবিদ্যায় ‘সময়’</span></a></li>
+  <li><a href="ch09_relativity-of-simultaneity.html"><span class="chnum">৯</span><span>একসঙ্গে ঘটার আপেক্ষিকতা</span></a></li>
+  <li><a href="ch10_relativity-of-distance.html"><span class="chnum">১০</span><span>দূরত্বের আপেক্ষিকতা</span></a></li>
+  <li><a href="ch11_lorentz-transformation.html"><span class="chnum">১১</span><span>লরেন্‌ৎস রূপান্তর</span></a></li>
+  <li><a href="ch12_measuring-rods-clocks.html"><span class="chnum">১২</span><span>চলন্ত দণ্ড ও ঘড়ির আচরণ</span></a></li>
+  <li><a href="ch13_fizeau.html"><span class="chnum">১৩</span><span>বেগের যোগ — ফিজোর পরীক্ষা</span></a></li>
+  <li><a href="ch14_heuristic-value.html"><span class="chnum">১৪</span><span>তত্ত্বের হিউরিস্টিক মূল্য</span></a></li>
+  <li><a href="ch15_general-results.html"><span class="chnum">১৫</span><span>তত্ত্বের সাধারণ ফলাফল</span></a></li>
+  <li><a href="ch16_experience-special.html"><span class="chnum">১৬</span><span>অভিজ্ঞতা ও বিশেষ আপেক্ষিকতা</span></a></li>
+  <li><a href="ch17_minkowski-space.html"><span class="chnum">১৭</span><span>মিনকভস্কির চারমাত্রিক জগৎ</span></a></li>
+  <li class="part-heading">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</li>
+  <li><a href="ch18_special-general-principle.html"><span class="chnum">১৮</span><span>বিশেষ ও সাধারণ আপেক্ষিকতার নীতি</span></a></li>
+  <li><a href="ch19_gravitational-field.html"><span class="chnum">১৯</span><span>মাধ্যাকর্ষণ ক্ষেত্র</span></a></li>
+  <li><a class="active" href="ch20_equivalence-of-mass.html"><span class="chnum">২০</span><span>জড় ও মাধ্যাকর্ষীয় ভরের সমতা</span></a></li>
+  <li><a href="ch21_classical-unsatisfactory.html"><span class="chnum">২১</span><span>ক্লাসিক্যাল বলবিদ্যার অসঙ্গতি</span></a></li>
+  <li><a href="ch22_inferences-from-general.html"><span class="chnum">২২</span><span>সাধারণ নীতির কিছু পরিণাম</span></a></li>
+  <li><a href="ch23_rotating-body.html"><span class="chnum">২৩</span><span>ঘূর্ণমান দেহে ঘড়ি ও দণ্ড</span></a></li>
+  <li><a href="ch24_non-euclidean.html"><span class="chnum">২৪</span><span>ইউক্লিডীয় ও অ-ইউক্লিডীয় কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch25_gaussian-coordinates.html"><span class="chnum">২৫</span><span>গসীয় স্থানাঙ্ক</span></a></li>
+  <li><a href="ch26_special-as-euclidean.html"><span class="chnum">২৬</span><span>বিশেষ আপেক্ষিকতার স্থান-কাল কন্টিনিউয়াম</span></a></li>
+  <li><a href="ch27_general-not-euclidean.html"><span class="chnum">২৭</span><span>সাধারণ আপেক্ষিকতার স্থান-কাল — অ-ইউক্লিডীয়</span></a></li>
+  <li><a href="ch28_exact-formulation.html"><span class="chnum">২৮</span><span>সাধারণ আপেক্ষিকতার নীতির সঠিক রূপ</span></a></li>
+  <li><a href="ch29_solution-gravitation.html"><span class="chnum">২৯</span><span>মাধ্যাকর্ষণ সমস্যার সমাধান</span></a></li>
+  <li class="part-heading">তৃতীয় ভাগ · মহাবিশ্বের ভাবনা</li>
+  <li><a href="ch30_cosmological-newton.html"><span class="chnum">৩০</span><span>নিউটনীয় তত্ত্বে মহাজাগতিক অসুবিধা</span></a></li>
+  <li><a href="ch31_finite-unbounded.html"><span class="chnum">৩১</span><span>সসীম অথচ অসীম মহাবিশ্ব</span></a></li>
+  <li><a href="ch32_structure-of-space.html"><span class="chnum">৩২</span><span>আপেক্ষিকতার আলোকে মহাবিশ্বের গঠন</span></a></li>
+  <li class="part-heading">পরিশিষ্ট</li>
+  <li><a href="app1_lorentz-derivation.html"><span class="chnum">I</span><span>লরেন্‌ৎস রূপান্তরের সরল ব্যুৎপত্তি</span></a></li>
+  <li><a href="app2_minkowski-four-dim.html"><span class="chnum">II</span><span>মিনকভস্কির চারমাত্রিক জগৎ (“World”)</span></a></li>
+  <li><a href="app3_experimental-confirmation.html"><span class="chnum">III</span><span>সাধারণ আপেক্ষিকতার পরীক্ষামূলক সমর্থন</span></a></li>
+  <li><a href="app4_structure-of-space.html"><span class="chnum">IV</span><span>আপেক্ষিকতা অনুসারে স্থানের গঠন</span></a></li>
+</ul>
+<div class="reading-stats">
+  <div class="stat-row"><span>অধ্যায়</span><b>৩৭ / ৩৭</b></div>
+  <div class="stat-row"><span>মাধ্যম</span><b>বাংলা</b></div>
+</div>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="running-header">
+      <span class="rh-left">আপেক্ষিকতা · A. Einstein</span>
+      <span class="rh-right">Part II · §20</span>
+    </div>
+
+    <header class="chapter-header">
+      <div class="part-label">দ্বিতীয় ভাগ · সাধারণ আপেক্ষিকতা</div>
+      <div class="chapter-number-glyph">XX</div>
+      <h1 class="chapter-title">জড় ও মাধ্যাকর্ষীয় ভরের সমতা</h1>
+      <p class="chapter-title-en">The Equality of Inertial and Gravitational Mass as an Argument for the General Postulate of Relativity</p>
+      <div class="chapter-meta">
+        <span>আনুমানিক ৪ মিনিট</span>
+        <span>·</span>
+        <span>মাঝারি</span>
+        <span>·</span>
+        <span>পাঠ-সঙ্গী</span>
+      </div>
+      <div class="ornamental-divider">✦ ✦ ✦</div>
+    </header>
+
+    <article class="chapter-body">
+      <p class="para-bangla">
+        বিশেষ আপেক্ষিকতা যেখানে থেমেছিল, সাধারণ আপেক্ষিকতা সেখান থেকেই শুরু। আগের অধ্যায়ে আইনস্টাইন দেখিয়েছেন — কেবল <em>সমান-সঞ্চারণে</em> চলমান <span class="term">নির্দেশ-বস্তু <span class="en">(reference-body)</span></span>-গুলোর সাপেক্ষে নয়, <em>যেকোনও</em> অবস্থায় চলা নির্দেশ-বস্তুর সাপেক্ষেও প্রকৃতির সূত্রগুলো একই রকম হওয়া উচিত। সেই দাবিটি কেন যৌক্তিক, তা এই অধ্যায়ে এক চমৎকার চিন্তা-পরীক্ষার মাধ্যমে ফুটিয়ে তোলেন তিনি। সেই পরীক্ষার কেন্দ্রবিন্দু — <span class="term">জড় ভর <span class="en">(inertial mass)</span></span> ও <span class="term">মাধ্যাকর্ষীয় ভরের <span class="en">(gravitational mass)</span></span> সমতা।
+      </p>
+
+      <p class="para-bangla">
+        কল্পনা করুন মহাশূন্যের এমন একটি অংশ — তারা থেকে, গ্রহ থেকে, ধর্তব্য কোনও ভর থেকে এতদূরে যে সেখানে কার্যত গ্যালিলেওর জড়তার নিয়মই প্রবল। এই অঞ্চলে এমন একটি <span class="term">গ্যালিলীয় ব্যবস্থা <span class="en">(Galileian system)</span></span> বেছে নেওয়া যায়, যার সাপেক্ষে স্থির বিন্দু স্থির থাকে এবং চলমান বিন্দু চিরকাল সরলরেখায় সমান বেগে চলতে থাকে। নির্দেশ-বস্তু হিসেবে এবার ভাবুন একটি বিশাল সিন্দুক — ঘরের মতো প্রশস্ত, এর ভেতরে এক পর্যবেক্ষক, হাতে বৈজ্ঞানিক যন্ত্রপাতি।
+      </p>
+
+      <div class="passage">
+        <p class="en">We imagine a large portion of empty space, so far removed from stars and other appreciable masses, that we have before us approximately the conditions required by the fundamental law of Galilei. … As reference-body let us imagine a spacious chest resembling a room with an observer inside who is equipped with apparatus. Gravitation naturally does not exist for this observer. He must fasten himself with strings to the floor, otherwise the slightest impact against the floor will cause him to rise slowly towards the ceiling of the room.</p>
+        <p class="bn">কল্পনা করি মহাশূন্যের এক বিশাল অংশ — তারা ও অন্যান্য ধর্তব্য ভর থেকে এতটাই দূরে যে এখানে প্রায় গ্যালিলেওর মৌলিক নিয়মের শর্তগুলোই বিরাজমান। নির্দেশ-বস্তু হিসেবে ভাবি একটি প্রশস্ত সিন্দুক — ঘরের মতো বড়, এর ভেতরে এক পর্যবেক্ষক, হাতে যন্ত্রপাতি। এই পর্যবেক্ষকের জন্য মাধ্যাকর্ষণ স্বভাবতই অনুপস্থিত। তাঁকে দড়ি দিয়ে নিজেকে মেঝের সঙ্গে বেঁধে রাখতে হবে — না হলে মেঝেতে সামান্য এক ধাক্কাও তাঁকে ধীরে ধীরে সিন্দুকের ছাদের দিকে ভাসিয়ে নিয়ে যাবে।</p>
+      </div>
+
+      <p class="para-bangla">
+        এবার এই সিন্দুকের ঢাকনার মাঝখানে — বাইরের দিকে — একটি হুক লাগানো হলো, তাতে বাঁধা হলো একটি দড়ি। কোনও এক ‘সত্তা’ (এই সত্তা কেমন তা আমাদের কাছে মুখ্য নয়) সেই দড়ি ধরে অবিচল বল প্রয়োগ করে টানতে থাকল। ফলে সিন্দুকটি — সঙ্গে পর্যবেক্ষকসহ — সমভাবে ত্বরিত হয়ে “উপরের দিকে” উঠতে শুরু করল। সময়ের সঙ্গে সঙ্গে তাদের বেগ অভাবনীয় মানে পৌঁছাবে — যদি আমরা এই দৃশ্যটি অন্য একটি নির্দেশ-বস্তু থেকে দেখি, যেটি দড়ি দিয়ে টানা হচ্ছে না।
+      </p>
+
+      <div class="passage">
+        <p class="en">To the middle of the lid of the chest is fixed externally a hook with rope attached, and now a “being” (what kind of a being is immaterial to us) begins pulling at this with a constant force. The chest together with the observer then begin to move “upwards” with a uniformly accelerated motion.</p>
+        <p class="bn">সিন্দুকের ঢাকনার মাঝখানে বাইরে বসানো এক হুকে দড়ি বাঁধা; এবার এক ‘সত্তা’ (কেমন সত্তা সে-প্রশ্ন এখানে অপ্রাসঙ্গিক) সেই দড়িতে অবিচল বল প্রয়োগ করে টান দিতে থাকল। ফলে সিন্দুক ও তার ভেতরের পর্যবেক্ষক একসঙ্গে সমভাবে ত্বরিত হয়ে “উপরের দিকে” চলতে শুরু করল।</p>
+      </div>
+
+      <p class="para-bangla">
+        কিন্তু সিন্দুকের ভেতরের মানুষটি এই গোটা ব্যাপারটিকে কীভাবে দেখছেন? সিন্দুকের ত্বরণ তাঁর কাছে পৌঁছে যাচ্ছে মেঝের প্রতিক্রিয়া হিসেবে। অর্থাৎ মেঝে নিচ থেকে তাঁর পায়ের তলায় চাপ দিচ্ছে — সেই চাপ পায়ের উপর না নিলে তিনি লম্বা হয়ে মেঝেতে শুয়ে পড়বেন। ফলে তিনি ঠিক সেইভাবেই সিন্দুকের মেঝেতে দাঁড়িয়ে আছেন, যেমন আমরা পৃথিবীর কোনও ঘরের মেঝেতে দাঁড়িয়ে থাকি। হাতে ধরা একটি বস্তু তিনি ছেড়ে দিলে — সিন্দুকের ত্বরণ আর সেই বস্তুতে সঞ্চারিত হবে না; ফলে বস্তুটি ত্বরিত আপেক্ষিক গতিতে মেঝের দিকে নেমে আসবে। আরও লক্ষ করলে তিনি দেখবেন — যে বস্তুই ব্যবহার করুন না কেন, মেঝের দিকে নেমে আসার ত্বরণ সর্বদা এক এবং সমান।
+      </p>
+
+      <div class="simple-words">
+        <p>মহাশূন্যের ভেসে-থাকা সিন্দুকটি যখন উপরের দিকে ত্বরিত হয়, ভেতরের মানুষটি কিছুই “টান” বোধ করেন না। বরং অনুভব করেন — মেঝে তাঁর পায়ের তলায় চাপ দিচ্ছে। কারণ মেঝে তাঁর সঙ্গে উপরে উঠছে, আর তাঁকেও উপরে ওঠাতে হলে পায়ের ভেতর দিয়ে শরীরে এই ত্বরণটি পৌঁছাতে হবে। পৃথিবীতে দাঁড়িয়ে আমরাও ঠিক একই অনুভূতি পাই — মেঝে নিচ থেকে আমাদের পা ঠেলে রাখছে। তফাৎ ধরার কোনও উপায় তাঁর হাতে নেই।</p>
+      </div>
+
+      <p class="para-bangla">
+        আগের অধ্যায়ে <span class="term">মাধ্যাকর্ষণ ক্ষেত্র <span class="en">(gravitational field)</span></span> সম্পর্কে যা আলোচনা হয়েছিল তার উপর ভর করে সিন্দুকের ভেতরের মানুষটি স্বাভাবিক সিদ্ধান্তে পৌঁছাবেন — তিনি ও তাঁর সিন্দুক রয়েছেন এক সময়-নিরপেক্ষ স্থির মাধ্যাকর্ষণ ক্ষেত্রের মধ্যে। মুহূর্তের জন্য তিনি অবশ্য খটকা খাবেন — এই ক্ষেত্রে সিন্দুক নিজে পড়ছে না কেন? কিন্তু পরক্ষণেই ঢাকনার মাঝখানে আঁটা হুক ও তাতে বাঁধা দড়িটি তাঁর চোখে পড়বে; তখন তিনি স্বচ্ছন্দে সিদ্ধান্ত নেবেন — সিন্দুকটি ওই মাধ্যাকর্ষণ ক্ষেত্রের মধ্যে দড়ি দিয়ে ঝোলানো অবস্থায় স্থির।
+      </p>
+
+      <p class="para-bangla">
+        এই লোকটির ব্যাখ্যায় কি আমরা মুচকি হাসব? বলব, তিনি ভুল ভাবছেন? আইনস্টাইন বলছেন — তা যদি যুক্তিসঙ্গত থাকতে চাই, তবে এই হাসি অনুচিত। বরং আমাদের মেনে নিতেই হবে — তাঁর এই বোঝার ধরন না যুক্তিকে অস্বীকার করে, না জানা যান্ত্রিক সূত্রকে। যদিও সিন্দুকটি প্রথমে নির্বাচিত গ্যালিলীয় কাঠামোর সাপেক্ষে ত্বরিত হয়ে চলেছে, তবু একে স্থির হিসেবে দেখা চলে। এতেই আপেক্ষিকতার নীতিকে সম্প্রসারিত করার এক জোরালো কারণ মেলে — এবার <span class="term">ত্বরিত নির্দেশ-বস্তুও <span class="en">(accelerated reference-body)</span></span> এই নীতির আওতায় আনা যাবে, এবং এতে সাধারণীকৃত আপেক্ষিকতার পক্ষে এক শক্তিশালী যুক্তি আমাদের হাতে এসে পড়বে।
+      </p>
+
+      <div class="simple-words">
+        <p>‘সমতা-নীতি’ আসলে এই — বদ্ধ ঘরের ভেতর বসে মানুষটি যত পরীক্ষাই করুন না কেন, তিনি কখনোই বলতে পারবেন না, তিনি কি আসলে পৃথিবীর মতো এক মাধ্যাকর্ষণ ক্ষেত্রে আছেন, না কি মহাশূন্যে দড়ি দিয়ে উপরের দিকে টানা একটি সিন্দুকের মধ্যে আছেন। দু’টি অভিজ্ঞতা একদম এক, প্রতিটি ছোট্ট পরীক্ষাতেও। অতএব প্রকৃতির চোখেও এ-দু’টি অবস্থা আলাদা নয় — আলাদা ভাবার কোনও ভৌত ভিত্তিই নেই।</p>
+      </div>
+
+      <p class="para-bangla">
+        তবে এই ব্যাখ্যা যে সম্ভব হলো — তার ভিত্তি একটিই মৌলিক বৈশিষ্ট্য: মাধ্যাকর্ষণ ক্ষেত্র সব বস্তুকে এক ও অভিন্ন ত্বরণ দেয়। অর্থাৎ একই কথা — জড় ভর ও মাধ্যাকর্ষীয় ভর সমান। যদি এই প্রাকৃতিক সূত্রটি না থাকত, ত্বরিত সিন্দুকের ভেতরের মানুষটি আশপাশের বস্তুর আচরণকে মাধ্যাকর্ষণ ক্ষেত্রের অনুমান দিয়ে ব্যাখ্যা করতে পারতেন না; অভিজ্ঞতার ভিত্তিতে নিজের নির্দেশ-বস্তুকে “স্থির” বলেও দাবি করতে পারতেন না।
+      </p>
+
+      <p class="para-bangla">
+        এবার ধরুন, সিন্দুকের ভেতরের মানুষটি ঢাকনার ভেতর দিকটায় একটি দড়ি বাঁধলেন এবং দড়ির খোলা প্রান্তে একটি বস্তু ঝোলালেন। ফল হবে — দড়িটি টান-টান হয়ে “উল্লম্বভাবে” নিচের দিকে ঝুলবে। এই টানের কারণ কী, জিজ্ঞাসা করলে সিন্দুকের লোকটি বলবেন: “ঝোলানো বস্তুটি মাধ্যাকর্ষণ ক্ষেত্রে নিম্নমুখী একটি বল অনুভব করছে; দড়ির টান সেই বলকে নিষ্ক্রিয় করছে। দড়ির টানের পরিমাণ ঠিক করে দেয় ঝোলানো বস্তুটির <em>মাধ্যাকর্ষীয় ভর</em>।” অন্যদিকে, মহাশূন্যে অবাধে ভাসমান এক পর্যবেক্ষক একই ঘটনাকে অন্যভাবে দেখবেন: “দড়িটিকে বাধ্য হয়ে সিন্দুকের ত্বরিত গতিতে শামিল হতে হচ্ছে; এবং সে এই গতি ঝোলানো বস্তুটিতে পৌঁছে দিচ্ছে। বস্তুটিকে ঠিক ওই ত্বরণ দিতে যতটা টান লাগে, ঠিক ততটাই টান দড়িতে আছে। টানের পরিমাণ ঠিক করে দেয় বস্তুটির <em>জড় ভর</em>।”
+      </p>
+
+      <div class="passage">
+        <p class="en">Guided by this example, we see that our extension of the principle of relativity implies the necessity of the law of the equality of inertial and gravitational mass. Thus we have obtained a physical interpretation of this law.</p>
+        <p class="bn">এই উদাহরণের আলোয় আমরা দেখি — আপেক্ষিকতার নীতির এই সম্প্রসারণ স্বয়ংক্রিয়ভাবেই দাবি করে জড় ভর ও মাধ্যাকর্ষীয় ভরের সমতার নিয়মটিকে। ফলে এতদিন কেবল-পর্যবেক্ষণে জানা এই সূত্রটির এক ভৌত ব্যাখ্যাও আমরা পেলাম।</p>
+      </div>
+
+      <p class="para-bangla">
+        ত্বরিত সিন্দুকের এই চিন্তা-পরীক্ষা থেকে এটুকু পরিষ্কার — সাধারণ আপেক্ষিকতা মাধ্যাকর্ষণের সূত্র সম্পর্কেও গুরুত্বপূর্ণ ফল উপহার দিতে বাধ্য। আসলে আপেক্ষিকতার সাধারণ ধারণাটিকে নিয়মিতভাবে অনুসরণ করেই মাধ্যাকর্ষণ ক্ষেত্রের সূত্রগুলো পাওয়া গেছে। তবে আগেই একটি ভুল-বোঝাবুঝি থেকে পাঠককে সতর্ক করে দেওয়া দরকার। সিন্দুকের ভেতরের মানুষটির জন্য একটি মাধ্যাকর্ষণ ক্ষেত্র আছে — অথচ আমরা যে প্রথম স্থানাঙ্ক ব্যবস্থাটি বেছেছিলাম তার সাপেক্ষে এমন কোনও ক্ষেত্র নেই। কেউ হয়তো এ-থেকে ধরে নিতে পারেন, মাধ্যাকর্ষণ ক্ষেত্র সবসময় কেবল একটি আপাত-ক্ষেত্র, কোনও না কোনও নির্দেশ-বস্তু বেছে নিলেই সে অদৃশ্য করে দেওয়া যায়। এ-কথা সব মাধ্যাকর্ষণ ক্ষেত্রের জন্য সত্য নয় — সত্য কেবল খুব বিশেষ আকৃতির ক্ষেত্রগুলোর জন্য। উদাহরণ — পৃথিবীর সম্পূর্ণ মাধ্যাকর্ষণ ক্ষেত্রকে এমন কোনও নির্দেশ-বস্তু বেছে অদৃশ্য করে দেওয়া সম্ভব নয়।
+      </p>
+
+      <p class="para-bangla">
+        এই দৃষ্টিভঙ্গি হাতে এলে এবার বোঝা যাচ্ছে — পূর্বে অষ্টাদশ অধ্যায়ের শেষে সাধারণ আপেক্ষিকতার নীতির বিরুদ্ধে আমরা যে যুক্তিটি তুলেছিলাম, সেটি আসলে দুর্বল। ব্রেক কষলে রেলগাড়ির যাত্রী যে সামনের দিকে একটি ঝাঁকুনি অনুভব করেন, এবং সেই ঝাঁকুনি থেকে গাড়ির অসমান-গতি (মন্দন) তিনি বুঝতে পারেন — তা সত্যি। কিন্তু এই ঝাঁকুনিকে গাড়ির “সত্যিকারের” ত্বরণ (মন্দন) বলে ব্যাখ্যা করতে তাঁকে কেউ বাধ্য করছে না। তিনি নিজের অভিজ্ঞতাকে এভাবেও পড়তে পারেন: “আমার নির্দেশ-বস্তু (এই কামরা) চিরকালই স্থির। কিন্তু এর সাপেক্ষে (যতক্ষণ ব্রেক কষা চলছে ততক্ষণ) সামনের দিকে মুখ-করা এক মাধ্যাকর্ষণ ক্ষেত্র জেগে উঠেছে, যা সময়ের সঙ্গে পরিবর্তনশীল। সেই ক্ষেত্রের প্রভাবে বাঁধ ও পৃথিবী একসঙ্গে অসমানভাবে এমনভাবে চলছে যে, পেছনের দিকে তাদের আগের বেগ ক্রমশ কমে যাচ্ছে।”
+      </p>
+
+      <div class="takeaway">
+        <p>মাধ্যাকর্ষণ ক্ষেত্রের ভেতর স্থির থাকা আর সমভাবে ত্বরিত হওয়া — এ-দু’টি অবস্থা ভৌতভাবে অভিন্ন। বদ্ধ গবেষণাগারের ভেতরে কোনও পরীক্ষাই এদের আলাদা করতে পারে না। এটিই <span class="term">সমতা-নীতি <span class="en">(equivalence principle)</span></span> — যার মূল ভিত্তি জড় ভর ও মাধ্যাকর্ষীয় ভরের সমতা, এবং যা আপেক্ষিকতার নীতিকে ত্বরিত নির্দেশ-বস্তু পর্যন্ত প্রসারিত করার অনুমতি দেয়।</p>
+        <p class="en-restate">A gravitational field and a uniformly accelerated reference-body are physically equivalent — this equivalence, grounded in the equality of inertial and gravitational mass, is what justifies extending the principle of relativity to accelerated frames.</p>
+      </div>
+
+      <div class="chapter-end-mark">⁂</div>
+
+    </article>
+
+    <footer class="chapter-footer">
+      <nav class="chapter-nav">
+        <a class="nav-btn prev" href="ch19_gravitational-field.html">← অধ্যায় ১৯</a>
+        <a class="nav-btn index" href="../index.html">সূচিপত্র</a>
+        <a class="nav-btn next" href="ch21_classical-unsatisfactory.html">পরের অধ্যায় →</a>
+      </nav>
+      <div class="folio">— অধ্যায় ২০ —</div>
+    </footer>
+
+  </div>
+</main>
+
+<button class="fab-top" id="fabTop" aria-label="উপরে যান" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  const bar = document.getElementById('readingProgress');
+  const fab = document.getElementById('fabTop');
+  window.addEventListener('scroll', () => {
+    const max = document.body.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+    bar.style.width = pct + '%';
+    fab.classList.toggle('visible', window.scrollY > 600);
+  });
+  document.querySelectorAll('.sidebar a').forEach(a => a.addEventListener('click', () => {
+    if (window.innerWidth < 880) document.querySelector('.sidebar').classList.remove('open');
+  }));
+  try {
+    const read = JSON.parse(localStorage.getItem('readChapters') || '{}');
+    read['ch20_equivalence-of-mass'] = 1;
+    localStorage.setItem('readChapters', JSON.stringify(read));
+  } catch(e) {}
+</script>
+
+</body>
+</html>
